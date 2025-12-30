@@ -1,0 +1,6870 @@
+{
+  "users": [
+    {
+      "id": "user-super",
+      "name": "로지컬 운영관리자",
+      "email": "super@logical.com",
+      "role": "SUPER",
+      "passwordHash": "$2b$10$t4Ua0nOmZNQEyIE5tTRW7OrVIHnCO08a2Zao1SS0SBWveovz.CFCm",
+      "isActive": true
+    },
+    {
+      "id": "user-staff-1",
+      "name": "김상담",
+      "email": "staff@logical.com",
+      "role": "STAFF",
+      "passwordHash": "$2b$10$t4Ua0nOmZNQEyIE5tTRW7OrVIHnCO08a2Zao1SS0SBWveovz.CFCm",
+      "isActive": true,
+      "staffProfileId": "staff-1"
+    },
+    {
+      "id": "user-teacher-offline",
+      "name": "박케어",
+      "email": "offline@logical.com",
+      "role": "TEACHER",
+      "passwordHash": "$2b$10$vS0doj9KRKrqGVgTnc/Mp.jWiKGm3Gq3MYpBXJmHV291YvfDUDxrq",
+      "isActive": true,
+      "teacherProfileId": "teacher-offline"
+    },
+    {
+      "id": "user-teacher-online",
+      "name": "이로직",
+      "email": "online@logical.com",
+      "role": "TEACHER",
+      "passwordHash": "$2b$10$vS0doj9KRKrqGVgTnc/Mp.jWiKGm3Gq3MYpBXJmHV291YvfDUDxrq",
+      "isActive": true,
+      "teacherProfileId": "teacher-online"
+    },
+    {
+      "id": "user-teacher-care-01",
+      "name": "김세라",
+      "email": "care01@logical.com",
+      "role": "TEACHER",
+      "passwordHash": "$2b$10$vS0doj9KRKrqGVgTnc/Mp.jWiKGm3Gq3MYpBXJmHV291YvfDUDxrq",
+      "isActive": true,
+      "teacherProfileId": "teacher-care-01"
+    },
+    {
+      "id": "user-teacher-care-02",
+      "name": "박도윤",
+      "email": "care02@logical.com",
+      "role": "TEACHER",
+      "passwordHash": "$2b$10$vS0doj9KRKrqGVgTnc/Mp.jWiKGm3Gq3MYpBXJmHV291YvfDUDxrq",
+      "isActive": true,
+      "teacherProfileId": "teacher-care-02"
+    },
+    {
+      "id": "user-teacher-care-03",
+      "name": "이소은",
+      "email": "care03@logical.com",
+      "role": "TEACHER",
+      "passwordHash": "$2b$10$vS0doj9KRKrqGVgTnc/Mp.jWiKGm3Gq3MYpBXJmHV291YvfDUDxrq",
+      "isActive": true,
+      "teacherProfileId": "teacher-care-03"
+    },
+    {
+      "id": "user-teacher-care-04",
+      "name": "정민혁",
+      "email": "care04@logical.com",
+      "role": "TEACHER",
+      "passwordHash": "$2b$10$vS0doj9KRKrqGVgTnc/Mp.jWiKGm3Gq3MYpBXJmHV291YvfDUDxrq",
+      "isActive": true,
+      "teacherProfileId": "teacher-care-04"
+    },
+    {
+      "id": "user-teacher-care-05",
+      "name": "한지수",
+      "email": "care05@logical.com",
+      "role": "TEACHER",
+      "passwordHash": "$2b$10$vS0doj9KRKrqGVgTnc/Mp.jWiKGm3Gq3MYpBXJmHV291YvfDUDxrq",
+      "isActive": true,
+      "teacherProfileId": "teacher-care-05"
+    },
+    {
+      "id": "user-teacher-care-06",
+      "name": "유민정",
+      "email": "care06@logical.com",
+      "role": "TEACHER",
+      "passwordHash": "$2b$10$vS0doj9KRKrqGVgTnc/Mp.jWiKGm3Gq3MYpBXJmHV291YvfDUDxrq",
+      "isActive": true,
+      "teacherProfileId": "teacher-care-06"
+    },
+    {
+      "id": "user-teacher-logic-01",
+      "name": "서민규",
+      "email": "logic01@logical.com",
+      "role": "TEACHER",
+      "passwordHash": "$2b$10$vS0doj9KRKrqGVgTnc/Mp.jWiKGm3Gq3MYpBXJmHV291YvfDUDxrq",
+      "isActive": true,
+      "teacherProfileId": "teacher-logic-01"
+    },
+    {
+      "id": "user-teacher-logic-02",
+      "name": "노예린",
+      "email": "logic02@logical.com",
+      "role": "TEACHER",
+      "passwordHash": "$2b$10$vS0doj9KRKrqGVgTnc/Mp.jWiKGm3Gq3MYpBXJmHV291YvfDUDxrq",
+      "isActive": true,
+      "teacherProfileId": "teacher-logic-02"
+    },
+    {
+      "id": "user-teacher-logic-03",
+      "name": "오준혁",
+      "email": "logic03@logical.com",
+      "role": "TEACHER",
+      "passwordHash": "$2b$10$vS0doj9KRKrqGVgTnc/Mp.jWiKGm3Gq3MYpBXJmHV291YvfDUDxrq",
+      "isActive": true,
+      "teacherProfileId": "teacher-logic-03"
+    },
+    {
+      "id": "user-teacher-logic-04",
+      "name": "조다은",
+      "email": "logic04@logical.com",
+      "role": "TEACHER",
+      "passwordHash": "$2b$10$vS0doj9KRKrqGVgTnc/Mp.jWiKGm3Gq3MYpBXJmHV291YvfDUDxrq",
+      "isActive": true,
+      "teacherProfileId": "teacher-logic-04"
+    },
+    {
+      "id": "user-teacher-combo-01",
+      "name": "문하윤",
+      "email": "combo01@logical.com",
+      "role": "TEACHER",
+      "passwordHash": "$2b$10$vS0doj9KRKrqGVgTnc/Mp.jWiKGm3Gq3MYpBXJmHV291YvfDUDxrq",
+      "isActive": true,
+      "teacherProfileId": "teacher-combo-01"
+    },
+    {
+      "id": "user-teacher-combo-02",
+      "name": "홍시온",
+      "email": "combo02@logical.com",
+      "role": "TEACHER",
+      "passwordHash": "$2b$10$vS0doj9KRKrqGVgTnc/Mp.jWiKGm3Gq3MYpBXJmHV291YvfDUDxrq",
+      "isActive": true,
+      "teacherProfileId": "teacher-combo-02"
+    }
+  ],
+  "staff": [
+    {
+      "id": "staff-1",
+      "userId": "user-staff-1",
+      "name": "김상담",
+      "phone": "010-2222-3301",
+      "focus": [
+        "상담",
+        "결석관리"
+      ],
+      "isActive": true
+    }
+  ],
+  "teachers": [
+    {
+      "id": "teacher-offline",
+      "userId": "user-teacher-offline",
+      "name": "박케어",
+      "phone": "010-7788-1001",
+      "isOffline": true,
+      "isOnline": false,
+      "roles": [
+        "CARING",
+        "PRACTICAL"
+      ],
+      "color": "#65a30d"
+    },
+    {
+      "id": "teacher-online",
+      "userId": "user-teacher-online",
+      "name": "이로직",
+      "phone": "010-8899-2221",
+      "isOffline": false,
+      "isOnline": true,
+      "roles": [
+        "LOGIC",
+        "REPORT"
+      ],
+      "color": "#2563eb"
+    },
+    {
+      "id": "teacher-care-01",
+      "userId": "user-teacher-care-01",
+      "name": "김세라",
+      "phone": "010-1000-2001",
+      "isOffline": true,
+      "isOnline": false,
+      "roles": [
+        "CARING",
+        "PRACTICAL"
+      ],
+      "color": "#f97316"
+    },
+    {
+      "id": "teacher-care-02",
+      "userId": "user-teacher-care-02",
+      "name": "박도윤",
+      "phone": "010-1000-2002",
+      "isOffline": true,
+      "isOnline": false,
+      "roles": [
+        "CARING",
+        "PRACTICAL"
+      ],
+      "color": "#a3e635"
+    },
+    {
+      "id": "teacher-care-03",
+      "userId": "user-teacher-care-03",
+      "name": "이소은",
+      "phone": "010-1000-2003",
+      "isOffline": true,
+      "isOnline": false,
+      "roles": [
+        "CARING",
+        "PRACTICAL"
+      ],
+      "color": "#facc15"
+    },
+    {
+      "id": "teacher-care-04",
+      "userId": "user-teacher-care-04",
+      "name": "정민혁",
+      "phone": "010-1000-2004",
+      "isOffline": true,
+      "isOnline": false,
+      "roles": [
+        "CARING",
+        "PRACTICAL"
+      ],
+      "color": "#38bdf8"
+    },
+    {
+      "id": "teacher-care-05",
+      "userId": "user-teacher-care-05",
+      "name": "한지수",
+      "phone": "010-1000-2005",
+      "isOffline": true,
+      "isOnline": false,
+      "roles": [
+        "CARING",
+        "PRACTICAL"
+      ],
+      "color": "#34d399"
+    },
+    {
+      "id": "teacher-care-06",
+      "userId": "user-teacher-care-06",
+      "name": "유민정",
+      "phone": "010-1000-2006",
+      "isOffline": true,
+      "isOnline": false,
+      "roles": [
+        "CARING",
+        "PRACTICAL"
+      ],
+      "color": "#fb7185"
+    },
+    {
+      "id": "teacher-logic-01",
+      "userId": "user-teacher-logic-01",
+      "name": "서민규",
+      "phone": "010-2000-3001",
+      "isOffline": false,
+      "isOnline": true,
+      "roles": [
+        "LOGIC",
+        "REPORT"
+      ],
+      "color": "#818cf8"
+    },
+    {
+      "id": "teacher-logic-02",
+      "userId": "user-teacher-logic-02",
+      "name": "노예린",
+      "phone": "010-2000-3002",
+      "isOffline": false,
+      "isOnline": true,
+      "roles": [
+        "LOGIC",
+        "REPORT"
+      ],
+      "color": "#60a5fa"
+    },
+    {
+      "id": "teacher-logic-03",
+      "userId": "user-teacher-logic-03",
+      "name": "오준혁",
+      "phone": "010-2000-3003",
+      "isOffline": false,
+      "isOnline": true,
+      "roles": [
+        "LOGIC",
+        "REPORT"
+      ],
+      "color": "#c084fc"
+    },
+    {
+      "id": "teacher-logic-04",
+      "userId": "user-teacher-logic-04",
+      "name": "조다은",
+      "phone": "010-2000-3004",
+      "isOffline": false,
+      "isOnline": true,
+      "roles": [
+        "LOGIC",
+        "REPORT"
+      ],
+      "color": "#7dd3fc"
+    },
+    {
+      "id": "teacher-combo-01",
+      "userId": "user-teacher-combo-01",
+      "name": "문하윤",
+      "phone": "010-3000-4001",
+      "isOffline": true,
+      "isOnline": true,
+      "roles": [
+        "CARING",
+        "PRACTICAL",
+        "LOGIC",
+        "REPORT"
+      ],
+      "color": "#f472b6"
+    },
+    {
+      "id": "teacher-combo-02",
+      "userId": "user-teacher-combo-02",
+      "name": "홍시온",
+      "phone": "010-3000-4002",
+      "isOffline": true,
+      "isOnline": true,
+      "roles": [
+        "CARING",
+        "PRACTICAL",
+        "LOGIC",
+        "REPORT"
+      ],
+      "color": "#a78bfa"
+    }
+  ],
+  "parents": [
+    {
+      "id": "parent-01",
+      "name": "정미연",
+      "contact": "010-1111-4455",
+      "channelType": "kakao",
+      "channelUserId": "@logical_mom1",
+      "studentIds": [
+        "student-01"
+      ]
+    },
+    {
+      "id": "parent-02",
+      "name": "이기훈",
+      "contact": "010-9090-2201",
+      "channelType": "channelTalk",
+      "channelUserId": "ctalk_9022",
+      "studentIds": [
+        "student-02"
+      ]
+    },
+    {
+      "name": "임경화",
+      "contact": "01020545234",
+      "channelType": "kakao",
+      "channelUserId": "01020545234",
+      "studentIds": [
+        "student-c22178e8"
+      ],
+      "id": "parent-96178c7c"
+    }
+  ],
+  "roomTypes": [
+    {
+      "id": "roomtype-care",
+      "name": "케어링실",
+      "capacity": 12,
+      "requiredTeachers": 2
+    },
+    {
+      "id": "roomtype-test",
+      "name": "실전실",
+      "capacity": 18,
+      "requiredTeachers": 1
+    }
+  ],
+  "rooms": [
+    {
+      "id": "room-A",
+      "name": "A실",
+      "roomTypeId": "roomtype-care",
+      "capacity": 12,
+      "requiredTeachers": 2
+    },
+    {
+      "id": "room-B",
+      "name": "B실",
+      "roomTypeId": "roomtype-test",
+      "capacity": 5,
+      "requiredTeachers": 1
+    }
+  ],
+  "courses": [
+    {
+      "id": "course-care",
+      "name": "케어링 집중반",
+      "subject": "수학",
+      "targetGrades": [
+        5,
+        6
+      ],
+      "totalUnits": 12,
+      "materials": "바인더 Lv.2"
+    },
+    {
+      "id": "course-logic",
+      "name": "로직 테스트 플랜",
+      "subject": "수학",
+      "targetGrades": [
+        5,
+        6
+      ],
+      "totalUnits": 8,
+      "materials": "로직 시트"
+    }
+  ],
+  "lessonUnits": [
+    {
+      "id": "lesson-01",
+      "courseId": "course-care",
+      "order": 1,
+      "title": "분수의 덧셈",
+      "difficulty": "B",
+      "bookRange": "P10-18"
+    },
+    {
+      "id": "lesson-02",
+      "courseId": "course-care",
+      "order": 2,
+      "title": "약분의 이해",
+      "difficulty": "B",
+      "bookRange": "P19-25"
+    },
+    {
+      "id": "lesson-logic-01",
+      "courseId": "course-logic",
+      "order": 1,
+      "title": "로직 Lv1",
+      "difficulty": "A",
+      "bookRange": "Sheet 1"
+    }
+  ],
+  "students": [
+    {
+      "id": "student-01",
+      "name": "윤하린",
+      "gradeNumber": 6,
+      "school": "논현초",
+      "phoneLast4": "5234",
+      "status": "ACTIVE",
+      "isActive": true,
+      "parentIds": [
+        "parent-01"
+      ],
+      "counselorId": "staff-1",
+      "tags": [
+        "오프라인"
+      ],
+      "primaryTeacherId": "teacher-logic-03",
+      "createdAt": "2024-10-28T02:00:00.000Z",
+      "phoneNumber": "01052385234",
+      "classMode": "OFFLINE"
+    },
+    {
+      "id": "student-02",
+      "name": "장도현",
+      "gradeNumber": 10,
+      "school": "봉은초",
+      "phoneLast4": "5234",
+      "status": "ACTIVE",
+      "isActive": true,
+      "parentIds": [
+        "parent-02"
+      ],
+      "counselorId": "staff-1",
+      "tags": [
+        "오프라인"
+      ],
+      "primaryTeacherId": "teacher-online",
+      "createdAt": "2024-10-10T02:00:00.000Z",
+      "phoneNumber": "01052385234",
+      "classMode": "OFFLINE"
+    },
+    {
+      "id": "student-003",
+      "name": "강율비",
+      "gradeNumber": 10,
+      "school": "부곡고등학교",
+      "phoneLast4": null,
+      "status": "ACTIVE",
+      "isActive": true,
+      "parentIds": [],
+      "counselorId": "staff-1",
+      "tags": [
+        "오프라인"
+      ],
+      "primaryTeacherId": "teacher-combo-01",
+      "createdAt": "2025-11-16T19:57:37.716962"
+    },
+    {
+      "id": "student-004",
+      "name": "김경민",
+      "gradeNumber": 10,
+      "school": "안산강서고등학교",
+      "phoneLast4": null,
+      "status": "ACTIVE",
+      "isActive": true,
+      "parentIds": [],
+      "counselorId": "staff-1",
+      "tags": [
+        "오프라인"
+      ],
+      "primaryTeacherId": "teacher-combo-01",
+      "createdAt": "2025-11-16T19:57:37.716962"
+    },
+    {
+      "id": "student-005",
+      "name": "김규성",
+      "gradeNumber": 8,
+      "school": "해외고등학교",
+      "phoneLast4": null,
+      "status": "ACTIVE",
+      "isActive": true,
+      "parentIds": [],
+      "counselorId": "staff-1",
+      "tags": [
+        "온라인"
+      ],
+      "primaryTeacherId": "teacher-online",
+      "createdAt": "2025-11-16T19:57:37.716962"
+    },
+    {
+      "id": "student-006",
+      "name": "김나현",
+      "gradeNumber": 11,
+      "school": "안산고등학교",
+      "phoneLast4": null,
+      "status": "ACTIVE",
+      "isActive": true,
+      "parentIds": [],
+      "counselorId": "staff-1",
+      "tags": [
+        "오프라인"
+      ],
+      "primaryTeacherId": "teacher-online",
+      "createdAt": "2025-11-16T19:57:37.716962"
+    },
+    {
+      "id": "student-007",
+      "name": "김다인",
+      "gradeNumber": 11,
+      "school": "안산강서고등학교",
+      "phoneLast4": "5234",
+      "status": "ACTIVE",
+      "isActive": true,
+      "parentIds": [],
+      "counselorId": "staff-1",
+      "tags": [
+        "오프라인"
+      ],
+      "primaryTeacherId": "teacher-logic-03",
+      "createdAt": "2025-11-16T19:57:37.716962",
+      "phoneNumber": "01052385234",
+      "classMode": "OFFLINE"
+    },
+    {
+      "id": "student-008",
+      "name": "김민재",
+      "gradeNumber": 11,
+      "school": "송호고등학교",
+      "phoneLast4": null,
+      "status": "ACTIVE",
+      "isActive": true,
+      "parentIds": [],
+      "counselorId": "staff-1",
+      "tags": [
+        "오프라인"
+      ],
+      "primaryTeacherId": "teacher-logic-01",
+      "createdAt": "2025-11-16T19:57:37.716962"
+    },
+    {
+      "id": "student-009",
+      "name": "김서준",
+      "gradeNumber": 11,
+      "school": "고잔고등학교",
+      "phoneLast4": "5234",
+      "status": "ACTIVE",
+      "isActive": true,
+      "parentIds": [],
+      "counselorId": "staff-1",
+      "tags": [
+        "오프라인"
+      ],
+      "primaryTeacherId": "teacher-logic-03",
+      "createdAt": "2025-11-16T19:57:37.716962",
+      "phoneNumber": "01052385234",
+      "classMode": "OFFLINE"
+    },
+    {
+      "id": "student-010",
+      "name": "김서희",
+      "gradeNumber": 10,
+      "school": "고잔고등학교",
+      "phoneLast4": null,
+      "status": "ACTIVE",
+      "isActive": true,
+      "parentIds": [],
+      "counselorId": "staff-1",
+      "tags": [
+        "오프라인"
+      ],
+      "primaryTeacherId": "teacher-logic-04",
+      "createdAt": "2025-11-16T19:57:37.716962"
+    },
+    {
+      "id": "student-011",
+      "name": "김성민",
+      "gradeNumber": 11,
+      "school": "송호고등학교",
+      "phoneLast4": null,
+      "status": "ACTIVE",
+      "isActive": true,
+      "parentIds": [],
+      "counselorId": "staff-1",
+      "tags": [
+        "오프라인"
+      ],
+      "primaryTeacherId": "teacher-logic-02",
+      "createdAt": "2025-11-16T19:57:37.716962"
+    },
+    {
+      "id": "student-012",
+      "name": "김세희",
+      "gradeNumber": 11,
+      "school": "송호고등학교",
+      "phoneLast4": null,
+      "status": "ACTIVE",
+      "isActive": true,
+      "parentIds": [],
+      "counselorId": "staff-1",
+      "tags": [
+        "오프라인"
+      ],
+      "primaryTeacherId": "teacher-logic-04",
+      "createdAt": "2025-11-16T19:57:37.716962"
+    },
+    {
+      "id": "student-013",
+      "name": "김송현",
+      "gradeNumber": 10,
+      "school": "신선여자고등학교",
+      "phoneLast4": null,
+      "status": "ACTIVE",
+      "isActive": true,
+      "parentIds": [],
+      "counselorId": "staff-1",
+      "tags": [
+        "온라인"
+      ],
+      "primaryTeacherId": "teacher-online",
+      "createdAt": "2025-11-16T19:57:37.716962"
+    },
+    {
+      "id": "student-014",
+      "name": "김은지",
+      "gradeNumber": 11,
+      "school": "안산고등학교",
+      "phoneLast4": "5234",
+      "status": "ACTIVE",
+      "isActive": true,
+      "parentIds": [],
+      "counselorId": "staff-1",
+      "tags": [
+        "오프라인"
+      ],
+      "primaryTeacherId": "teacher-logic-02",
+      "createdAt": "2025-11-16T19:57:37.716962",
+      "phoneNumber": "01052385234",
+      "classMode": "OFFLINE"
+    },
+    {
+      "id": "student-015",
+      "name": "김하미",
+      "gradeNumber": 9,
+      "school": "해양중학교",
+      "phoneLast4": null,
+      "status": "ACTIVE",
+      "isActive": true,
+      "parentIds": [],
+      "counselorId": "staff-1",
+      "tags": [
+        "오프라인"
+      ],
+      "primaryTeacherId": "teacher-logic-04",
+      "createdAt": "2025-11-16T19:57:37.716962"
+    },
+    {
+      "id": "student-016",
+      "name": "김현아",
+      "gradeNumber": 10,
+      "school": "디자인문화고등학교",
+      "phoneLast4": null,
+      "status": "ACTIVE",
+      "isActive": true,
+      "parentIds": [],
+      "counselorId": "staff-1",
+      "tags": [
+        "오프라인"
+      ],
+      "primaryTeacherId": "teacher-logic-04",
+      "createdAt": "2025-11-16T19:57:37.716962"
+    },
+    {
+      "id": "student-017",
+      "name": "김현우",
+      "gradeNumber": 10,
+      "school": "디지털미디어고등학교",
+      "phoneLast4": null,
+      "status": "ACTIVE",
+      "isActive": true,
+      "parentIds": [],
+      "counselorId": "staff-1",
+      "tags": [
+        "오프라인"
+      ],
+      "primaryTeacherId": "teacher-logic-01",
+      "createdAt": "2025-11-16T19:57:37.716962"
+    },
+    {
+      "id": "student-018",
+      "name": "김현채",
+      "gradeNumber": 11,
+      "school": "고잔고등학교",
+      "phoneLast4": null,
+      "status": "ACTIVE",
+      "isActive": true,
+      "parentIds": [],
+      "counselorId": "staff-1",
+      "tags": [
+        "오프라인"
+      ],
+      "primaryTeacherId": "teacher-logic-04",
+      "createdAt": "2025-11-16T19:57:37.716962"
+    },
+    {
+      "id": "student-019",
+      "name": "박민서",
+      "gradeNumber": 10,
+      "school": "부곡고등학교",
+      "phoneLast4": null,
+      "status": "ACTIVE",
+      "isActive": true,
+      "parentIds": [],
+      "counselorId": "staff-1",
+      "tags": [
+        "오프라인"
+      ],
+      "primaryTeacherId": "teacher-logic-02",
+      "createdAt": "2025-11-16T19:57:37.716962"
+    },
+    {
+      "id": "student-020",
+      "name": "박서현",
+      "gradeNumber": 11,
+      "school": "송호고등학교",
+      "phoneLast4": null,
+      "status": "ACTIVE",
+      "isActive": true,
+      "parentIds": [],
+      "counselorId": "staff-1",
+      "tags": [
+        "오프라인"
+      ],
+      "primaryTeacherId": "teacher-combo-01",
+      "createdAt": "2025-11-16T19:57:37.716962"
+    },
+    {
+      "id": "student-021",
+      "name": "박주하",
+      "gradeNumber": 10,
+      "school": null,
+      "phoneLast4": null,
+      "status": "ACTIVE",
+      "isActive": true,
+      "parentIds": [],
+      "counselorId": "staff-1",
+      "tags": [
+        "온라인"
+      ],
+      "primaryTeacherId": "teacher-online",
+      "createdAt": "2025-11-16T19:57:37.716962"
+    },
+    {
+      "id": "student-022",
+      "name": "방승현",
+      "gradeNumber": 11,
+      "school": "안산고등학교",
+      "phoneLast4": null,
+      "status": "ACTIVE",
+      "isActive": true,
+      "parentIds": [],
+      "counselorId": "staff-1",
+      "tags": [
+        "오프라인"
+      ],
+      "primaryTeacherId": "teacher-logic-02",
+      "createdAt": "2025-11-16T19:57:37.716962"
+    },
+    {
+      "id": "student-023",
+      "name": "방시현",
+      "gradeNumber": 11,
+      "school": "안산고등학교",
+      "phoneLast4": null,
+      "status": "ACTIVE",
+      "isActive": true,
+      "parentIds": [],
+      "counselorId": "staff-1",
+      "tags": [
+        "오프라인"
+      ],
+      "primaryTeacherId": "teacher-logic-02",
+      "createdAt": "2025-11-16T19:57:37.716962"
+    },
+    {
+      "id": "student-024",
+      "name": "방준혁",
+      "gradeNumber": 9,
+      "school": "해양중학교",
+      "phoneLast4": null,
+      "status": "ACTIVE",
+      "isActive": true,
+      "parentIds": [],
+      "counselorId": "staff-1",
+      "tags": [
+        "오프라인"
+      ],
+      "primaryTeacherId": "teacher-logic-02",
+      "createdAt": "2025-11-16T19:57:37.716962"
+    },
+    {
+      "id": "student-025",
+      "name": "방현승",
+      "gradeNumber": 9,
+      "school": "시곡중학교",
+      "phoneLast4": null,
+      "status": "ACTIVE",
+      "isActive": true,
+      "parentIds": [],
+      "counselorId": "staff-1",
+      "tags": [
+        "오프라인"
+      ],
+      "primaryTeacherId": "teacher-logic-02",
+      "createdAt": "2025-11-16T19:57:37.716962"
+    },
+    {
+      "id": "student-026",
+      "name": "배송주",
+      "gradeNumber": 11,
+      "school": "송호고등학교",
+      "phoneLast4": null,
+      "status": "ACTIVE",
+      "isActive": true,
+      "parentIds": [],
+      "counselorId": "staff-1",
+      "tags": [
+        "오프라인"
+      ],
+      "primaryTeacherId": "teacher-logic-02",
+      "createdAt": "2025-11-16T19:57:37.716962"
+    },
+    {
+      "id": "student-027",
+      "name": "백수민",
+      "gradeNumber": 11,
+      "school": "송호고등학교",
+      "phoneLast4": null,
+      "status": "ACTIVE",
+      "isActive": true,
+      "parentIds": [],
+      "counselorId": "staff-1",
+      "tags": [
+        "오프라인"
+      ],
+      "primaryTeacherId": "teacher-combo-01",
+      "createdAt": "2025-11-16T19:57:37.716962"
+    },
+    {
+      "id": "student-028",
+      "name": "변준엽",
+      "gradeNumber": 10,
+      "school": "동산고등학교",
+      "phoneLast4": null,
+      "status": "ACTIVE",
+      "isActive": true,
+      "parentIds": [],
+      "counselorId": "staff-1",
+      "tags": [
+        "오프라인"
+      ],
+      "primaryTeacherId": "teacher-logic-01",
+      "createdAt": "2025-11-16T19:57:37.716962"
+    },
+    {
+      "id": "student-029",
+      "name": "봉지완",
+      "gradeNumber": 12,
+      "school": "수현중학교",
+      "phoneLast4": null,
+      "status": "ACTIVE",
+      "isActive": true,
+      "parentIds": [],
+      "counselorId": "staff-1",
+      "tags": [
+        "오프라인"
+      ],
+      "primaryTeacherId": "teacher-logic-02",
+      "createdAt": "2025-11-16T19:57:37.716962"
+    },
+    {
+      "id": "student-030",
+      "name": "서지우",
+      "gradeNumber": 10,
+      "school": "초지고등학교",
+      "phoneLast4": null,
+      "status": "ACTIVE",
+      "isActive": true,
+      "parentIds": [],
+      "counselorId": "staff-1",
+      "tags": [
+        "오프라인"
+      ],
+      "primaryTeacherId": "teacher-logic-04",
+      "createdAt": "2025-11-16T19:57:37.716962"
+    },
+    {
+      "id": "student-031",
+      "name": "선시우",
+      "gradeNumber": 9,
+      "school": "시곡중학교",
+      "phoneLast4": null,
+      "status": "ACTIVE",
+      "isActive": true,
+      "parentIds": [],
+      "counselorId": "staff-1",
+      "tags": [
+        "오프라인"
+      ],
+      "primaryTeacherId": "teacher-combo-02",
+      "createdAt": "2025-11-16T19:57:37.716962"
+    },
+    {
+      "id": "student-032",
+      "name": "소재빈",
+      "gradeNumber": 11,
+      "school": "성포고등학교",
+      "phoneLast4": null,
+      "status": "ACTIVE",
+      "isActive": true,
+      "parentIds": [],
+      "counselorId": "staff-1",
+      "tags": [
+        "오프라인"
+      ],
+      "primaryTeacherId": "teacher-logic-01",
+      "createdAt": "2025-11-16T19:57:37.716962"
+    },
+    {
+      "id": "student-033",
+      "name": "송예린",
+      "gradeNumber": 10,
+      "school": "동산고등학교",
+      "phoneLast4": null,
+      "status": "ACTIVE",
+      "isActive": true,
+      "parentIds": [],
+      "counselorId": "staff-1",
+      "tags": [
+        "오프라인"
+      ],
+      "primaryTeacherId": "teacher-logic-03",
+      "createdAt": "2025-11-16T19:57:37.716962"
+    },
+    {
+      "id": "student-034",
+      "name": "송지혜",
+      "gradeNumber": 11,
+      "school": "성안고등학교",
+      "phoneLast4": null,
+      "status": "ACTIVE",
+      "isActive": true,
+      "parentIds": [],
+      "counselorId": "staff-1",
+      "tags": [
+        "오프라인"
+      ],
+      "primaryTeacherId": "teacher-logic-03",
+      "createdAt": "2025-11-16T19:57:37.716962"
+    },
+    {
+      "id": "student-035",
+      "name": "신예지",
+      "gradeNumber": 11,
+      "school": "미추홀외국어고등학교",
+      "phoneLast4": null,
+      "status": "ACTIVE",
+      "isActive": true,
+      "parentIds": [],
+      "counselorId": "staff-1",
+      "tags": [
+        "온라인"
+      ],
+      "primaryTeacherId": "teacher-online",
+      "createdAt": "2025-11-16T19:57:37.716962"
+    },
+    {
+      "id": "student-036",
+      "name": "심상민",
+      "gradeNumber": 10,
+      "school": "송호고등학교",
+      "phoneLast4": "5234",
+      "status": "ACTIVE",
+      "isActive": true,
+      "parentIds": [],
+      "counselorId": "staff-1",
+      "tags": [
+        "오프라인"
+      ],
+      "primaryTeacherId": "teacher-logic-04",
+      "createdAt": "2025-11-16T19:57:37.716962",
+      "phoneNumber": "01052385234",
+      "classMode": "OFFLINE"
+    },
+    {
+      "id": "student-037",
+      "name": "안건하",
+      "gradeNumber": 10,
+      "school": "안산고등학교",
+      "phoneLast4": null,
+      "status": "ACTIVE",
+      "isActive": true,
+      "parentIds": [],
+      "counselorId": "staff-1",
+      "tags": [
+        "오프라인"
+      ],
+      "primaryTeacherId": "teacher-logic-01",
+      "createdAt": "2025-11-16T19:57:37.716962"
+    },
+    {
+      "id": "student-038",
+      "name": "안세진",
+      "gradeNumber": 11,
+      "school": "양지고등학교",
+      "phoneLast4": null,
+      "status": "ACTIVE",
+      "isActive": true,
+      "parentIds": [],
+      "counselorId": "staff-1",
+      "tags": [
+        "오프라인"
+      ],
+      "primaryTeacherId": "teacher-logic-02",
+      "createdAt": "2025-11-16T19:57:37.716962"
+    },
+    {
+      "id": "student-039",
+      "name": "엄태균",
+      "gradeNumber": 11,
+      "school": "용남고등학교",
+      "phoneLast4": null,
+      "status": "ACTIVE",
+      "isActive": true,
+      "parentIds": [],
+      "counselorId": "staff-1",
+      "tags": [
+        "온라인"
+      ],
+      "primaryTeacherId": "teacher-online",
+      "createdAt": "2025-11-16T19:57:37.716962"
+    },
+    {
+      "id": "student-040",
+      "name": "유세영",
+      "gradeNumber": 11,
+      "school": "송호고등학교",
+      "phoneLast4": null,
+      "status": "ACTIVE",
+      "isActive": true,
+      "parentIds": [],
+      "counselorId": "staff-1",
+      "tags": [
+        "오프라인"
+      ],
+      "primaryTeacherId": "teacher-logic-04",
+      "createdAt": "2025-11-16T19:57:37.716962"
+    },
+    {
+      "id": "student-041",
+      "name": "유준상",
+      "gradeNumber": 10,
+      "school": "부곡고등학교",
+      "phoneLast4": null,
+      "status": "ACTIVE",
+      "isActive": true,
+      "parentIds": [],
+      "counselorId": "staff-1",
+      "tags": [
+        "오프라인"
+      ],
+      "primaryTeacherId": "teacher-combo-01",
+      "createdAt": "2025-11-16T19:57:37.716962"
+    },
+    {
+      "id": "student-042",
+      "name": "윤서진",
+      "gradeNumber": 11,
+      "school": "경안고등학교",
+      "phoneLast4": null,
+      "status": "ACTIVE",
+      "isActive": true,
+      "parentIds": [],
+      "counselorId": "staff-1",
+      "tags": [
+        "오프라인"
+      ],
+      "primaryTeacherId": "teacher-logic-01",
+      "createdAt": "2025-11-16T19:57:37.716962"
+    },
+    {
+      "id": "student-043",
+      "name": "윤지민",
+      "gradeNumber": 11,
+      "school": "송호고등학교",
+      "phoneLast4": null,
+      "status": "ACTIVE",
+      "isActive": true,
+      "parentIds": [],
+      "counselorId": "staff-1",
+      "tags": [
+        "오프라인"
+      ],
+      "primaryTeacherId": "teacher-combo-02",
+      "createdAt": "2025-11-16T19:57:37.716962"
+    },
+    {
+      "id": "student-044",
+      "name": "윤혜민",
+      "gradeNumber": 11,
+      "school": "고잔고등학교",
+      "phoneLast4": null,
+      "status": "ACTIVE",
+      "isActive": true,
+      "parentIds": [],
+      "counselorId": "staff-1",
+      "tags": [
+        "오프라인"
+      ],
+      "primaryTeacherId": "teacher-combo-01",
+      "createdAt": "2025-11-16T19:57:37.716962"
+    },
+    {
+      "id": "student-045",
+      "name": "이대권",
+      "gradeNumber": 10,
+      "school": "경안고등학교",
+      "phoneLast4": null,
+      "status": "ACTIVE",
+      "isActive": true,
+      "parentIds": [],
+      "counselorId": "staff-1",
+      "tags": [
+        "오프라인"
+      ],
+      "primaryTeacherId": "teacher-combo-02",
+      "createdAt": "2025-11-16T19:57:37.716962"
+    },
+    {
+      "id": "student-046",
+      "name": "이상훈",
+      "gradeNumber": 11,
+      "school": "동산고등학교",
+      "phoneLast4": null,
+      "status": "ACTIVE",
+      "isActive": true,
+      "parentIds": [],
+      "counselorId": "staff-1",
+      "tags": [
+        "오프라인"
+      ],
+      "primaryTeacherId": "teacher-combo-01",
+      "createdAt": "2025-11-16T19:57:37.716962"
+    },
+    {
+      "id": "student-047",
+      "name": "이석호",
+      "gradeNumber": 11,
+      "school": null,
+      "phoneLast4": null,
+      "status": "ACTIVE",
+      "isActive": true,
+      "parentIds": [],
+      "counselorId": "staff-1",
+      "tags": [
+        "온라인"
+      ],
+      "primaryTeacherId": "teacher-online",
+      "createdAt": "2025-11-16T19:57:37.716962"
+    },
+    {
+      "id": "student-048",
+      "name": "이세영",
+      "gradeNumber": 11,
+      "school": "송호고등학교",
+      "phoneLast4": null,
+      "status": "ACTIVE",
+      "isActive": true,
+      "parentIds": [],
+      "counselorId": "staff-1",
+      "tags": [
+        "오프라인"
+      ],
+      "primaryTeacherId": "teacher-logic-03",
+      "createdAt": "2025-11-16T19:57:37.716962"
+    },
+    {
+      "id": "student-049",
+      "name": "이세영",
+      "gradeNumber": 9,
+      "school": "해양중학교",
+      "phoneLast4": null,
+      "status": "ACTIVE",
+      "isActive": true,
+      "parentIds": [],
+      "counselorId": "staff-1",
+      "tags": [
+        "오프라인"
+      ],
+      "primaryTeacherId": "teacher-online",
+      "createdAt": "2025-11-16T19:57:37.716962"
+    },
+    {
+      "id": "student-050",
+      "name": "이세현",
+      "gradeNumber": 11,
+      "school": "안산고등학교",
+      "phoneLast4": null,
+      "status": "ACTIVE",
+      "isActive": true,
+      "parentIds": [],
+      "counselorId": "staff-1",
+      "tags": [
+        "오프라인"
+      ],
+      "primaryTeacherId": "teacher-combo-02",
+      "createdAt": "2025-11-16T19:57:37.716962"
+    },
+    {
+      "id": "student-051",
+      "name": "이영채",
+      "gradeNumber": 11,
+      "school": "송호고등학교",
+      "phoneLast4": null,
+      "status": "ACTIVE",
+      "isActive": true,
+      "parentIds": [],
+      "counselorId": "staff-1",
+      "tags": [
+        "오프라인"
+      ],
+      "primaryTeacherId": "teacher-logic-04",
+      "createdAt": "2025-11-16T19:57:37.716962"
+    },
+    {
+      "id": "student-052",
+      "name": "이주하",
+      "gradeNumber": 11,
+      "school": "송호고등학교",
+      "phoneLast4": null,
+      "status": "ACTIVE",
+      "isActive": true,
+      "parentIds": [],
+      "counselorId": "staff-1",
+      "tags": [
+        "오프라인"
+      ],
+      "primaryTeacherId": "teacher-combo-02",
+      "createdAt": "2025-11-16T19:57:37.716962"
+    },
+    {
+      "id": "student-053",
+      "name": "이주호",
+      "gradeNumber": 10,
+      "school": "안산강서고등학교",
+      "phoneLast4": null,
+      "status": "ACTIVE",
+      "isActive": true,
+      "parentIds": [],
+      "counselorId": "staff-1",
+      "tags": [
+        "오프라인"
+      ],
+      "primaryTeacherId": "teacher-logic-04",
+      "createdAt": "2025-11-16T19:57:37.716962"
+    },
+    {
+      "id": "student-054",
+      "name": "이채원",
+      "gradeNumber": 11,
+      "school": "송호고등학교",
+      "phoneLast4": null,
+      "status": "ACTIVE",
+      "isActive": true,
+      "parentIds": [],
+      "counselorId": "staff-1",
+      "tags": [
+        "오프라인"
+      ],
+      "primaryTeacherId": "teacher-combo-01",
+      "createdAt": "2025-11-16T19:57:37.716962"
+    },
+    {
+      "id": "student-055",
+      "name": "임수민",
+      "gradeNumber": 11,
+      "school": "안산고등학교",
+      "phoneLast4": null,
+      "status": "ACTIVE",
+      "isActive": true,
+      "parentIds": [],
+      "counselorId": "staff-1",
+      "tags": [
+        "오프라인"
+      ],
+      "primaryTeacherId": "teacher-combo-02",
+      "createdAt": "2025-11-16T19:57:37.716962"
+    },
+    {
+      "id": "student-056",
+      "name": "정연우",
+      "gradeNumber": 11,
+      "school": "송호고등학교",
+      "phoneLast4": null,
+      "status": "ACTIVE",
+      "isActive": true,
+      "parentIds": [],
+      "counselorId": "staff-1",
+      "tags": [
+        "오프라인"
+      ],
+      "primaryTeacherId": "teacher-logic-03",
+      "createdAt": "2025-11-16T19:57:37.716962"
+    },
+    {
+      "id": "student-057",
+      "name": "조영원",
+      "gradeNumber": 11,
+      "school": null,
+      "phoneLast4": null,
+      "status": "ACTIVE",
+      "isActive": true,
+      "parentIds": [],
+      "counselorId": "staff-1",
+      "tags": [
+        "온라인"
+      ],
+      "primaryTeacherId": "teacher-online",
+      "createdAt": "2025-11-16T19:57:37.716962"
+    },
+    {
+      "id": "student-058",
+      "name": "조정민",
+      "gradeNumber": 10,
+      "school": "초지고등학교",
+      "phoneLast4": null,
+      "status": "ACTIVE",
+      "isActive": true,
+      "parentIds": [],
+      "counselorId": "staff-1",
+      "tags": [
+        "오프라인"
+      ],
+      "primaryTeacherId": "teacher-online",
+      "createdAt": "2025-11-16T19:57:37.716962"
+    },
+    {
+      "id": "student-059",
+      "name": "최동건",
+      "gradeNumber": 11,
+      "school": "송호고등학교",
+      "phoneLast4": null,
+      "status": "ACTIVE",
+      "isActive": true,
+      "parentIds": [],
+      "counselorId": "staff-1",
+      "tags": [
+        "오프라인"
+      ],
+      "primaryTeacherId": "teacher-logic-01",
+      "createdAt": "2025-11-16T19:57:37.716962"
+    },
+    {
+      "id": "student-060",
+      "name": "최서연",
+      "gradeNumber": 10,
+      "school": "송호고등학교",
+      "phoneLast4": null,
+      "status": "ACTIVE",
+      "isActive": true,
+      "parentIds": [],
+      "counselorId": "staff-1",
+      "tags": [
+        "오프라인"
+      ],
+      "primaryTeacherId": "teacher-logic-03",
+      "createdAt": "2025-11-16T19:57:37.716962"
+    },
+    {
+      "id": "student-061",
+      "name": "최예진",
+      "gradeNumber": 10,
+      "school": "디지털미디어고등학교",
+      "phoneLast4": null,
+      "status": "ACTIVE",
+      "isActive": true,
+      "parentIds": [],
+      "counselorId": "staff-1",
+      "tags": [
+        "오프라인"
+      ],
+      "primaryTeacherId": "teacher-logic-03",
+      "createdAt": "2025-11-16T19:57:37.716962"
+    },
+    {
+      "id": "student-062",
+      "name": "한지연",
+      "gradeNumber": 11,
+      "school": "송호고등학교",
+      "phoneLast4": null,
+      "status": "ACTIVE",
+      "isActive": true,
+      "parentIds": [],
+      "counselorId": "staff-1",
+      "tags": [
+        "오프라인"
+      ],
+      "primaryTeacherId": "teacher-logic-01",
+      "createdAt": "2025-11-16T19:57:37.716962"
+    },
+    {
+      "id": "student-063",
+      "name": "한지호",
+      "gradeNumber": 11,
+      "school": "고잔고등학교",
+      "phoneLast4": null,
+      "status": "ACTIVE",
+      "isActive": true,
+      "parentIds": [],
+      "counselorId": "staff-1",
+      "tags": [
+        "오프라인"
+      ],
+      "primaryTeacherId": "teacher-logic-01",
+      "createdAt": "2025-11-16T19:57:37.716962"
+    },
+    {
+      "id": "student-064",
+      "name": "한현서",
+      "gradeNumber": 10,
+      "school": "초지고등학교",
+      "phoneLast4": null,
+      "status": "ACTIVE",
+      "isActive": true,
+      "parentIds": [],
+      "counselorId": "staff-1",
+      "tags": [
+        "오프라인"
+      ],
+      "primaryTeacherId": "teacher-logic-01",
+      "createdAt": "2025-11-16T19:57:37.716962"
+    },
+    {
+      "id": "student-065",
+      "name": "허지우",
+      "gradeNumber": 11,
+      "school": "동산고등학교",
+      "phoneLast4": null,
+      "status": "ACTIVE",
+      "isActive": true,
+      "parentIds": [],
+      "counselorId": "staff-1",
+      "tags": [
+        "오프라인"
+      ],
+      "primaryTeacherId": "teacher-online",
+      "createdAt": "2025-11-16T19:57:37.716962"
+    },
+    {
+      "name": "유호정",
+      "gradeNumber": 9,
+      "school": "안산강서고",
+      "phoneNumber": "01052385234",
+      "status": "ACTIVE",
+      "parentIds": [
+        "parent-96178c7c"
+      ],
+      "counselorId": "user-super",
+      "tags": [
+        "오프라인"
+      ],
+      "classMode": "OFFLINE",
+      "phoneLast4": "5234",
+      "isActive": true,
+      "createdAt": "2025-11-16T11:57:04.805Z",
+      "id": "student-c22178e8",
+      "primaryTeacherId": "teacher-logic-02"
+    }
+  ],
+  "enrollments": [
+    {
+      "id": "enroll-01",
+      "studentId": "student-01",
+      "courseId": "course-care",
+      "status": "ACTIVE",
+      "startDate": "2024-09-01",
+      "endDate": null
+    },
+    {
+      "id": "enroll-02",
+      "studentId": "student-02",
+      "courseId": "course-logic",
+      "status": "ACTIVE",
+      "startDate": "2024-08-20",
+      "endDate": null
+    }
+  ],
+  "studentScheduleRules": [
+    {
+      "id": "student-01-offline-THU",
+      "studentId": "student-01",
+      "dayOfWeek": "THU",
+      "startTime": "16:00",
+      "endTime": "18:00",
+      "classType": "CARING",
+      "channel": "OFFLINE",
+      "roomId": "room-A"
+    },
+    {
+      "id": "student-01-offline-TUE",
+      "studentId": "student-01",
+      "dayOfWeek": "TUE",
+      "startTime": "16:00",
+      "endTime": "18:00",
+      "classType": "CARING",
+      "channel": "OFFLINE",
+      "roomId": "room-A"
+    },
+    {
+      "id": "student-01-online",
+      "studentId": "student-01",
+      "dayOfWeek": "WED",
+      "startTime": "19:00",
+      "endTime": "20:30",
+      "classType": "LOGIC_TEST",
+      "channel": "ONLINE"
+    },
+    {
+      "id": "student-003-offline-THU",
+      "studentId": "student-003",
+      "dayOfWeek": "THU",
+      "startTime": "16:00",
+      "endTime": "18:00",
+      "classType": "CARING",
+      "channel": "OFFLINE",
+      "roomId": "room-A"
+    },
+    {
+      "id": "student-003-offline-SAT",
+      "studentId": "student-003",
+      "dayOfWeek": "SAT",
+      "startTime": "16:00",
+      "endTime": "18:00",
+      "classType": "CARING",
+      "channel": "OFFLINE",
+      "roomId": "room-A"
+    },
+    {
+      "id": "student-003-online",
+      "studentId": "student-003",
+      "dayOfWeek": "THU",
+      "startTime": "19:00",
+      "endTime": "20:30",
+      "classType": "LOGIC_TEST",
+      "channel": "ONLINE"
+    },
+    {
+      "id": "student-004-offline-MON",
+      "studentId": "student-004",
+      "dayOfWeek": "MON",
+      "startTime": "16:00",
+      "endTime": "18:00",
+      "classType": "CARING",
+      "channel": "OFFLINE",
+      "roomId": "room-A"
+    },
+    {
+      "id": "student-004-online",
+      "studentId": "student-004",
+      "dayOfWeek": "SUN",
+      "startTime": "19:00",
+      "endTime": "20:30",
+      "classType": "LOGIC_TEST",
+      "channel": "ONLINE"
+    },
+    {
+      "id": "student-005-offline-THU",
+      "studentId": "student-005",
+      "dayOfWeek": "THU",
+      "startTime": "16:00",
+      "endTime": "18:00",
+      "classType": "CARING",
+      "channel": "OFFLINE",
+      "roomId": "room-A"
+    },
+    {
+      "id": "student-005-offline-MON",
+      "studentId": "student-005",
+      "dayOfWeek": "MON",
+      "startTime": "16:00",
+      "endTime": "18:00",
+      "classType": "CARING",
+      "channel": "OFFLINE",
+      "roomId": "room-A"
+    },
+    {
+      "id": "student-005-online",
+      "studentId": "student-005",
+      "dayOfWeek": "THU",
+      "startTime": "19:00",
+      "endTime": "20:30",
+      "classType": "LOGIC_TEST",
+      "channel": "ONLINE"
+    },
+    {
+      "id": "student-006-offline-TUE",
+      "studentId": "student-006",
+      "dayOfWeek": "TUE",
+      "startTime": "16:00",
+      "endTime": "18:00",
+      "classType": "CARING",
+      "channel": "OFFLINE",
+      "roomId": "room-A"
+    },
+    {
+      "id": "student-006-offline-MON",
+      "studentId": "student-006",
+      "dayOfWeek": "MON",
+      "startTime": "16:00",
+      "endTime": "18:00",
+      "classType": "CARING",
+      "channel": "OFFLINE",
+      "roomId": "room-A"
+    },
+    {
+      "id": "student-006-online",
+      "studentId": "student-006",
+      "dayOfWeek": "TUE",
+      "startTime": "19:00",
+      "endTime": "20:30",
+      "classType": "LOGIC_TEST",
+      "channel": "ONLINE"
+    },
+    {
+      "id": "student-008-offline-SAT",
+      "studentId": "student-008",
+      "dayOfWeek": "SAT",
+      "startTime": "16:00",
+      "endTime": "18:00",
+      "classType": "CARING",
+      "channel": "OFFLINE",
+      "roomId": "room-A"
+    },
+    {
+      "id": "student-008-offline-FRI",
+      "studentId": "student-008",
+      "dayOfWeek": "FRI",
+      "startTime": "16:00",
+      "endTime": "18:00",
+      "classType": "CARING",
+      "channel": "OFFLINE",
+      "roomId": "room-A"
+    },
+    {
+      "id": "student-008-online",
+      "studentId": "student-008",
+      "dayOfWeek": "WED",
+      "startTime": "19:00",
+      "endTime": "20:30",
+      "classType": "LOGIC_TEST",
+      "channel": "ONLINE"
+    },
+    {
+      "id": "student-010-offline-SAT",
+      "studentId": "student-010",
+      "dayOfWeek": "SAT",
+      "startTime": "16:00",
+      "endTime": "18:00",
+      "classType": "CARING",
+      "channel": "OFFLINE",
+      "roomId": "room-A"
+    },
+    {
+      "id": "student-010-offline-TUE",
+      "studentId": "student-010",
+      "dayOfWeek": "TUE",
+      "startTime": "16:00",
+      "endTime": "18:00",
+      "classType": "CARING",
+      "channel": "OFFLINE",
+      "roomId": "room-A"
+    },
+    {
+      "id": "student-010-online",
+      "studentId": "student-010",
+      "dayOfWeek": "SAT",
+      "startTime": "19:00",
+      "endTime": "20:30",
+      "classType": "LOGIC_TEST",
+      "channel": "ONLINE"
+    },
+    {
+      "id": "student-011-offline-TUE",
+      "studentId": "student-011",
+      "dayOfWeek": "TUE",
+      "startTime": "16:00",
+      "endTime": "18:00",
+      "classType": "CARING",
+      "channel": "OFFLINE",
+      "roomId": "room-A"
+    },
+    {
+      "id": "student-011-offline-FRI",
+      "studentId": "student-011",
+      "dayOfWeek": "FRI",
+      "startTime": "16:00",
+      "endTime": "18:00",
+      "classType": "CARING",
+      "channel": "OFFLINE",
+      "roomId": "room-A"
+    },
+    {
+      "id": "student-011-online",
+      "studentId": "student-011",
+      "dayOfWeek": "MON",
+      "startTime": "19:00",
+      "endTime": "20:30",
+      "classType": "LOGIC_TEST",
+      "channel": "ONLINE"
+    },
+    {
+      "id": "student-012-offline-TUE",
+      "studentId": "student-012",
+      "dayOfWeek": "TUE",
+      "startTime": "16:00",
+      "endTime": "18:00",
+      "classType": "CARING",
+      "channel": "OFFLINE",
+      "roomId": "room-A"
+    },
+    {
+      "id": "student-012-offline-THU",
+      "studentId": "student-012",
+      "dayOfWeek": "THU",
+      "startTime": "16:00",
+      "endTime": "18:00",
+      "classType": "CARING",
+      "channel": "OFFLINE",
+      "roomId": "room-A"
+    },
+    {
+      "id": "student-012-online",
+      "studentId": "student-012",
+      "dayOfWeek": "WED",
+      "startTime": "19:00",
+      "endTime": "20:30",
+      "classType": "LOGIC_TEST",
+      "channel": "ONLINE"
+    },
+    {
+      "id": "student-013-offline-WED",
+      "studentId": "student-013",
+      "dayOfWeek": "WED",
+      "startTime": "16:00",
+      "endTime": "18:00",
+      "classType": "CARING",
+      "channel": "OFFLINE",
+      "roomId": "room-A"
+    },
+    {
+      "id": "student-013-online",
+      "studentId": "student-013",
+      "dayOfWeek": "SUN",
+      "startTime": "19:00",
+      "endTime": "20:30",
+      "classType": "LOGIC_TEST",
+      "channel": "ONLINE"
+    },
+    {
+      "id": "student-015-offline-MON",
+      "studentId": "student-015",
+      "dayOfWeek": "MON",
+      "startTime": "16:00",
+      "endTime": "18:00",
+      "classType": "CARING",
+      "channel": "OFFLINE",
+      "roomId": "room-A"
+    },
+    {
+      "id": "student-015-online",
+      "studentId": "student-015",
+      "dayOfWeek": "TUE",
+      "startTime": "19:00",
+      "endTime": "20:30",
+      "classType": "LOGIC_TEST",
+      "channel": "ONLINE"
+    },
+    {
+      "id": "student-016-offline-FRI",
+      "studentId": "student-016",
+      "dayOfWeek": "FRI",
+      "startTime": "16:00",
+      "endTime": "18:00",
+      "classType": "CARING",
+      "channel": "OFFLINE",
+      "roomId": "room-A"
+    },
+    {
+      "id": "student-016-offline-THU",
+      "studentId": "student-016",
+      "dayOfWeek": "THU",
+      "startTime": "16:00",
+      "endTime": "18:00",
+      "classType": "CARING",
+      "channel": "OFFLINE",
+      "roomId": "room-A"
+    },
+    {
+      "id": "student-016-online",
+      "studentId": "student-016",
+      "dayOfWeek": "SAT",
+      "startTime": "19:00",
+      "endTime": "20:30",
+      "classType": "LOGIC_TEST",
+      "channel": "ONLINE"
+    },
+    {
+      "id": "student-017-offline-WED",
+      "studentId": "student-017",
+      "dayOfWeek": "WED",
+      "startTime": "16:00",
+      "endTime": "18:00",
+      "classType": "CARING",
+      "channel": "OFFLINE",
+      "roomId": "room-A"
+    },
+    {
+      "id": "student-017-online",
+      "studentId": "student-017",
+      "dayOfWeek": "WED",
+      "startTime": "19:00",
+      "endTime": "20:30",
+      "classType": "LOGIC_TEST",
+      "channel": "ONLINE"
+    },
+    {
+      "id": "student-018-offline-FRI",
+      "studentId": "student-018",
+      "dayOfWeek": "FRI",
+      "startTime": "16:00",
+      "endTime": "18:00",
+      "classType": "CARING",
+      "channel": "OFFLINE",
+      "roomId": "room-A"
+    },
+    {
+      "id": "student-018-online",
+      "studentId": "student-018",
+      "dayOfWeek": "SUN",
+      "startTime": "19:00",
+      "endTime": "20:30",
+      "classType": "LOGIC_TEST",
+      "channel": "ONLINE"
+    },
+    {
+      "id": "student-019-offline-MON",
+      "studentId": "student-019",
+      "dayOfWeek": "MON",
+      "startTime": "16:00",
+      "endTime": "18:00",
+      "classType": "CARING",
+      "channel": "OFFLINE",
+      "roomId": "room-A"
+    },
+    {
+      "id": "student-019-online",
+      "studentId": "student-019",
+      "dayOfWeek": "SAT",
+      "startTime": "19:00",
+      "endTime": "20:30",
+      "classType": "LOGIC_TEST",
+      "channel": "ONLINE"
+    },
+    {
+      "id": "student-020-offline-FRI",
+      "studentId": "student-020",
+      "dayOfWeek": "FRI",
+      "startTime": "16:00",
+      "endTime": "18:00",
+      "classType": "CARING",
+      "channel": "OFFLINE",
+      "roomId": "room-A"
+    },
+    {
+      "id": "student-020-offline-THU",
+      "studentId": "student-020",
+      "dayOfWeek": "THU",
+      "startTime": "16:00",
+      "endTime": "18:00",
+      "classType": "CARING",
+      "channel": "OFFLINE",
+      "roomId": "room-A"
+    },
+    {
+      "id": "student-020-online",
+      "studentId": "student-020",
+      "dayOfWeek": "SUN",
+      "startTime": "19:00",
+      "endTime": "20:30",
+      "classType": "LOGIC_TEST",
+      "channel": "ONLINE"
+    },
+    {
+      "id": "student-021-offline-THU",
+      "studentId": "student-021",
+      "dayOfWeek": "THU",
+      "startTime": "16:00",
+      "endTime": "18:00",
+      "classType": "CARING",
+      "channel": "OFFLINE",
+      "roomId": "room-A"
+    },
+    {
+      "id": "student-021-offline-WED",
+      "studentId": "student-021",
+      "dayOfWeek": "WED",
+      "startTime": "16:00",
+      "endTime": "18:00",
+      "classType": "CARING",
+      "channel": "OFFLINE",
+      "roomId": "room-A"
+    },
+    {
+      "id": "student-021-online",
+      "studentId": "student-021",
+      "dayOfWeek": "WED",
+      "startTime": "19:00",
+      "endTime": "20:30",
+      "classType": "LOGIC_TEST",
+      "channel": "ONLINE"
+    },
+    {
+      "id": "student-022-offline-THU",
+      "studentId": "student-022",
+      "dayOfWeek": "THU",
+      "startTime": "16:00",
+      "endTime": "18:00",
+      "classType": "CARING",
+      "channel": "OFFLINE",
+      "roomId": "room-A"
+    },
+    {
+      "id": "student-022-offline-TUE",
+      "studentId": "student-022",
+      "dayOfWeek": "TUE",
+      "startTime": "16:00",
+      "endTime": "18:00",
+      "classType": "CARING",
+      "channel": "OFFLINE",
+      "roomId": "room-A"
+    },
+    {
+      "id": "student-022-online",
+      "studentId": "student-022",
+      "dayOfWeek": "WED",
+      "startTime": "19:00",
+      "endTime": "20:30",
+      "classType": "LOGIC_TEST",
+      "channel": "ONLINE"
+    },
+    {
+      "id": "student-023-offline-MON",
+      "studentId": "student-023",
+      "dayOfWeek": "MON",
+      "startTime": "16:00",
+      "endTime": "18:00",
+      "classType": "CARING",
+      "channel": "OFFLINE",
+      "roomId": "room-A"
+    },
+    {
+      "id": "student-023-offline-FRI",
+      "studentId": "student-023",
+      "dayOfWeek": "FRI",
+      "startTime": "16:00",
+      "endTime": "18:00",
+      "classType": "CARING",
+      "channel": "OFFLINE",
+      "roomId": "room-A"
+    },
+    {
+      "id": "student-023-online",
+      "studentId": "student-023",
+      "dayOfWeek": "TUE",
+      "startTime": "19:00",
+      "endTime": "20:30",
+      "classType": "LOGIC_TEST",
+      "channel": "ONLINE"
+    },
+    {
+      "id": "student-024-offline-THU",
+      "studentId": "student-024",
+      "dayOfWeek": "THU",
+      "startTime": "16:00",
+      "endTime": "18:00",
+      "classType": "CARING",
+      "channel": "OFFLINE",
+      "roomId": "room-A"
+    },
+    {
+      "id": "student-024-offline-WED",
+      "studentId": "student-024",
+      "dayOfWeek": "WED",
+      "startTime": "16:00",
+      "endTime": "18:00",
+      "classType": "CARING",
+      "channel": "OFFLINE",
+      "roomId": "room-A"
+    },
+    {
+      "id": "student-024-online",
+      "studentId": "student-024",
+      "dayOfWeek": "MON",
+      "startTime": "19:00",
+      "endTime": "20:30",
+      "classType": "LOGIC_TEST",
+      "channel": "ONLINE"
+    },
+    {
+      "id": "student-025-offline-SAT",
+      "studentId": "student-025",
+      "dayOfWeek": "SAT",
+      "startTime": "16:00",
+      "endTime": "18:00",
+      "classType": "CARING",
+      "channel": "OFFLINE",
+      "roomId": "room-A"
+    },
+    {
+      "id": "student-025-online",
+      "studentId": "student-025",
+      "dayOfWeek": "SAT",
+      "startTime": "19:00",
+      "endTime": "20:30",
+      "classType": "LOGIC_TEST",
+      "channel": "ONLINE"
+    },
+    {
+      "id": "student-026-offline-FRI",
+      "studentId": "student-026",
+      "dayOfWeek": "FRI",
+      "startTime": "16:00",
+      "endTime": "18:00",
+      "classType": "CARING",
+      "channel": "OFFLINE",
+      "roomId": "room-A"
+    },
+    {
+      "id": "student-026-online",
+      "studentId": "student-026",
+      "dayOfWeek": "TUE",
+      "startTime": "19:00",
+      "endTime": "20:30",
+      "classType": "LOGIC_TEST",
+      "channel": "ONLINE"
+    },
+    {
+      "id": "student-027-offline-FRI",
+      "studentId": "student-027",
+      "dayOfWeek": "FRI",
+      "startTime": "16:00",
+      "endTime": "18:00",
+      "classType": "CARING",
+      "channel": "OFFLINE",
+      "roomId": "room-A"
+    },
+    {
+      "id": "student-027-online",
+      "studentId": "student-027",
+      "dayOfWeek": "FRI",
+      "startTime": "19:00",
+      "endTime": "20:30",
+      "classType": "LOGIC_TEST",
+      "channel": "ONLINE"
+    },
+    {
+      "id": "student-028-offline-MON",
+      "studentId": "student-028",
+      "dayOfWeek": "MON",
+      "startTime": "16:00",
+      "endTime": "18:00",
+      "classType": "CARING",
+      "channel": "OFFLINE",
+      "roomId": "room-A"
+    },
+    {
+      "id": "student-028-offline-FRI",
+      "studentId": "student-028",
+      "dayOfWeek": "FRI",
+      "startTime": "16:00",
+      "endTime": "18:00",
+      "classType": "CARING",
+      "channel": "OFFLINE",
+      "roomId": "room-A"
+    },
+    {
+      "id": "student-028-online",
+      "studentId": "student-028",
+      "dayOfWeek": "SAT",
+      "startTime": "19:00",
+      "endTime": "20:30",
+      "classType": "LOGIC_TEST",
+      "channel": "ONLINE"
+    },
+    {
+      "id": "student-029-offline-TUE",
+      "studentId": "student-029",
+      "dayOfWeek": "TUE",
+      "startTime": "16:00",
+      "endTime": "18:00",
+      "classType": "CARING",
+      "channel": "OFFLINE",
+      "roomId": "room-A"
+    },
+    {
+      "id": "student-029-offline-MON",
+      "studentId": "student-029",
+      "dayOfWeek": "MON",
+      "startTime": "16:00",
+      "endTime": "18:00",
+      "classType": "CARING",
+      "channel": "OFFLINE",
+      "roomId": "room-A"
+    },
+    {
+      "id": "student-029-online",
+      "studentId": "student-029",
+      "dayOfWeek": "WED",
+      "startTime": "19:00",
+      "endTime": "20:30",
+      "classType": "LOGIC_TEST",
+      "channel": "ONLINE"
+    },
+    {
+      "id": "student-030-offline-WED",
+      "studentId": "student-030",
+      "dayOfWeek": "WED",
+      "startTime": "16:00",
+      "endTime": "18:00",
+      "classType": "CARING",
+      "channel": "OFFLINE",
+      "roomId": "room-A"
+    },
+    {
+      "id": "student-030-offline-FRI",
+      "studentId": "student-030",
+      "dayOfWeek": "FRI",
+      "startTime": "16:00",
+      "endTime": "18:00",
+      "classType": "CARING",
+      "channel": "OFFLINE",
+      "roomId": "room-A"
+    },
+    {
+      "id": "student-030-online",
+      "studentId": "student-030",
+      "dayOfWeek": "WED",
+      "startTime": "19:00",
+      "endTime": "20:30",
+      "classType": "LOGIC_TEST",
+      "channel": "ONLINE"
+    },
+    {
+      "id": "student-031-offline-TUE",
+      "studentId": "student-031",
+      "dayOfWeek": "TUE",
+      "startTime": "16:00",
+      "endTime": "18:00",
+      "classType": "CARING",
+      "channel": "OFFLINE",
+      "roomId": "room-A"
+    },
+    {
+      "id": "student-031-online",
+      "studentId": "student-031",
+      "dayOfWeek": "THU",
+      "startTime": "19:00",
+      "endTime": "20:30",
+      "classType": "LOGIC_TEST",
+      "channel": "ONLINE"
+    },
+    {
+      "id": "student-032-offline-WED",
+      "studentId": "student-032",
+      "dayOfWeek": "WED",
+      "startTime": "16:00",
+      "endTime": "18:00",
+      "classType": "CARING",
+      "channel": "OFFLINE",
+      "roomId": "room-A"
+    },
+    {
+      "id": "student-032-online",
+      "studentId": "student-032",
+      "dayOfWeek": "SAT",
+      "startTime": "19:00",
+      "endTime": "20:30",
+      "classType": "LOGIC_TEST",
+      "channel": "ONLINE"
+    },
+    {
+      "id": "student-033-offline-THU",
+      "studentId": "student-033",
+      "dayOfWeek": "THU",
+      "startTime": "16:00",
+      "endTime": "18:00",
+      "classType": "CARING",
+      "channel": "OFFLINE",
+      "roomId": "room-A"
+    },
+    {
+      "id": "student-033-offline-WED",
+      "studentId": "student-033",
+      "dayOfWeek": "WED",
+      "startTime": "16:00",
+      "endTime": "18:00",
+      "classType": "CARING",
+      "channel": "OFFLINE",
+      "roomId": "room-A"
+    },
+    {
+      "id": "student-033-online",
+      "studentId": "student-033",
+      "dayOfWeek": "MON",
+      "startTime": "19:00",
+      "endTime": "20:30",
+      "classType": "LOGIC_TEST",
+      "channel": "ONLINE"
+    },
+    {
+      "id": "student-034-offline-TUE",
+      "studentId": "student-034",
+      "dayOfWeek": "TUE",
+      "startTime": "16:00",
+      "endTime": "18:00",
+      "classType": "CARING",
+      "channel": "OFFLINE",
+      "roomId": "room-A"
+    },
+    {
+      "id": "student-034-online",
+      "studentId": "student-034",
+      "dayOfWeek": "SAT",
+      "startTime": "19:00",
+      "endTime": "20:30",
+      "classType": "LOGIC_TEST",
+      "channel": "ONLINE"
+    },
+    {
+      "id": "student-035-offline-SAT",
+      "studentId": "student-035",
+      "dayOfWeek": "SAT",
+      "startTime": "16:00",
+      "endTime": "18:00",
+      "classType": "CARING",
+      "channel": "OFFLINE",
+      "roomId": "room-A"
+    },
+    {
+      "id": "student-035-online",
+      "studentId": "student-035",
+      "dayOfWeek": "MON",
+      "startTime": "19:00",
+      "endTime": "20:30",
+      "classType": "LOGIC_TEST",
+      "channel": "ONLINE"
+    },
+    {
+      "id": "student-037-offline-THU",
+      "studentId": "student-037",
+      "dayOfWeek": "THU",
+      "startTime": "16:00",
+      "endTime": "18:00",
+      "classType": "CARING",
+      "channel": "OFFLINE",
+      "roomId": "room-A"
+    },
+    {
+      "id": "student-037-offline-WED",
+      "studentId": "student-037",
+      "dayOfWeek": "WED",
+      "startTime": "16:00",
+      "endTime": "18:00",
+      "classType": "CARING",
+      "channel": "OFFLINE",
+      "roomId": "room-A"
+    },
+    {
+      "id": "student-037-online",
+      "studentId": "student-037",
+      "dayOfWeek": "SAT",
+      "startTime": "19:00",
+      "endTime": "20:30",
+      "classType": "LOGIC_TEST",
+      "channel": "ONLINE"
+    },
+    {
+      "id": "student-038-offline-WED",
+      "studentId": "student-038",
+      "dayOfWeek": "WED",
+      "startTime": "16:00",
+      "endTime": "18:00",
+      "classType": "CARING",
+      "channel": "OFFLINE",
+      "roomId": "room-A"
+    },
+    {
+      "id": "student-038-offline-TUE",
+      "studentId": "student-038",
+      "dayOfWeek": "TUE",
+      "startTime": "16:00",
+      "endTime": "18:00",
+      "classType": "CARING",
+      "channel": "OFFLINE",
+      "roomId": "room-A"
+    },
+    {
+      "id": "student-038-online",
+      "studentId": "student-038",
+      "dayOfWeek": "TUE",
+      "startTime": "19:00",
+      "endTime": "20:30",
+      "classType": "LOGIC_TEST",
+      "channel": "ONLINE"
+    },
+    {
+      "id": "student-039-offline-WED",
+      "studentId": "student-039",
+      "dayOfWeek": "WED",
+      "startTime": "16:00",
+      "endTime": "18:00",
+      "classType": "CARING",
+      "channel": "OFFLINE",
+      "roomId": "room-A"
+    },
+    {
+      "id": "student-039-online",
+      "studentId": "student-039",
+      "dayOfWeek": "TUE",
+      "startTime": "19:00",
+      "endTime": "20:30",
+      "classType": "LOGIC_TEST",
+      "channel": "ONLINE"
+    },
+    {
+      "id": "student-040-offline-TUE",
+      "studentId": "student-040",
+      "dayOfWeek": "TUE",
+      "startTime": "16:00",
+      "endTime": "18:00",
+      "classType": "CARING",
+      "channel": "OFFLINE",
+      "roomId": "room-A"
+    },
+    {
+      "id": "student-040-offline-MON",
+      "studentId": "student-040",
+      "dayOfWeek": "MON",
+      "startTime": "16:00",
+      "endTime": "18:00",
+      "classType": "CARING",
+      "channel": "OFFLINE",
+      "roomId": "room-A"
+    },
+    {
+      "id": "student-040-online",
+      "studentId": "student-040",
+      "dayOfWeek": "MON",
+      "startTime": "19:00",
+      "endTime": "20:30",
+      "classType": "LOGIC_TEST",
+      "channel": "ONLINE"
+    },
+    {
+      "id": "student-041-offline-WED",
+      "studentId": "student-041",
+      "dayOfWeek": "WED",
+      "startTime": "16:00",
+      "endTime": "18:00",
+      "classType": "CARING",
+      "channel": "OFFLINE",
+      "roomId": "room-A"
+    },
+    {
+      "id": "student-041-online",
+      "studentId": "student-041",
+      "dayOfWeek": "MON",
+      "startTime": "19:00",
+      "endTime": "20:30",
+      "classType": "LOGIC_TEST",
+      "channel": "ONLINE"
+    },
+    {
+      "id": "student-042-offline-THU",
+      "studentId": "student-042",
+      "dayOfWeek": "THU",
+      "startTime": "16:00",
+      "endTime": "18:00",
+      "classType": "CARING",
+      "channel": "OFFLINE",
+      "roomId": "room-A"
+    },
+    {
+      "id": "student-042-online",
+      "studentId": "student-042",
+      "dayOfWeek": "FRI",
+      "startTime": "19:00",
+      "endTime": "20:30",
+      "classType": "LOGIC_TEST",
+      "channel": "ONLINE"
+    },
+    {
+      "id": "student-043-offline-TUE",
+      "studentId": "student-043",
+      "dayOfWeek": "TUE",
+      "startTime": "16:00",
+      "endTime": "18:00",
+      "classType": "CARING",
+      "channel": "OFFLINE",
+      "roomId": "room-A"
+    },
+    {
+      "id": "student-043-online",
+      "studentId": "student-043",
+      "dayOfWeek": "WED",
+      "startTime": "19:00",
+      "endTime": "20:30",
+      "classType": "LOGIC_TEST",
+      "channel": "ONLINE"
+    },
+    {
+      "id": "student-044-offline-TUE",
+      "studentId": "student-044",
+      "dayOfWeek": "TUE",
+      "startTime": "16:00",
+      "endTime": "18:00",
+      "classType": "CARING",
+      "channel": "OFFLINE",
+      "roomId": "room-A"
+    },
+    {
+      "id": "student-044-online",
+      "studentId": "student-044",
+      "dayOfWeek": "FRI",
+      "startTime": "19:00",
+      "endTime": "20:30",
+      "classType": "LOGIC_TEST",
+      "channel": "ONLINE"
+    },
+    {
+      "id": "student-045-offline-WED",
+      "studentId": "student-045",
+      "dayOfWeek": "WED",
+      "startTime": "16:00",
+      "endTime": "18:00",
+      "classType": "CARING",
+      "channel": "OFFLINE",
+      "roomId": "room-A"
+    },
+    {
+      "id": "student-045-offline-SAT",
+      "studentId": "student-045",
+      "dayOfWeek": "SAT",
+      "startTime": "16:00",
+      "endTime": "18:00",
+      "classType": "CARING",
+      "channel": "OFFLINE",
+      "roomId": "room-A"
+    },
+    {
+      "id": "student-045-online",
+      "studentId": "student-045",
+      "dayOfWeek": "SUN",
+      "startTime": "19:00",
+      "endTime": "20:30",
+      "classType": "LOGIC_TEST",
+      "channel": "ONLINE"
+    },
+    {
+      "id": "student-046-offline-MON",
+      "studentId": "student-046",
+      "dayOfWeek": "MON",
+      "startTime": "16:00",
+      "endTime": "18:00",
+      "classType": "CARING",
+      "channel": "OFFLINE",
+      "roomId": "room-A"
+    },
+    {
+      "id": "student-046-offline-THU",
+      "studentId": "student-046",
+      "dayOfWeek": "THU",
+      "startTime": "16:00",
+      "endTime": "18:00",
+      "classType": "CARING",
+      "channel": "OFFLINE",
+      "roomId": "room-A"
+    },
+    {
+      "id": "student-046-online",
+      "studentId": "student-046",
+      "dayOfWeek": "TUE",
+      "startTime": "19:00",
+      "endTime": "20:30",
+      "classType": "LOGIC_TEST",
+      "channel": "ONLINE"
+    },
+    {
+      "id": "student-047-offline-FRI",
+      "studentId": "student-047",
+      "dayOfWeek": "FRI",
+      "startTime": "16:00",
+      "endTime": "18:00",
+      "classType": "CARING",
+      "channel": "OFFLINE",
+      "roomId": "room-A"
+    },
+    {
+      "id": "student-047-offline-WED",
+      "studentId": "student-047",
+      "dayOfWeek": "WED",
+      "startTime": "16:00",
+      "endTime": "18:00",
+      "classType": "CARING",
+      "channel": "OFFLINE",
+      "roomId": "room-A"
+    },
+    {
+      "id": "student-047-online",
+      "studentId": "student-047",
+      "dayOfWeek": "MON",
+      "startTime": "19:00",
+      "endTime": "20:30",
+      "classType": "LOGIC_TEST",
+      "channel": "ONLINE"
+    },
+    {
+      "id": "student-048-offline-FRI",
+      "studentId": "student-048",
+      "dayOfWeek": "FRI",
+      "startTime": "16:00",
+      "endTime": "18:00",
+      "classType": "CARING",
+      "channel": "OFFLINE",
+      "roomId": "room-A"
+    },
+    {
+      "id": "student-048-offline-TUE",
+      "studentId": "student-048",
+      "dayOfWeek": "TUE",
+      "startTime": "16:00",
+      "endTime": "18:00",
+      "classType": "CARING",
+      "channel": "OFFLINE",
+      "roomId": "room-A"
+    },
+    {
+      "id": "student-048-online",
+      "studentId": "student-048",
+      "dayOfWeek": "FRI",
+      "startTime": "19:00",
+      "endTime": "20:30",
+      "classType": "LOGIC_TEST",
+      "channel": "ONLINE"
+    },
+    {
+      "id": "student-049-offline-TUE",
+      "studentId": "student-049",
+      "dayOfWeek": "TUE",
+      "startTime": "16:00",
+      "endTime": "18:00",
+      "classType": "CARING",
+      "channel": "OFFLINE",
+      "roomId": "room-A"
+    },
+    {
+      "id": "student-049-online",
+      "studentId": "student-049",
+      "dayOfWeek": "SAT",
+      "startTime": "19:00",
+      "endTime": "20:30",
+      "classType": "LOGIC_TEST",
+      "channel": "ONLINE"
+    },
+    {
+      "id": "student-050-offline-THU",
+      "studentId": "student-050",
+      "dayOfWeek": "THU",
+      "startTime": "16:00",
+      "endTime": "18:00",
+      "classType": "CARING",
+      "channel": "OFFLINE",
+      "roomId": "room-A"
+    },
+    {
+      "id": "student-050-offline-FRI",
+      "studentId": "student-050",
+      "dayOfWeek": "FRI",
+      "startTime": "16:00",
+      "endTime": "18:00",
+      "classType": "CARING",
+      "channel": "OFFLINE",
+      "roomId": "room-A"
+    },
+    {
+      "id": "student-050-online",
+      "studentId": "student-050",
+      "dayOfWeek": "MON",
+      "startTime": "19:00",
+      "endTime": "20:30",
+      "classType": "LOGIC_TEST",
+      "channel": "ONLINE"
+    },
+    {
+      "id": "student-051-offline-THU",
+      "studentId": "student-051",
+      "dayOfWeek": "THU",
+      "startTime": "16:00",
+      "endTime": "18:00",
+      "classType": "CARING",
+      "channel": "OFFLINE",
+      "roomId": "room-A"
+    },
+    {
+      "id": "student-051-offline-WED",
+      "studentId": "student-051",
+      "dayOfWeek": "WED",
+      "startTime": "16:00",
+      "endTime": "18:00",
+      "classType": "CARING",
+      "channel": "OFFLINE",
+      "roomId": "room-A"
+    },
+    {
+      "id": "student-051-online",
+      "studentId": "student-051",
+      "dayOfWeek": "TUE",
+      "startTime": "19:00",
+      "endTime": "20:30",
+      "classType": "LOGIC_TEST",
+      "channel": "ONLINE"
+    },
+    {
+      "id": "student-052-offline-SAT",
+      "studentId": "student-052",
+      "dayOfWeek": "SAT",
+      "startTime": "16:00",
+      "endTime": "18:00",
+      "classType": "CARING",
+      "channel": "OFFLINE",
+      "roomId": "room-A"
+    },
+    {
+      "id": "student-052-offline-FRI",
+      "studentId": "student-052",
+      "dayOfWeek": "FRI",
+      "startTime": "16:00",
+      "endTime": "18:00",
+      "classType": "CARING",
+      "channel": "OFFLINE",
+      "roomId": "room-A"
+    },
+    {
+      "id": "student-052-online",
+      "studentId": "student-052",
+      "dayOfWeek": "WED",
+      "startTime": "19:00",
+      "endTime": "20:30",
+      "classType": "LOGIC_TEST",
+      "channel": "ONLINE"
+    },
+    {
+      "id": "student-053-offline-TUE",
+      "studentId": "student-053",
+      "dayOfWeek": "TUE",
+      "startTime": "16:00",
+      "endTime": "18:00",
+      "classType": "CARING",
+      "channel": "OFFLINE",
+      "roomId": "room-A"
+    },
+    {
+      "id": "student-053-online",
+      "studentId": "student-053",
+      "dayOfWeek": "TUE",
+      "startTime": "19:00",
+      "endTime": "20:30",
+      "classType": "LOGIC_TEST",
+      "channel": "ONLINE"
+    },
+    {
+      "id": "student-054-offline-SAT",
+      "studentId": "student-054",
+      "dayOfWeek": "SAT",
+      "startTime": "16:00",
+      "endTime": "18:00",
+      "classType": "CARING",
+      "channel": "OFFLINE",
+      "roomId": "room-A"
+    },
+    {
+      "id": "student-054-online",
+      "studentId": "student-054",
+      "dayOfWeek": "TUE",
+      "startTime": "19:00",
+      "endTime": "20:30",
+      "classType": "LOGIC_TEST",
+      "channel": "ONLINE"
+    },
+    {
+      "id": "student-055-offline-WED",
+      "studentId": "student-055",
+      "dayOfWeek": "WED",
+      "startTime": "16:00",
+      "endTime": "18:00",
+      "classType": "CARING",
+      "channel": "OFFLINE",
+      "roomId": "room-A"
+    },
+    {
+      "id": "student-055-online",
+      "studentId": "student-055",
+      "dayOfWeek": "WED",
+      "startTime": "19:00",
+      "endTime": "20:30",
+      "classType": "LOGIC_TEST",
+      "channel": "ONLINE"
+    },
+    {
+      "id": "student-056-offline-WED",
+      "studentId": "student-056",
+      "dayOfWeek": "WED",
+      "startTime": "16:00",
+      "endTime": "18:00",
+      "classType": "CARING",
+      "channel": "OFFLINE",
+      "roomId": "room-A"
+    },
+    {
+      "id": "student-056-online",
+      "studentId": "student-056",
+      "dayOfWeek": "SAT",
+      "startTime": "19:00",
+      "endTime": "20:30",
+      "classType": "LOGIC_TEST",
+      "channel": "ONLINE"
+    },
+    {
+      "id": "student-057-offline-TUE",
+      "studentId": "student-057",
+      "dayOfWeek": "TUE",
+      "startTime": "16:00",
+      "endTime": "18:00",
+      "classType": "CARING",
+      "channel": "OFFLINE",
+      "roomId": "room-A"
+    },
+    {
+      "id": "student-057-offline-WED",
+      "studentId": "student-057",
+      "dayOfWeek": "WED",
+      "startTime": "16:00",
+      "endTime": "18:00",
+      "classType": "CARING",
+      "channel": "OFFLINE",
+      "roomId": "room-A"
+    },
+    {
+      "id": "student-057-online",
+      "studentId": "student-057",
+      "dayOfWeek": "TUE",
+      "startTime": "19:00",
+      "endTime": "20:30",
+      "classType": "LOGIC_TEST",
+      "channel": "ONLINE"
+    },
+    {
+      "id": "student-058-offline-THU",
+      "studentId": "student-058",
+      "dayOfWeek": "THU",
+      "startTime": "16:00",
+      "endTime": "18:00",
+      "classType": "CARING",
+      "channel": "OFFLINE",
+      "roomId": "room-A"
+    },
+    {
+      "id": "student-058-online",
+      "studentId": "student-058",
+      "dayOfWeek": "MON",
+      "startTime": "19:00",
+      "endTime": "20:30",
+      "classType": "LOGIC_TEST",
+      "channel": "ONLINE"
+    },
+    {
+      "id": "student-059-offline-TUE",
+      "studentId": "student-059",
+      "dayOfWeek": "TUE",
+      "startTime": "16:00",
+      "endTime": "18:00",
+      "classType": "CARING",
+      "channel": "OFFLINE",
+      "roomId": "room-A"
+    },
+    {
+      "id": "student-059-online",
+      "studentId": "student-059",
+      "dayOfWeek": "SUN",
+      "startTime": "19:00",
+      "endTime": "20:30",
+      "classType": "LOGIC_TEST",
+      "channel": "ONLINE"
+    },
+    {
+      "id": "student-060-offline-SAT",
+      "studentId": "student-060",
+      "dayOfWeek": "SAT",
+      "startTime": "16:00",
+      "endTime": "18:00",
+      "classType": "CARING",
+      "channel": "OFFLINE",
+      "roomId": "room-A"
+    },
+    {
+      "id": "student-060-offline-THU",
+      "studentId": "student-060",
+      "dayOfWeek": "THU",
+      "startTime": "16:00",
+      "endTime": "18:00",
+      "classType": "CARING",
+      "channel": "OFFLINE",
+      "roomId": "room-A"
+    },
+    {
+      "id": "student-060-online",
+      "studentId": "student-060",
+      "dayOfWeek": "MON",
+      "startTime": "19:00",
+      "endTime": "20:30",
+      "classType": "LOGIC_TEST",
+      "channel": "ONLINE"
+    },
+    {
+      "id": "student-061-offline-WED",
+      "studentId": "student-061",
+      "dayOfWeek": "WED",
+      "startTime": "16:00",
+      "endTime": "18:00",
+      "classType": "CARING",
+      "channel": "OFFLINE",
+      "roomId": "room-A"
+    },
+    {
+      "id": "student-061-online",
+      "studentId": "student-061",
+      "dayOfWeek": "THU",
+      "startTime": "19:00",
+      "endTime": "20:30",
+      "classType": "LOGIC_TEST",
+      "channel": "ONLINE"
+    },
+    {
+      "id": "student-062-offline-FRI",
+      "studentId": "student-062",
+      "dayOfWeek": "FRI",
+      "startTime": "16:00",
+      "endTime": "18:00",
+      "classType": "CARING",
+      "channel": "OFFLINE",
+      "roomId": "room-A"
+    },
+    {
+      "id": "student-062-online",
+      "studentId": "student-062",
+      "dayOfWeek": "THU",
+      "startTime": "19:00",
+      "endTime": "20:30",
+      "classType": "LOGIC_TEST",
+      "channel": "ONLINE"
+    },
+    {
+      "id": "student-063-offline-MON",
+      "studentId": "student-063",
+      "dayOfWeek": "MON",
+      "startTime": "16:00",
+      "endTime": "18:00",
+      "classType": "CARING",
+      "channel": "OFFLINE",
+      "roomId": "room-A"
+    },
+    {
+      "id": "student-063-online",
+      "studentId": "student-063",
+      "dayOfWeek": "WED",
+      "startTime": "19:00",
+      "endTime": "20:30",
+      "classType": "LOGIC_TEST",
+      "channel": "ONLINE"
+    },
+    {
+      "id": "student-064-offline-WED",
+      "studentId": "student-064",
+      "dayOfWeek": "WED",
+      "startTime": "16:00",
+      "endTime": "18:00",
+      "classType": "CARING",
+      "channel": "OFFLINE",
+      "roomId": "room-A"
+    },
+    {
+      "id": "student-064-offline-FRI",
+      "studentId": "student-064",
+      "dayOfWeek": "FRI",
+      "startTime": "16:00",
+      "endTime": "18:00",
+      "classType": "CARING",
+      "channel": "OFFLINE",
+      "roomId": "room-A"
+    },
+    {
+      "id": "student-064-online",
+      "studentId": "student-064",
+      "dayOfWeek": "SUN",
+      "startTime": "19:00",
+      "endTime": "20:30",
+      "classType": "LOGIC_TEST",
+      "channel": "ONLINE"
+    },
+    {
+      "id": "student-065-offline-THU",
+      "studentId": "student-065",
+      "dayOfWeek": "THU",
+      "startTime": "16:00",
+      "endTime": "18:00",
+      "classType": "CARING",
+      "channel": "OFFLINE",
+      "roomId": "room-A"
+    },
+    {
+      "id": "student-065-online",
+      "studentId": "student-065",
+      "dayOfWeek": "SUN",
+      "startTime": "19:00",
+      "endTime": "20:30",
+      "classType": "LOGIC_TEST",
+      "channel": "ONLINE"
+    },
+    {
+      "id": "student-c22178e8-offline-MON",
+      "studentId": "student-c22178e8",
+      "dayOfWeek": "MON",
+      "startTime": "16:00",
+      "endTime": "18:00",
+      "classType": "CARING",
+      "channel": "OFFLINE",
+      "roomId": "room-A"
+    },
+    {
+      "id": "student-c22178e8-offline-WED",
+      "studentId": "student-c22178e8",
+      "dayOfWeek": "WED",
+      "startTime": "16:00",
+      "endTime": "18:00",
+      "classType": "CARING",
+      "channel": "OFFLINE",
+      "roomId": "room-A"
+    },
+    {
+      "id": "student-c22178e8-online",
+      "studentId": "student-c22178e8",
+      "dayOfWeek": "WED",
+      "startTime": "19:00",
+      "endTime": "20:30",
+      "classType": "LOGIC_TEST",
+      "channel": "ONLINE"
+    },
+    {
+      "id": "student-007-offline-WED",
+      "studentId": "student-007",
+      "dayOfWeek": "WED",
+      "startTime": "16:00",
+      "endTime": "18:00",
+      "classType": "CARING",
+      "channel": "OFFLINE",
+      "roomId": "room-A"
+    },
+    {
+      "id": "student-007-offline-SUN",
+      "studentId": "student-007",
+      "dayOfWeek": "SUN",
+      "startTime": "16:00",
+      "endTime": "18:00",
+      "classType": "CARING",
+      "channel": "OFFLINE",
+      "roomId": "room-A"
+    },
+    {
+      "id": "student-007-online-SAT-19:00",
+      "studentId": "student-007",
+      "dayOfWeek": "SAT",
+      "startTime": "19:00",
+      "endTime": "20:30",
+      "classType": "LOGIC_TEST",
+      "channel": "ONLINE"
+    },
+    {
+      "id": "student-009-offline-SUN",
+      "studentId": "student-009",
+      "dayOfWeek": "SUN",
+      "startTime": "16:00",
+      "endTime": "18:00",
+      "classType": "CARING",
+      "channel": "OFFLINE",
+      "roomId": "room-A"
+    },
+    {
+      "id": "student-009-online-THU-19:00",
+      "studentId": "student-009",
+      "dayOfWeek": "THU",
+      "startTime": "19:00",
+      "endTime": "20:30",
+      "classType": "LOGIC_TEST",
+      "channel": "ONLINE"
+    },
+    {
+      "id": "student-014-offline-THU",
+      "studentId": "student-014",
+      "dayOfWeek": "THU",
+      "startTime": "16:00",
+      "endTime": "18:00",
+      "classType": "CARING",
+      "channel": "OFFLINE",
+      "roomId": "room-A"
+    },
+    {
+      "id": "student-014-offline-SUN",
+      "studentId": "student-014",
+      "dayOfWeek": "SUN",
+      "startTime": "16:00",
+      "endTime": "18:00",
+      "classType": "CARING",
+      "channel": "OFFLINE",
+      "roomId": "room-A"
+    },
+    {
+      "id": "student-014-online-MON-19:00",
+      "studentId": "student-014",
+      "dayOfWeek": "MON",
+      "startTime": "19:00",
+      "endTime": "20:30",
+      "classType": "LOGIC_TEST",
+      "channel": "ONLINE"
+    },
+    {
+      "id": "student-036-offline-SAT",
+      "studentId": "student-036",
+      "dayOfWeek": "SAT",
+      "startTime": "16:00",
+      "endTime": "18:00",
+      "classType": "CARING",
+      "channel": "OFFLINE",
+      "roomId": "room-A"
+    },
+    {
+      "id": "student-036-offline-SUN",
+      "studentId": "student-036",
+      "dayOfWeek": "SUN",
+      "startTime": "16:00",
+      "endTime": "18:00",
+      "classType": "CARING",
+      "channel": "OFFLINE",
+      "roomId": "room-A"
+    },
+    {
+      "id": "student-036-online-FRI-19:00",
+      "studentId": "student-036",
+      "dayOfWeek": "FRI",
+      "startTime": "19:00",
+      "endTime": "20:30",
+      "classType": "LOGIC_TEST",
+      "channel": "ONLINE"
+    },
+    {
+      "id": "student-02-offline-TUE",
+      "studentId": "student-02",
+      "dayOfWeek": "TUE",
+      "startTime": "16:00",
+      "endTime": "18:00",
+      "classType": "CARING",
+      "channel": "OFFLINE",
+      "roomId": "room-A"
+    },
+    {
+      "id": "student-02-offline-WED",
+      "studentId": "student-02",
+      "dayOfWeek": "WED",
+      "startTime": "16:00",
+      "endTime": "18:00",
+      "classType": "CARING",
+      "channel": "OFFLINE",
+      "roomId": "room-A"
+    },
+    {
+      "id": "student-02-online-FRI-19:00",
+      "studentId": "student-02",
+      "dayOfWeek": "FRI",
+      "startTime": "19:00",
+      "endTime": "20:30",
+      "classType": "LOGIC_TEST",
+      "channel": "ONLINE"
+    }
+  ],
+  "sessions": [
+    {
+      "id": "session-01",
+      "date": "2024-11-19",
+      "startTime": "16:00",
+      "endTime": "18:00",
+      "classType": "CARING",
+      "roomId": "room-A",
+      "status": "SCHEDULED",
+      "zoomLink": null
+    },
+    {
+      "id": "session-02",
+      "date": "2024-11-20",
+      "startTime": "19:00",
+      "endTime": "20:30",
+      "classType": "LOGIC_TEST",
+      "roomId": null,
+      "status": "SCHEDULED",
+      "zoomLink": "https://zoom.us/j/logic-test"
+    }
+  ],
+  "sessionTeachers": [
+    {
+      "id": "st-01",
+      "sessionId": "session-01",
+      "teacherId": "teacher-offline",
+      "role": "LEAD"
+    },
+    {
+      "id": "st-02",
+      "sessionId": "session-02",
+      "teacherId": "teacher-online",
+      "role": "LEAD"
+    }
+  ],
+  "teacherShifts": [
+    {
+      "id": "shift-20251117-A-1",
+      "teacherId": "teacher-care-01",
+      "roomId": "room-A",
+      "date": "2025-11-17",
+      "startTime": "13:00",
+      "endTime": "19:00",
+      "shiftType": "CARING"
+    },
+    {
+      "id": "shift-20251117-A-2",
+      "teacherId": "teacher-care-02",
+      "roomId": "room-A",
+      "date": "2025-11-17",
+      "startTime": "15:00",
+      "endTime": "21:00",
+      "shiftType": "CARING"
+    },
+    {
+      "id": "shift-20251117-B-1",
+      "teacherId": "teacher-care-03",
+      "roomId": "room-B",
+      "date": "2025-11-17",
+      "startTime": "16:00",
+      "endTime": "20:00",
+      "shiftType": "PRACTICAL"
+    },
+    {
+      "id": "shift-20251118-A-1",
+      "teacherId": "teacher-care-04",
+      "roomId": "room-A",
+      "date": "2025-11-18",
+      "startTime": "13:00",
+      "endTime": "19:30",
+      "shiftType": "CARING"
+    },
+    {
+      "id": "shift-20251118-A-2",
+      "teacherId": "teacher-care-05",
+      "roomId": "room-A",
+      "date": "2025-11-18",
+      "startTime": "15:00",
+      "endTime": "21:00",
+      "shiftType": "CARING"
+    },
+    {
+      "id": "shift-20251118-B-1",
+      "teacherId": "teacher-care-06",
+      "roomId": "room-B",
+      "date": "2025-11-18",
+      "startTime": "16:00",
+      "endTime": "20:00",
+      "shiftType": "PRACTICAL"
+    },
+    {
+      "id": "shift-20251119-A-1",
+      "teacherId": "teacher-combo-01",
+      "roomId": "room-A",
+      "date": "2025-11-19",
+      "startTime": "13:30",
+      "endTime": "19:30",
+      "shiftType": "CARING"
+    },
+    {
+      "id": "shift-20251119-B-1",
+      "teacherId": "teacher-care-01",
+      "roomId": "room-B",
+      "date": "2025-11-19",
+      "startTime": "16:00",
+      "endTime": "20:30",
+      "shiftType": "PRACTICAL"
+    },
+    {
+      "id": "shift-20251120-A-1",
+      "teacherId": "teacher-combo-02",
+      "roomId": "room-A",
+      "date": "2025-11-20",
+      "startTime": "14:00",
+      "endTime": "20:00",
+      "shiftType": "CARING"
+    },
+    {
+      "id": "shift-20251121-B-1",
+      "teacherId": "teacher-care-02",
+      "roomId": "room-B",
+      "date": "2025-11-21",
+      "startTime": "16:00",
+      "endTime": "20:00",
+      "shiftType": "PRACTICAL"
+    },
+    {
+      "id": "shift-81351924",
+      "teacherId": "teacher-care-02",
+      "roomId": "room-A",
+      "date": "2025-11-10",
+      "startTime": "16:00",
+      "endTime": "21:00",
+      "shiftType": "CARING"
+    },
+    {
+      "id": "shift-515ffb1b",
+      "teacherId": "teacher-care-03",
+      "roomId": "room-A",
+      "date": "2025-11-10",
+      "startTime": "16:00",
+      "endTime": "21:00",
+      "shiftType": "CARING"
+    },
+    {
+      "id": "shift-639046e1",
+      "teacherId": "teacher-care-03",
+      "roomId": "room-B",
+      "date": "2025-11-10",
+      "startTime": "16:00",
+      "endTime": "21:00",
+      "shiftType": "CARING"
+    },
+    {
+      "teacherId": "teacher-offline",
+      "roomId": "room-A",
+      "date": "2025-11-24",
+      "startTime": "16:00",
+      "endTime": "21:00",
+      "shiftType": "CARING",
+      "id": "shift-bb32634e"
+    },
+    {
+      "teacherId": "teacher-care-01",
+      "roomId": "room-A",
+      "date": "2025-11-24",
+      "startTime": "16:00",
+      "endTime": "21:00",
+      "shiftType": "CARING",
+      "id": "shift-9ce785ee"
+    },
+    {
+      "teacherId": "teacher-care-03",
+      "roomId": "room-B",
+      "date": "2025-11-24",
+      "startTime": "16:00",
+      "endTime": "21:00",
+      "shiftType": "CARING",
+      "id": "shift-4696462b"
+    },
+    {
+      "teacherId": "teacher-care-02",
+      "roomId": "room-A",
+      "date": "2025-11-25",
+      "startTime": "16:00",
+      "endTime": "21:00",
+      "shiftType": "CARING",
+      "id": "shift-7d3966f4"
+    },
+    {
+      "teacherId": "teacher-care-04",
+      "roomId": "room-A",
+      "date": "2025-11-25",
+      "startTime": "16:00",
+      "endTime": "21:00",
+      "shiftType": "CARING",
+      "id": "shift-ab388d29"
+    },
+    {
+      "teacherId": "teacher-combo-01",
+      "roomId": "room-A",
+      "date": "2025-11-26",
+      "startTime": "16:00",
+      "endTime": "21:00",
+      "shiftType": "CARING",
+      "id": "shift-598726ff"
+    },
+    {
+      "teacherId": "teacher-offline",
+      "roomId": "room-A",
+      "date": "2025-11-26",
+      "startTime": "16:00",
+      "endTime": "21:00",
+      "shiftType": "CARING",
+      "id": "shift-df44cae2"
+    },
+    {
+      "teacherId": "teacher-care-01",
+      "roomId": "room-B",
+      "date": "2025-11-26",
+      "startTime": "16:00",
+      "endTime": "21:00",
+      "shiftType": "CARING",
+      "id": "shift-00ba2d95"
+    },
+    {
+      "teacherId": "teacher-care-06",
+      "roomId": "room-A",
+      "date": "2025-11-27",
+      "startTime": "16:00",
+      "endTime": "21:00",
+      "shiftType": "CARING",
+      "id": "shift-d79fd8e2"
+    },
+    {
+      "teacherId": "teacher-combo-02",
+      "roomId": "room-A",
+      "date": "2025-11-27",
+      "startTime": "16:00",
+      "endTime": "21:00",
+      "shiftType": "CARING",
+      "id": "shift-4ee1c14b"
+    },
+    {
+      "teacherId": "teacher-care-02",
+      "roomId": "room-B",
+      "date": "2025-11-27",
+      "startTime": "16:00",
+      "endTime": "21:00",
+      "shiftType": "CARING",
+      "id": "shift-11810d79"
+    },
+    {
+      "teacherId": "teacher-care-03",
+      "roomId": "room-A",
+      "date": "2025-11-28",
+      "startTime": "16:00",
+      "endTime": "21:00",
+      "shiftType": "CARING",
+      "id": "shift-378ad289"
+    },
+    {
+      "teacherId": "teacher-care-04",
+      "roomId": "room-A",
+      "date": "2025-11-28",
+      "startTime": "16:00",
+      "endTime": "21:00",
+      "shiftType": "CARING",
+      "id": "shift-0c8b5214"
+    },
+    {
+      "teacherId": "teacher-care-05",
+      "roomId": "room-B",
+      "date": "2025-11-28",
+      "startTime": "16:00",
+      "endTime": "21:00",
+      "shiftType": "CARING",
+      "id": "shift-772e20eb"
+    },
+    {
+      "teacherId": "teacher-care-06",
+      "roomId": "room-A",
+      "date": "2025-11-29",
+      "startTime": "16:00",
+      "endTime": "21:00",
+      "shiftType": "CARING",
+      "id": "shift-105911aa"
+    },
+    {
+      "teacherId": "teacher-combo-01",
+      "roomId": "room-A",
+      "date": "2025-11-29",
+      "startTime": "16:00",
+      "endTime": "21:00",
+      "shiftType": "CARING",
+      "id": "shift-4664f493"
+    },
+    {
+      "teacherId": "teacher-combo-02",
+      "roomId": "room-B",
+      "date": "2025-11-29",
+      "startTime": "16:00",
+      "endTime": "21:00",
+      "shiftType": "CARING",
+      "id": "shift-80aa717c"
+    },
+    {
+      "id": "shift-29467e5d",
+      "teacherId": "teacher-combo-02",
+      "roomId": "room-B",
+      "date": "2025-11-25",
+      "startTime": "16:00",
+      "endTime": "21:00",
+      "shiftType": "CARING"
+    },
+    {
+      "id": "shift-72a44123",
+      "teacherId": "teacher-offline",
+      "roomId": "room-A",
+      "date": "2025-12-30",
+      "startTime": "16:00",
+      "endTime": "21:00",
+      "shiftType": "CARING"
+    },
+    {
+      "id": "shift-1bc5e23f",
+      "teacherId": "teacher-offline",
+      "roomId": "room-B",
+      "date": "2025-12-30",
+      "startTime": "16:00",
+      "endTime": "21:00",
+      "shiftType": "CARING"
+    }
+  ],
+  "teacherWorkSchedules": [
+    {
+      "id": "work-schedule-01",
+      "teacherId": "teacher-offline",
+      "weekStartDate": "2025-11-24",
+      "availableDays": [
+        "MON",
+        "TUE",
+        "WED",
+        "THU",
+        "FRI"
+      ],
+      "updatedAt": "2025-11-25T10:00:00.000Z"
+    },
+    {
+      "id": "work-schedule-02",
+      "teacherId": "teacher-care-01",
+      "weekStartDate": "2025-11-24",
+      "availableDays": [
+        "MON",
+        "TUE",
+        "WED",
+        "SAT"
+      ],
+      "updatedAt": "2025-11-25T10:00:00.000Z"
+    },
+    {
+      "id": "work-schedule-03",
+      "teacherId": "teacher-care-02",
+      "weekStartDate": "2025-11-24",
+      "availableDays": [
+        "TUE",
+        "WED",
+        "THU",
+        "FRI",
+        "SAT"
+      ],
+      "updatedAt": "2025-11-25T10:00:00.000Z"
+    },
+    {
+      "id": "work-schedule-04",
+      "teacherId": "teacher-care-03",
+      "weekStartDate": "2025-11-24",
+      "availableDays": [
+        "MON",
+        "WED",
+        "THU",
+        "FRI"
+      ],
+      "updatedAt": "2025-11-25T10:00:00.000Z"
+    },
+    {
+      "id": "work-schedule-05",
+      "teacherId": "teacher-care-04",
+      "weekStartDate": "2025-11-24",
+      "availableDays": [
+        "MON",
+        "TUE",
+        "THU",
+        "FRI",
+        "SAT"
+      ],
+      "updatedAt": "2025-11-25T10:00:00.000Z"
+    },
+    {
+      "id": "work-schedule-06",
+      "teacherId": "teacher-care-05",
+      "weekStartDate": "2025-11-24",
+      "availableDays": [
+        "TUE",
+        "WED",
+        "FRI",
+        "SAT"
+      ],
+      "updatedAt": "2025-11-25T10:00:00.000Z"
+    },
+    {
+      "id": "work-schedule-07",
+      "teacherId": "teacher-care-06",
+      "weekStartDate": "2025-11-24",
+      "availableDays": [
+        "MON",
+        "TUE",
+        "THU",
+        "SAT"
+      ],
+      "updatedAt": "2025-11-25T10:00:00.000Z"
+    },
+    {
+      "id": "work-schedule-08",
+      "teacherId": "teacher-combo-01",
+      "weekStartDate": "2025-11-24",
+      "availableDays": [
+        "MON",
+        "WED",
+        "FRI",
+        "SAT"
+      ],
+      "updatedAt": "2025-11-25T10:00:00.000Z"
+    },
+    {
+      "id": "work-schedule-09",
+      "teacherId": "teacher-combo-02",
+      "weekStartDate": "2025-11-24",
+      "availableDays": [
+        "TUE",
+        "THU",
+        "FRI",
+        "SAT"
+      ],
+      "updatedAt": "2025-11-25T10:00:00.000Z"
+    }
+  ],
+  "attendanceRecords": [
+    {
+      "id": "att-01",
+      "studentId": "student-01",
+      "sessionId": "session-01",
+      "status": "PRESENT",
+      "checkTime": "2024-11-19T16:02:00+09:00",
+      "source": "TABLET"
+    },
+    {
+      "id": "att-02",
+      "studentId": "student-02",
+      "sessionId": "session-02",
+      "status": "PLANNED",
+      "checkTime": null,
+      "source": "SYSTEM"
+    }
+  ],
+  "absenceCases": [
+    {
+      "id": "abs-01",
+      "studentId": "student-02",
+      "sessionId": "session-02",
+      "status": "REQUESTED",
+      "notes": "가족 행사",
+      "staffId": "staff-1",
+      "createdAt": "2024-11-18T04:00:00Z"
+    }
+  ],
+  "homeworkPlans": [
+    {
+      "id": "hw-plan-01",
+      "studentId": "student-01",
+      "weekId": "2024-W46",
+      "createdAt": "2024-11-11T05:00:00Z",
+      "totalLines": 5
+    }
+  ],
+  "homeworkItems": [
+    {
+      "id": "hw-item-01",
+      "planId": "hw-plan-01",
+      "date": "2024-11-12",
+      "type": "영상",
+      "lessonUnitId": "lesson-01",
+      "order": 1,
+      "description": "영상 1강"
+    },
+    {
+      "id": "hw-item-02",
+      "planId": "hw-plan-01",
+      "date": "2024-11-13",
+      "type": "바인더",
+      "lessonUnitId": "lesson-01",
+      "order": 2,
+      "description": "바인더 P15-18"
+    }
+  ],
+  "homeworkSubmissions": [
+    {
+      "id": "hw-sub-01",
+      "studentId": "student-01",
+      "homeworkItemId": "hw-item-01",
+      "status": "DONE",
+      "submittedAt": "2024-11-12T23:00:00Z",
+      "channel": "Tablet",
+      "fileUrl": null,
+      "verified": true
+    }
+  ],
+  "lessonProgress": [
+    {
+      "id": "progress-01",
+      "studentId": "student-01",
+      "lessonUnitId": "lesson-01",
+      "phase": "BINDER_DONE",
+      "updatedAt": "2024-11-13T06:00:00Z"
+    }
+  ],
+  "testTemplates": [
+    {
+      "id": "test-template-prac",
+      "name": "실전 11월 모의",
+      "type": "PRACTICAL",
+      "totalQuestions": 25,
+      "sections": [
+        {
+          "name": "기본",
+          "questions": 10
+        },
+        {
+          "name": "심화",
+          "questions": 15
+        }
+      ]
+    },
+    {
+      "id": "test-template-logic",
+      "name": "로직 6단계",
+      "type": "LOGIC",
+      "totalQuestions": 15,
+      "sections": [
+        {
+          "name": "연산",
+          "questions": 8
+        },
+        {
+          "name": "사고력",
+          "questions": 7
+        }
+      ]
+    }
+  ],
+  "testPapers": [
+    {
+      "id": "paper-01",
+      "sessionId": "session-01",
+      "studentId": "student-01",
+      "templateId": "test-template-prac",
+      "status": "GRADED"
+    }
+  ],
+  "testResults": [
+    {
+      "id": "result-01",
+      "testPaperId": "paper-01",
+      "correct": 20,
+      "total": 25,
+      "difficulty": "B",
+      "sectionScores": {
+        "기본": 9,
+        "심화": 11
+      }
+    }
+  ],
+  "logicTestResults": [
+    {
+      "id": "logic-01",
+      "sessionId": "session-02",
+      "studentId": "student-02",
+      "homeworkCompletedCount": 4,
+      "homeworkTotalCount": 5,
+      "summaryText": "숙제 80%, 추론 추가 필요",
+      "attendance": "예정"
+    }
+  ],
+  "checklistTemplates": [
+    {
+      "id": "checklist-care",
+      "name": "케어링 점검",
+      "fields": [
+        {
+          "id": "focus",
+          "label": "집중도",
+          "type": "scale"
+        },
+        {
+          "id": "questions",
+          "label": "질문 수",
+          "type": "number"
+        }
+      ]
+    }
+  ],
+  "checklistResponses": [
+    {
+      "id": "chk-res-01",
+      "templateId": "checklist-care",
+      "sessionId": "session-01",
+      "teacherId": "teacher-offline",
+      "payload": {
+        "focus": 4,
+        "questions": 2
+      },
+      "submittedAt": "2024-11-19T18:05:00+09:00"
+    }
+  ],
+  "parentReports": [
+    {
+      "id": "report-01",
+      "studentId": "student-01",
+      "weekId": "2024-W46",
+      "attendanceRate": 100,
+      "homeworkRate": 80,
+      "progressNote": "분수 파트 안정화",
+      "detail": "실전 대비 연산을 강화했습니다.",
+      "teacherId": "teacher-online",
+      "status": "DRAFT",
+      "updatedAt": "2024-11-15T07:00:00Z"
+    }
+  ],
+  "notificationTemplates": [
+    {
+      "id": "noti-template-abs",
+      "title": "결석 안내",
+      "channel": "kakao",
+      "body": "{{studentName}} 학생 결석 처리 완료",
+      "variables": [
+        "studentName",
+        "sessionDate"
+      ]
+    }
+  ],
+  "notificationLogs": [
+    {
+      "id": "noti-log-01",
+      "templateId": "noti-template-abs",
+      "targetType": "PARENT",
+      "targetId": "parent-01",
+      "channel": "kakao",
+      "payload": {
+        "studentName": "윤하린",
+        "sessionDate": "11/19"
+      },
+      "status": "SENT",
+      "sentAt": "2024-11-19T09:00:00Z"
+    }
+  ],
+  "feedback": [
+    {
+      "id": "feedback-01",
+      "teacherId": "teacher-offline",
+      "studentId": "student-01",
+      "date": "2024-11-19",
+      "content": "집중력 향상, 다음주 실전 추가",
+      "visibility": "INTERNAL"
+    }
+  ],
+  "teacherEvaluations": [
+    {
+      "id": "evaluation-01",
+      "teacherId": "teacher-offline",
+      "studentId": "student-01",
+      "score": 4.5,
+      "comment": "친절하고 디테일",
+      "submittedAt": "2024-11-01T02:00:00Z"
+    }
+  ],
+  "teacherAwards": [
+    {
+      "id": "award-01",
+      "teacherId": "teacher-online",
+      "month": "2024-10",
+      "title": "이달의 로직",
+      "description": "학부모 레포트 만족도 98%"
+    }
+  ],
+  "channelAccounts": [
+    {
+      "id": "channel-01",
+      "ownerType": "Student",
+      "ownerId": "student-01",
+      "channelType": "kakao",
+      "channelUserId": "@stu01"
+    }
+  ],
+  "auditLogs": [
+    {
+      "actorId": "user-super",
+      "actorName": "로지컬 운영관리자",
+      "actorRole": "SUPER",
+      "entity": "system",
+      "action": "LOGIN",
+      "id": "audit-bd0265c5",
+      "timestamp": "2025-11-16T10:53:28.600Z"
+    },
+    {
+      "actorId": "user-super",
+      "actorName": "로지컬 운영관리자",
+      "actorRole": "SUPER",
+      "entity": "student",
+      "entityId": "student-c22178e8",
+      "action": "CREATE",
+      "id": "audit-165ee98e",
+      "timestamp": "2025-11-16T11:57:04.808Z"
+    },
+    {
+      "actorId": "user-super",
+      "actorName": "로지컬 운영관리자",
+      "actorRole": "SUPER",
+      "entity": "student",
+      "entityId": "student-01",
+      "action": "UPDATE",
+      "id": "audit-a666fec5",
+      "timestamp": "2025-11-16T12:09:36.242Z"
+    },
+    {
+      "actorId": "user-super",
+      "actorName": "로지컬 운영관리자",
+      "actorRole": "SUPER",
+      "entity": "room",
+      "entityId": "room-A",
+      "action": "UPDATE",
+      "id": "audit-d8e637c0",
+      "timestamp": "2025-11-16T12:25:18.771Z"
+    },
+    {
+      "actorId": "user-super",
+      "actorName": "로지컬 운영관리자",
+      "actorRole": "SUPER",
+      "entity": "room",
+      "entityId": "room-B",
+      "action": "UPDATE",
+      "id": "audit-533a020a",
+      "timestamp": "2025-11-16T12:26:09.214Z"
+    },
+    {
+      "actorId": "user-super",
+      "actorName": "로지컬 운영관리자",
+      "actorRole": "SUPER",
+      "entity": "room",
+      "entityId": "room-B",
+      "action": "UPDATE",
+      "id": "audit-379d1e57",
+      "timestamp": "2025-11-16T12:26:16.913Z"
+    },
+    {
+      "actorId": "user-super",
+      "actorName": "로지컬 운영관리자",
+      "actorRole": "SUPER",
+      "entity": "student",
+      "entityId": "student-007",
+      "action": "UPDATE",
+      "id": "audit-140c2218",
+      "timestamp": "2025-11-16T12:50:53.882Z"
+    },
+    {
+      "actorId": "user-super",
+      "actorName": "로지컬 운영관리자",
+      "actorRole": "SUPER",
+      "entity": "sessionTime",
+      "entityId": "session-time-01",
+      "action": "DELETE",
+      "id": "audit-2de4c9f7",
+      "timestamp": "2025-11-16T13:08:02.174Z"
+    },
+    {
+      "actorId": "user-super",
+      "actorName": "로지컬 운영관리자",
+      "actorRole": "SUPER",
+      "entity": "sessionTime",
+      "entityId": "session-time-02",
+      "action": "UPDATE",
+      "id": "audit-dc32a312",
+      "timestamp": "2025-11-16T13:10:44.347Z"
+    },
+    {
+      "actorId": "user-super",
+      "actorName": "로지컬 운영관리자",
+      "actorRole": "SUPER",
+      "entity": "student",
+      "entityId": "student-009",
+      "action": "UPDATE",
+      "id": "audit-21a811ef",
+      "timestamp": "2025-11-16T13:11:22.725Z"
+    },
+    {
+      "actorId": "user-super",
+      "actorName": "로지컬 운영관리자",
+      "actorRole": "SUPER",
+      "entity": "student",
+      "entityId": "student-014",
+      "action": "UPDATE",
+      "id": "audit-bcce14f2",
+      "timestamp": "2025-11-16T13:11:35.757Z"
+    },
+    {
+      "actorId": "user-super",
+      "actorName": "로지컬 운영관리자",
+      "actorRole": "SUPER",
+      "entity": "student",
+      "entityId": "student-036",
+      "action": "UPDATE",
+      "id": "audit-fef24fe6",
+      "timestamp": "2025-11-16T13:11:47.432Z"
+    },
+    {
+      "actorId": "user-super",
+      "actorName": "로지컬 운영관리자",
+      "actorRole": "SUPER",
+      "entity": "student",
+      "entityId": "student-036",
+      "action": "UPDATE",
+      "id": "audit-7ea409c9",
+      "timestamp": "2025-11-16T13:11:50.359Z"
+    },
+    {
+      "actorId": "user-super",
+      "actorName": "로지컬 운영관리자",
+      "actorRole": "SUPER",
+      "entity": "studentDailyStatus",
+      "entityId": "student-007",
+      "action": "UPSERT",
+      "id": "audit-fda9d015",
+      "timestamp": "2025-11-16T13:45:12.407Z"
+    },
+    {
+      "actorId": "user-super",
+      "actorName": "로지컬 운영관리자",
+      "actorRole": "SUPER",
+      "entity": "studentDailyStatus",
+      "entityId": "student-007",
+      "action": "UPSERT",
+      "id": "audit-fa15e067",
+      "timestamp": "2025-11-16T13:45:14.054Z"
+    },
+    {
+      "actorId": "user-super",
+      "actorName": "로지컬 운영관리자",
+      "actorRole": "SUPER",
+      "entity": "studentDailyStatus",
+      "entityId": "student-007",
+      "action": "UPSERT",
+      "id": "audit-a7d998a3",
+      "timestamp": "2025-11-16T13:45:15.941Z"
+    },
+    {
+      "actorId": "user-super",
+      "actorName": "로지컬 운영관리자",
+      "actorRole": "SUPER",
+      "entity": "studentDailyStatus",
+      "entityId": "student-006",
+      "action": "UPSERT",
+      "id": "audit-0792da02",
+      "timestamp": "2025-11-16T13:55:19.875Z"
+    },
+    {
+      "actorId": "user-super",
+      "actorName": "로지컬 운영관리자",
+      "actorRole": "SUPER",
+      "entity": "student",
+      "entityId": "student-02",
+      "action": "UPDATE",
+      "id": "audit-3c7cbaa8",
+      "timestamp": "2025-11-16T14:00:26.400Z"
+    },
+    {
+      "actorId": "user-super",
+      "actorName": "로지컬 운영관리자",
+      "actorRole": "SUPER",
+      "entity": "studentScheduleOverride",
+      "entityId": "student-005",
+      "action": "RESCHEDULE",
+      "payload": {
+        "studentId": "student-005",
+        "weekStartDate": "2025-11-10",
+        "originalDayOfWeek": "MON",
+        "targetDayOfWeek": "SUN",
+        "targetDate": "2025-11-16",
+        "reason": "가족행사",
+        "overrideId": null
+      },
+      "id": "audit-2761b143",
+      "timestamp": "2025-11-16T14:09:22.487Z"
+    },
+    {
+      "actorId": "user-super",
+      "actorName": "로지컬 운영관리자",
+      "actorRole": "SUPER",
+      "entity": "teacherShift",
+      "entityId": "shift-81351924",
+      "action": "CREATE",
+      "id": "audit-a400c35e",
+      "timestamp": "2025-11-16T14:32:51.843Z"
+    },
+    {
+      "actorId": "user-super",
+      "actorName": "로지컬 운영관리자",
+      "actorRole": "SUPER",
+      "entity": "teacherShift",
+      "entityId": "shift-515ffb1b",
+      "action": "CREATE",
+      "id": "audit-59ccafd9",
+      "timestamp": "2025-11-16T14:32:56.117Z"
+    },
+    {
+      "actorId": "user-super",
+      "actorName": "로지컬 운영관리자",
+      "actorRole": "SUPER",
+      "entity": "teacherShift",
+      "entityId": "shift-639046e1",
+      "action": "CREATE",
+      "id": "audit-1229ad0e",
+      "timestamp": "2025-11-16T14:33:03.224Z"
+    },
+    {
+      "actorId": "user-super",
+      "actorName": "로지컬 운영관리자",
+      "actorRole": "SUPER",
+      "entity": "studentScheduleOverride",
+      "entityId": "student-064",
+      "action": "RESCHEDULE",
+      "payload": {
+        "studentId": "student-064",
+        "weekStartDate": "2025-11-10",
+        "originalDayOfWeek": "WED",
+        "targetDayOfWeek": "WED",
+        "targetDate": "2025-11-12",
+        "reason": "",
+        "overrideId": null,
+        "targetRoomId": "room-B"
+      },
+      "id": "audit-619217e3",
+      "timestamp": "2025-11-16T14:56:00.381Z"
+    },
+    {
+      "actorId": "user-super",
+      "actorName": "로지컬 운영관리자",
+      "actorRole": "SUPER",
+      "entity": "studentScheduleOverride",
+      "entityId": "student-061",
+      "action": "RESCHEDULE",
+      "payload": {
+        "studentId": "student-061",
+        "weekStartDate": "2025-11-10",
+        "originalDayOfWeek": "WED",
+        "targetDayOfWeek": "WED",
+        "targetDate": "2025-11-12",
+        "reason": "",
+        "overrideId": null,
+        "targetRoomId": "room-B"
+      },
+      "id": "audit-d82c4329",
+      "timestamp": "2025-11-16T14:56:03.553Z"
+    },
+    {
+      "actorId": "user-super",
+      "actorName": "로지컬 운영관리자",
+      "actorRole": "SUPER",
+      "entity": "studentScheduleOverride",
+      "entityId": "student-057",
+      "action": "RESCHEDULE",
+      "payload": {
+        "studentId": "student-057",
+        "weekStartDate": "2025-11-10",
+        "originalDayOfWeek": "WED",
+        "targetDayOfWeek": "WED",
+        "targetDate": "2025-11-12",
+        "reason": "",
+        "overrideId": null,
+        "targetRoomId": "room-B"
+      },
+      "id": "audit-ea5b7a44",
+      "timestamp": "2025-11-16T14:56:06.617Z"
+    },
+    {
+      "actorId": "user-super",
+      "actorName": "로지컬 운영관리자",
+      "actorRole": "SUPER",
+      "entity": "system",
+      "action": "LOGIN",
+      "id": "audit-cf75fa65",
+      "timestamp": "2025-11-25T13:17:33.822Z"
+    },
+    {
+      "actorId": "user-super",
+      "actorName": "로지컬 운영관리자",
+      "actorRole": "SUPER",
+      "entity": "studentDailyStatus",
+      "entityId": "student-006",
+      "action": "UPSERT",
+      "id": "audit-b5035b7c",
+      "timestamp": "2025-11-25T13:29:24.290Z"
+    },
+    {
+      "actorId": "user-super",
+      "actorName": "로지컬 운영관리자",
+      "actorRole": "SUPER",
+      "entity": "studentDailyStatus",
+      "entityId": "student-006",
+      "action": "UPSERT",
+      "id": "audit-e58058dd",
+      "timestamp": "2025-11-25T13:29:25.687Z"
+    },
+    {
+      "actorId": "user-super",
+      "actorName": "로지컬 운영관리자",
+      "actorRole": "SUPER",
+      "entity": "studentDailyStatus",
+      "entityId": "student-007",
+      "action": "UPSERT",
+      "id": "audit-2b0f93b3",
+      "timestamp": "2025-11-25T13:29:59.229Z"
+    },
+    {
+      "actorId": "user-super",
+      "actorName": "로지컬 운영관리자",
+      "actorRole": "SUPER",
+      "entity": "studentDailyStatus",
+      "entityId": "student-007",
+      "action": "UPSERT",
+      "id": "audit-d2c0c3a4",
+      "timestamp": "2025-11-25T13:30:00.367Z"
+    },
+    {
+      "actorId": "user-super",
+      "actorName": "로지컬 운영관리자",
+      "actorRole": "SUPER",
+      "entity": "studentDailyStatus",
+      "entityId": "student-005",
+      "action": "UPSERT",
+      "id": "audit-bbf82ff9",
+      "timestamp": "2025-11-25T13:30:02.929Z"
+    },
+    {
+      "actorId": "user-super",
+      "actorName": "로지컬 운영관리자",
+      "actorRole": "SUPER",
+      "entity": "studentDailyStatus",
+      "entityId": "student-005",
+      "action": "UPSERT",
+      "id": "audit-43223fdd",
+      "timestamp": "2025-11-25T13:30:04.016Z"
+    },
+    {
+      "actorId": "user-super",
+      "actorName": "로지컬 운영관리자",
+      "actorRole": "SUPER",
+      "entity": "teacherShift",
+      "entityId": "shift-cf34ae38",
+      "action": "CREATE",
+      "id": "audit-cc71f9e0",
+      "timestamp": "2025-11-25T13:32:12.176Z"
+    },
+    {
+      "actorId": "user-super",
+      "actorName": "로지컬 운영관리자",
+      "actorRole": "SUPER",
+      "entity": "teacherShift",
+      "entityId": "shift-4f0a76ee",
+      "action": "CREATE",
+      "id": "audit-20316ad4",
+      "timestamp": "2025-11-25T13:32:16.572Z"
+    },
+    {
+      "actorId": "user-super",
+      "actorName": "로지컬 운영관리자",
+      "actorRole": "SUPER",
+      "entity": "teacherShift",
+      "entityId": "shift-09ea610a",
+      "action": "CREATE",
+      "id": "audit-7afe0c9c",
+      "timestamp": "2025-11-25T13:32:21.705Z"
+    },
+    {
+      "actorId": "user-super",
+      "actorName": "로지컬 운영관리자",
+      "actorRole": "SUPER",
+      "entity": "system",
+      "action": "LOGOUT",
+      "id": "audit-b37cce02",
+      "timestamp": "2025-11-25T13:41:48.370Z"
+    },
+    {
+      "actorId": "user-super",
+      "actorName": "로지컬 운영관리자",
+      "actorRole": "SUPER",
+      "entity": "system",
+      "action": "LOGIN",
+      "id": "audit-c15612cc",
+      "timestamp": "2025-11-25T13:42:00.037Z"
+    },
+    {
+      "actorId": "user-super",
+      "actorName": "로지컬 운영관리자",
+      "actorRole": "SUPER",
+      "entity": "studentScheduleOverride",
+      "entityId": "student-059",
+      "action": "RESCHEDULE",
+      "payload": {
+        "studentId": "student-059",
+        "weekStartDate": "2025-11-24",
+        "originalDayOfWeek": "TUE",
+        "targetDayOfWeek": "TUE",
+        "targetDate": "2025-11-25",
+        "reason": "",
+        "overrideId": null,
+        "targetRoomId": "room-B"
+      },
+      "id": "audit-0e49deba",
+      "timestamp": "2025-11-25T13:57:02.169Z"
+    },
+    {
+      "actorId": "user-super",
+      "actorName": "로지컬 운영관리자",
+      "actorRole": "SUPER",
+      "entity": "studentScheduleOverride",
+      "entityId": "student-057",
+      "action": "RESCHEDULE",
+      "payload": {
+        "studentId": "student-057",
+        "weekStartDate": "2025-11-24",
+        "originalDayOfWeek": "TUE",
+        "targetDayOfWeek": "TUE",
+        "targetDate": "2025-11-25",
+        "reason": "",
+        "overrideId": null,
+        "targetRoomId": "room-B"
+      },
+      "id": "audit-868e5341",
+      "timestamp": "2025-11-25T13:57:05.240Z"
+    },
+    {
+      "actorId": "user-super",
+      "actorName": "로지컬 운영관리자",
+      "actorRole": "SUPER",
+      "entity": "studentScheduleOverride",
+      "entityId": "student-065",
+      "action": "RESCHEDULE",
+      "payload": {
+        "studentId": "student-065",
+        "weekStartDate": "2025-11-24",
+        "originalDayOfWeek": "THU",
+        "targetDayOfWeek": "THU",
+        "targetDate": "2025-11-27",
+        "reason": "",
+        "overrideId": null,
+        "targetRoomId": "room-B"
+      },
+      "id": "audit-3cf332d6",
+      "timestamp": "2025-11-25T13:57:11.814Z"
+    },
+    {
+      "actorId": "user-super",
+      "actorName": "로지컬 운영관리자",
+      "actorRole": "SUPER",
+      "entity": "teacherShift",
+      "entityId": "shift-a680d50b",
+      "action": "CREATE",
+      "id": "audit-667f7fc4",
+      "timestamp": "2025-11-25T14:11:54.269Z"
+    },
+    {
+      "actorId": "user-super",
+      "actorName": "로지컬 운영관리자",
+      "actorRole": "SUPER",
+      "entity": "studentDailyStatus",
+      "entityId": "student-008",
+      "action": "UPSERT",
+      "id": "audit-5451d090",
+      "timestamp": "2025-11-25T14:25:33.896Z"
+    },
+    {
+      "actorId": "user-super",
+      "actorName": "로지컬 운영관리자",
+      "actorRole": "SUPER",
+      "entity": "studentDailyStatus",
+      "entityId": "student-008",
+      "action": "UPSERT",
+      "id": "audit-301ae993",
+      "timestamp": "2025-11-25T14:25:33.981Z"
+    },
+    {
+      "actorId": "user-super",
+      "actorName": "로지컬 운영관리자",
+      "actorRole": "SUPER",
+      "entity": "studentDailyStatus",
+      "entityId": "student-008",
+      "action": "UPSERT",
+      "id": "audit-dc3a6d10",
+      "timestamp": "2025-11-25T14:25:34.522Z"
+    },
+    {
+      "actorId": "user-super",
+      "actorName": "로지컬 운영관리자",
+      "actorRole": "SUPER",
+      "entity": "studentDailyStatus",
+      "entityId": "student-008",
+      "action": "UPSERT",
+      "id": "audit-01ceab46",
+      "timestamp": "2025-11-25T14:25:34.719Z"
+    },
+    {
+      "actorId": "user-super",
+      "actorName": "로지컬 운영관리자",
+      "actorRole": "SUPER",
+      "entity": "studentDailyStatus",
+      "entityId": "student-008",
+      "action": "UPSERT",
+      "id": "audit-8e00ed3c",
+      "timestamp": "2025-11-25T14:25:35.378Z"
+    },
+    {
+      "actorId": "user-super",
+      "actorName": "로지컬 운영관리자",
+      "actorRole": "SUPER",
+      "entity": "studentDailyStatus",
+      "entityId": "student-008",
+      "action": "UPSERT",
+      "id": "audit-e89fd402",
+      "timestamp": "2025-11-25T14:25:35.495Z"
+    },
+    {
+      "actorId": "user-super",
+      "actorName": "로지컬 운영관리자",
+      "actorRole": "SUPER",
+      "entity": "studentDailyStatus",
+      "entityId": "student-003",
+      "action": "UPSERT",
+      "id": "audit-18ad4a0d",
+      "timestamp": "2025-11-25T14:25:55.826Z"
+    },
+    {
+      "actorId": "user-super",
+      "actorName": "로지컬 운영관리자",
+      "actorRole": "SUPER",
+      "entity": "studentDailyStatus",
+      "entityId": "student-003",
+      "action": "UPSERT",
+      "id": "audit-470ae8ae",
+      "timestamp": "2025-11-25T14:25:55.902Z"
+    },
+    {
+      "actorId": "user-super",
+      "actorName": "로지컬 운영관리자",
+      "actorRole": "SUPER",
+      "entity": "studentDailyStatus",
+      "entityId": "student-003",
+      "action": "UPSERT",
+      "id": "audit-e8fb6c29",
+      "timestamp": "2025-11-25T14:25:55.994Z"
+    },
+    {
+      "actorId": "user-super",
+      "actorName": "로지컬 운영관리자",
+      "actorRole": "SUPER",
+      "entity": "studentDailyStatus",
+      "entityId": "student-003",
+      "action": "UPSERT",
+      "id": "audit-9e6dd917",
+      "timestamp": "2025-11-25T14:25:56.168Z"
+    },
+    {
+      "actorId": "user-super",
+      "actorName": "로지컬 운영관리자",
+      "actorRole": "SUPER",
+      "entity": "studentDailyStatus",
+      "entityId": "student-003",
+      "action": "UPSERT",
+      "id": "audit-a397452b",
+      "timestamp": "2025-11-25T14:25:56.965Z"
+    },
+    {
+      "actorId": "user-super",
+      "actorName": "로지컬 운영관리자",
+      "actorRole": "SUPER",
+      "entity": "studentDailyStatus",
+      "entityId": "student-003",
+      "action": "UPSERT",
+      "id": "audit-87b081de",
+      "timestamp": "2025-11-25T14:25:57.099Z"
+    },
+    {
+      "actorId": "user-super",
+      "actorName": "로지컬 운영관리자",
+      "actorRole": "SUPER",
+      "entity": "studentDailyStatus",
+      "entityId": "student-003",
+      "action": "UPSERT",
+      "id": "audit-e3349cfa",
+      "timestamp": "2025-11-25T14:25:57.273Z"
+    },
+    {
+      "actorId": "user-super",
+      "actorName": "로지컬 운영관리자",
+      "actorRole": "SUPER",
+      "entity": "studentDailyStatus",
+      "entityId": "student-003",
+      "action": "UPSERT",
+      "id": "audit-5708dfbf",
+      "timestamp": "2025-11-25T14:25:57.462Z"
+    },
+    {
+      "actorId": "user-super",
+      "actorName": "로지컬 운영관리자",
+      "actorRole": "SUPER",
+      "entity": "studentDailyStatus",
+      "entityId": "student-003",
+      "action": "UPSERT",
+      "id": "audit-e1fbb2b6",
+      "timestamp": "2025-11-25T14:25:58.188Z"
+    },
+    {
+      "actorId": "user-super",
+      "actorName": "로지컬 운영관리자",
+      "actorRole": "SUPER",
+      "entity": "studentDailyStatus",
+      "entityId": "student-003",
+      "action": "UPSERT",
+      "id": "audit-103f1251",
+      "timestamp": "2025-11-25T14:25:58.334Z"
+    },
+    {
+      "actorId": "user-super",
+      "actorName": "로지컬 운영관리자",
+      "actorRole": "SUPER",
+      "entity": "studentDailyStatus",
+      "entityId": "student-003",
+      "action": "UPSERT",
+      "id": "audit-e826f27f",
+      "timestamp": "2025-11-25T14:25:58.516Z"
+    },
+    {
+      "actorId": "user-super",
+      "actorName": "로지컬 운영관리자",
+      "actorRole": "SUPER",
+      "entity": "studentDailyStatus",
+      "entityId": "student-003",
+      "action": "UPSERT",
+      "id": "audit-faece4be",
+      "timestamp": "2025-11-25T14:25:58.621Z"
+    },
+    {
+      "actorId": "user-super",
+      "actorName": "로지컬 운영관리자",
+      "actorRole": "SUPER",
+      "entity": "studentDailyStatus",
+      "entityId": "student-003",
+      "action": "UPSERT",
+      "id": "audit-77dd9790",
+      "timestamp": "2025-11-25T14:25:59.764Z"
+    },
+    {
+      "actorId": "user-super",
+      "actorName": "로지컬 운영관리자",
+      "actorRole": "SUPER",
+      "entity": "studentDailyStatus",
+      "entityId": "student-003",
+      "action": "UPSERT",
+      "id": "audit-4ca7036a",
+      "timestamp": "2025-11-25T14:25:59.905Z"
+    },
+    {
+      "actorId": "user-super",
+      "actorName": "로지컬 운영관리자",
+      "actorRole": "SUPER",
+      "entity": "studentDailyStatus",
+      "entityId": "student-003",
+      "action": "UPSERT",
+      "id": "audit-06f3325c",
+      "timestamp": "2025-11-25T14:26:00.073Z"
+    },
+    {
+      "actorId": "user-super",
+      "actorName": "로지컬 운영관리자",
+      "actorRole": "SUPER",
+      "entity": "studentDailyStatus",
+      "entityId": "student-003",
+      "action": "UPSERT",
+      "id": "audit-051f930c",
+      "timestamp": "2025-11-25T14:26:00.270Z"
+    },
+    {
+      "actorId": "user-teacher-offline",
+      "actorName": "박케어",
+      "actorRole": "TEACHER",
+      "entity": "system",
+      "action": "LOGIN",
+      "id": "audit-36454052",
+      "timestamp": "2025-11-25T14:27:29.508Z"
+    },
+    {
+      "actorId": "user-teacher-offline",
+      "actorName": "박케어",
+      "actorRole": "TEACHER",
+      "entity": "studentDailyStatus",
+      "entityId": "student-003",
+      "action": "UPSERT",
+      "id": "audit-3d2566cf",
+      "timestamp": "2025-11-25T14:29:35.477Z"
+    },
+    {
+      "actorId": "user-teacher-offline",
+      "actorName": "박케어",
+      "actorRole": "TEACHER",
+      "entity": "studentDailyStatus",
+      "entityId": "student-003",
+      "action": "UPSERT",
+      "id": "audit-53b8a26c",
+      "timestamp": "2025-11-25T14:29:35.808Z"
+    },
+    {
+      "actorId": "user-teacher-offline",
+      "actorName": "박케어",
+      "actorRole": "TEACHER",
+      "entity": "studentDailyStatus",
+      "entityId": "student-003",
+      "action": "UPSERT",
+      "id": "audit-3f9a9b77",
+      "timestamp": "2025-11-25T14:29:36.035Z"
+    },
+    {
+      "actorId": "user-teacher-offline",
+      "actorName": "박케어",
+      "actorRole": "TEACHER",
+      "entity": "studentDailyStatus",
+      "entityId": "student-003",
+      "action": "UPSERT",
+      "id": "audit-ed257bbc",
+      "timestamp": "2025-11-25T14:29:36.147Z"
+    },
+    {
+      "actorId": "user-teacher-offline",
+      "actorName": "박케어",
+      "actorRole": "TEACHER",
+      "entity": "studentDailyStatus",
+      "entityId": "student-003",
+      "action": "UPSERT",
+      "id": "audit-83481268",
+      "timestamp": "2025-11-25T14:29:37.300Z"
+    },
+    {
+      "actorId": "user-teacher-offline",
+      "actorName": "박케어",
+      "actorRole": "TEACHER",
+      "entity": "studentDailyStatus",
+      "entityId": "student-003",
+      "action": "UPSERT",
+      "id": "audit-7e42e791",
+      "timestamp": "2025-11-25T14:29:37.435Z"
+    },
+    {
+      "actorId": "user-teacher-offline",
+      "actorName": "박케어",
+      "actorRole": "TEACHER",
+      "entity": "studentDailyStatus",
+      "entityId": "student-003",
+      "action": "UPSERT",
+      "id": "audit-bee4351b",
+      "timestamp": "2025-11-25T14:29:37.474Z"
+    },
+    {
+      "actorId": "user-teacher-offline",
+      "actorName": "박케어",
+      "actorRole": "TEACHER",
+      "entity": "studentDailyStatus",
+      "entityId": "student-003",
+      "action": "UPSERT",
+      "id": "audit-804405ab",
+      "timestamp": "2025-11-25T14:29:37.563Z"
+    },
+    {
+      "actorId": "user-super",
+      "actorName": "로지컬 운영관리자",
+      "actorRole": "SUPER",
+      "entity": "teacherShift",
+      "entityId": "shift-4f0a76ee",
+      "action": "DELETE",
+      "id": "audit-d62fc9ee",
+      "timestamp": "2025-11-25T14:30:51.891Z"
+    },
+    {
+      "actorId": "user-super",
+      "actorName": "로지컬 운영관리자",
+      "actorRole": "SUPER",
+      "entity": "teacherShift",
+      "entityId": "shift-92288ad9",
+      "action": "CREATE",
+      "id": "audit-4112c00f",
+      "timestamp": "2025-11-25T14:31:02.703Z"
+    },
+    {
+      "actorId": "user-super",
+      "actorName": "로지컬 운영관리자",
+      "actorRole": "SUPER",
+      "entity": "teacherShift",
+      "entityId": "shift-152d0256",
+      "action": "CREATE",
+      "id": "audit-18fdd499",
+      "timestamp": "2025-11-25T14:31:08.523Z"
+    },
+    {
+      "actorId": "user-super",
+      "actorName": "로지컬 운영관리자",
+      "actorRole": "SUPER",
+      "entity": "teacherShift",
+      "entityId": "shift-9a032609",
+      "action": "CREATE",
+      "id": "audit-5b992bc0",
+      "timestamp": "2025-11-25T14:31:14.582Z"
+    },
+    {
+      "actorId": "user-super",
+      "actorName": "로지컬 운영관리자",
+      "actorRole": "SUPER",
+      "entity": "teacherShift",
+      "entityId": "shift-deb5ad53",
+      "action": "CREATE",
+      "id": "audit-015d6a8e",
+      "timestamp": "2025-11-25T14:31:19.780Z"
+    },
+    {
+      "actorId": "user-teacher-offline",
+      "actorName": "박케어",
+      "actorRole": "TEACHER",
+      "entity": "system",
+      "action": "LOGOUT",
+      "id": "audit-76efc69f",
+      "timestamp": "2025-11-25T14:33:11.365Z"
+    },
+    {
+      "actorId": "user-teacher-offline",
+      "actorName": "박케어",
+      "actorRole": "TEACHER",
+      "entity": "system",
+      "action": "LOGIN",
+      "id": "audit-d52b7132",
+      "timestamp": "2025-11-25T14:33:19.319Z"
+    },
+    {
+      "actorId": "user-super",
+      "actorName": "로지컬 운영관리자",
+      "actorRole": "SUPER",
+      "entity": "teacherShift",
+      "entityId": "shift-c2335e89",
+      "action": "CREATE",
+      "id": "audit-7d091b32",
+      "timestamp": "2025-11-25T14:35:14.040Z"
+    },
+    {
+      "actorId": "user-super",
+      "actorName": "로지컬 운영관리자",
+      "actorRole": "SUPER",
+      "entity": "sessionTime",
+      "action": "CREATE",
+      "id": "audit-6aa3c546",
+      "timestamp": "2025-11-25T14:49:49.754Z"
+    },
+    {
+      "actorId": "user-teacher-offline",
+      "actorName": "박케어",
+      "actorRole": "TEACHER",
+      "entity": "teacherWorkSchedule",
+      "entityId": "teacher-offline",
+      "action": "CREATE",
+      "payload": {
+        "weekStartDate": "2025-11-24",
+        "availableDays": [
+          "SUN",
+          "MON",
+          "TUE",
+          "WED",
+          "THU"
+        ]
+      },
+      "id": "audit-2940ba6a",
+      "timestamp": "2025-11-25T14:53:32.163Z"
+    },
+    {
+      "actorId": "user-teacher-offline",
+      "actorName": "박케어",
+      "actorRole": "TEACHER",
+      "entity": "teacherWorkSchedule",
+      "entityId": "teacher-offline",
+      "action": "CREATE",
+      "payload": {
+        "weekStartDate": "2025-12-01",
+        "availableDays": [
+          "SUN",
+          "MON",
+          "THU"
+        ]
+      },
+      "id": "audit-d0b69071",
+      "timestamp": "2025-11-25T14:53:39.824Z"
+    },
+    {
+      "actorId": "user-super",
+      "actorName": "로지컬 운영관리자",
+      "actorRole": "SUPER",
+      "entity": "teacherShift",
+      "entityId": "shift-a680d50b",
+      "action": "DELETE",
+      "id": "audit-948ee940",
+      "timestamp": "2025-11-25T14:57:40.365Z"
+    },
+    {
+      "actorId": "user-super",
+      "actorName": "로지컬 운영관리자",
+      "actorRole": "SUPER",
+      "entity": "teacherShift",
+      "entityId": "shift-cf34ae38",
+      "action": "DELETE",
+      "id": "audit-52a4aca8",
+      "timestamp": "2025-11-25T14:57:41.456Z"
+    },
+    {
+      "actorId": "user-super",
+      "actorName": "로지컬 운영관리자",
+      "actorRole": "SUPER",
+      "entity": "teacherShift",
+      "entityId": "shift-09ea610a",
+      "action": "DELETE",
+      "id": "audit-3d324d6e",
+      "timestamp": "2025-11-25T14:57:41.853Z"
+    },
+    {
+      "actorId": "user-super",
+      "actorName": "로지컬 운영관리자",
+      "actorRole": "SUPER",
+      "entity": "teacherShift",
+      "entityId": "shift-92288ad9",
+      "action": "DELETE",
+      "id": "audit-99fb9508",
+      "timestamp": "2025-11-25T14:57:43.192Z"
+    },
+    {
+      "actorId": "user-super",
+      "actorName": "로지컬 운영관리자",
+      "actorRole": "SUPER",
+      "entity": "teacherShift",
+      "entityId": "shift-152d0256",
+      "action": "DELETE",
+      "id": "audit-a98520c5",
+      "timestamp": "2025-11-25T14:57:44.031Z"
+    },
+    {
+      "actorId": "user-super",
+      "actorName": "로지컬 운영관리자",
+      "actorRole": "SUPER",
+      "entity": "teacherShift",
+      "entityId": "shift-9a032609",
+      "action": "DELETE",
+      "id": "audit-de377e2c",
+      "timestamp": "2025-11-25T14:57:44.746Z"
+    },
+    {
+      "actorId": "user-super",
+      "actorName": "로지컬 운영관리자",
+      "actorRole": "SUPER",
+      "entity": "teacherShift",
+      "entityId": "shift-c2335e89",
+      "action": "DELETE",
+      "id": "audit-38d46508",
+      "timestamp": "2025-11-25T14:57:45.104Z"
+    },
+    {
+      "actorId": "user-super",
+      "actorName": "로지컬 운영관리자",
+      "actorRole": "SUPER",
+      "entity": "teacherShift",
+      "entityId": "shift-deb5ad53",
+      "action": "DELETE",
+      "id": "audit-ab9adfa9",
+      "timestamp": "2025-11-25T14:57:45.705Z"
+    },
+    {
+      "actorId": "user-super",
+      "actorName": "로지컬 운영관리자",
+      "actorRole": "SUPER",
+      "entity": "teacherShift",
+      "action": "AUTO_ASSIGN",
+      "payload": {
+        "weekStartDate": "2025-11-24",
+        "assignedCount": 18
+      },
+      "id": "audit-e38848e5",
+      "timestamp": "2025-11-25T14:58:05.504Z"
+    },
+    {
+      "actorId": "user-super",
+      "actorName": "로지컬 운영관리자",
+      "actorRole": "SUPER",
+      "entity": "teacherShift",
+      "entityId": "shift-9fdc52e0",
+      "action": "DELETE",
+      "id": "audit-22856115",
+      "timestamp": "2025-11-25T15:01:59.587Z"
+    },
+    {
+      "actorId": "user-super",
+      "actorName": "로지컬 운영관리자",
+      "actorRole": "SUPER",
+      "entity": "teacherShift",
+      "entityId": "shift-29467e5d",
+      "action": "CREATE",
+      "id": "audit-27dfdcb4",
+      "timestamp": "2025-11-25T15:02:08.013Z"
+    },
+    {
+      "actorId": "user-super",
+      "actorName": "로지컬 운영관리자",
+      "actorRole": "SUPER",
+      "entity": "system",
+      "action": "LOGIN",
+      "id": "audit-b5e09b4e",
+      "timestamp": "2025-12-30T06:35:48.980Z"
+    },
+    {
+      "actorId": "user-super",
+      "actorName": "로지컬 운영관리자",
+      "actorRole": "SUPER",
+      "entity": "system",
+      "action": "LOGOUT",
+      "id": "audit-dc6c3907",
+      "timestamp": "2025-12-30T06:40:58.380Z"
+    },
+    {
+      "actorId": "user-super",
+      "actorName": "로지컬 운영관리자",
+      "actorRole": "SUPER",
+      "entity": "system",
+      "action": "LOGIN",
+      "id": "audit-f8e71305",
+      "timestamp": "2025-12-30T06:41:01.222Z"
+    },
+    {
+      "actorId": "user-super",
+      "actorName": "로지컬 운영관리자",
+      "actorRole": "SUPER",
+      "entity": "studentDailyStatus",
+      "entityId": "student-006",
+      "action": "UPSERT",
+      "id": "audit-fc88453c",
+      "timestamp": "2025-12-30T06:41:49.126Z"
+    },
+    {
+      "actorId": "user-super",
+      "actorName": "로지컬 운영관리자",
+      "actorRole": "SUPER",
+      "entity": "studentDailyStatus",
+      "entityId": "student-006",
+      "action": "UPSERT",
+      "id": "audit-32fd60ad",
+      "timestamp": "2025-12-30T06:41:50.958Z"
+    },
+    {
+      "actorId": "user-super",
+      "actorName": "로지컬 운영관리자",
+      "actorRole": "SUPER",
+      "entity": "studentScheduleOverride",
+      "entityId": "student-003",
+      "action": "RESCHEDULE",
+      "payload": {
+        "studentId": "student-003",
+        "weekStartDate": "2025-12-29",
+        "originalDayOfWeek": "THU",
+        "targetDayOfWeek": "SUN",
+        "targetDate": "2026-01-04",
+        "reason": "가족행사",
+        "overrideId": null,
+        "targetRoomId": "room-A"
+      },
+      "id": "audit-f3c75f45",
+      "timestamp": "2025-12-30T06:44:03.818Z"
+    },
+    {
+      "actorId": "user-super",
+      "actorName": "로지컬 운영관리자",
+      "actorRole": "SUPER",
+      "entity": "studentDailyStatus",
+      "entityId": "student-006",
+      "action": "UPSERT",
+      "id": "audit-0c0e0fe5",
+      "timestamp": "2025-12-30T06:44:57.425Z"
+    },
+    {
+      "actorId": "user-super",
+      "actorName": "로지컬 운영관리자",
+      "actorRole": "SUPER",
+      "entity": "studentDailyStatus",
+      "entityId": "student-006",
+      "action": "UPSERT",
+      "id": "audit-0c10b1e3",
+      "timestamp": "2025-12-30T06:44:57.820Z"
+    },
+    {
+      "actorId": "user-super",
+      "actorName": "로지컬 운영관리자",
+      "actorRole": "SUPER",
+      "entity": "studentDailyStatus",
+      "entityId": "student-006",
+      "action": "UPSERT",
+      "id": "audit-8f9dcff4",
+      "timestamp": "2025-12-30T06:44:57.884Z"
+    },
+    {
+      "actorId": "user-super",
+      "actorName": "로지컬 운영관리자",
+      "actorRole": "SUPER",
+      "entity": "studentDailyStatus",
+      "entityId": "student-006",
+      "action": "UPSERT",
+      "id": "audit-14d895ce",
+      "timestamp": "2025-12-30T06:44:58.033Z"
+    },
+    {
+      "actorId": "user-super",
+      "actorName": "로지컬 운영관리자",
+      "actorRole": "SUPER",
+      "entity": "studentDailyStatus",
+      "entityId": "student-006",
+      "action": "UPSERT",
+      "id": "audit-df7454a2",
+      "timestamp": "2025-12-30T06:44:58.168Z"
+    },
+    {
+      "actorId": "user-super",
+      "actorName": "로지컬 운영관리자",
+      "actorRole": "SUPER",
+      "entity": "teacherShift",
+      "action": "AUTO_ASSIGN",
+      "payload": {
+        "weekStartDate": "2025-12-29",
+        "assignedCount": 0
+      },
+      "id": "audit-94221455",
+      "timestamp": "2025-12-30T06:45:15.124Z"
+    },
+    {
+      "actorId": "user-super",
+      "actorName": "로지컬 운영관리자",
+      "actorRole": "SUPER",
+      "entity": "teacherShift",
+      "entityId": "shift-72a44123",
+      "action": "CREATE",
+      "id": "audit-b8e26c1b",
+      "timestamp": "2025-12-30T06:45:36.297Z"
+    },
+    {
+      "actorId": "user-super",
+      "actorName": "로지컬 운영관리자",
+      "actorRole": "SUPER",
+      "entity": "teacherShift",
+      "entityId": "shift-1bc5e23f",
+      "action": "CREATE",
+      "id": "audit-b964e020",
+      "timestamp": "2025-12-30T06:45:39.194Z"
+    }
+  ],
+  "sessionTimes": [
+    {
+      "id": "session-time-02",
+      "name": "저녁 세션",
+      "startTime": "18:00",
+      "endTime": "22:00"
+    },
+    {
+      "name": "오전 세션",
+      "startTime": "10:00",
+      "endTime": "04:00",
+      "id": "session-time-7c608dc8"
+    }
+  ],
+  "studentDailyStatuses": [
+    {
+      "id": "status-student-01-2025-11-13",
+      "studentId": "student-01",
+      "dayOfWeek": "THU",
+      "date": "2025-11-13",
+      "attendanceStatus": "LATE",
+      "homeworkStatus": "DONE"
+    },
+    {
+      "id": "status-student-01-2025-11-11",
+      "studentId": "student-01",
+      "dayOfWeek": "TUE",
+      "date": "2025-11-11",
+      "attendanceStatus": "PRESENT",
+      "homeworkStatus": "DONE"
+    },
+    {
+      "id": "status-student-01-2025-11-20",
+      "studentId": "student-01",
+      "dayOfWeek": "THU",
+      "date": "2025-11-20",
+      "attendanceStatus": "ABSENT",
+      "homeworkStatus": "DONE"
+    },
+    {
+      "id": "status-student-01-2025-11-18",
+      "studentId": "student-01",
+      "dayOfWeek": "TUE",
+      "date": "2025-11-18",
+      "attendanceStatus": "ABSENT",
+      "homeworkStatus": "DONE"
+    },
+    {
+      "id": "status-student-02-2025-11-12",
+      "studentId": "student-02",
+      "dayOfWeek": "WED",
+      "date": "2025-11-12",
+      "attendanceStatus": "PRESENT",
+      "homeworkStatus": "MISSING"
+    },
+    {
+      "id": "status-student-02-2025-11-11",
+      "studentId": "student-02",
+      "dayOfWeek": "TUE",
+      "date": "2025-11-11",
+      "attendanceStatus": "PRESENT",
+      "homeworkStatus": "DONE"
+    },
+    {
+      "id": "status-student-02-2025-11-19",
+      "studentId": "student-02",
+      "dayOfWeek": "WED",
+      "date": "2025-11-19",
+      "attendanceStatus": "PRESENT",
+      "homeworkStatus": "DONE"
+    },
+    {
+      "id": "status-student-02-2025-11-18",
+      "studentId": "student-02",
+      "dayOfWeek": "TUE",
+      "date": "2025-11-18",
+      "attendanceStatus": "LATE",
+      "homeworkStatus": "MISSING"
+    },
+    {
+      "id": "status-student-003-2025-11-13",
+      "studentId": "student-003",
+      "dayOfWeek": "THU",
+      "date": "2025-11-13",
+      "attendanceStatus": "ABSENT",
+      "homeworkStatus": "MISSING"
+    },
+    {
+      "id": "status-student-003-2025-11-15",
+      "studentId": "student-003",
+      "dayOfWeek": "SAT",
+      "date": "2025-11-15",
+      "attendanceStatus": "PRESENT",
+      "homeworkStatus": "DONE"
+    },
+    {
+      "id": "status-student-003-2025-11-20",
+      "studentId": "student-003",
+      "dayOfWeek": "THU",
+      "date": "2025-11-20",
+      "attendanceStatus": "PRESENT",
+      "homeworkStatus": "DONE"
+    },
+    {
+      "id": "status-student-003-2025-11-22",
+      "studentId": "student-003",
+      "dayOfWeek": "SAT",
+      "date": "2025-11-22",
+      "attendanceStatus": "PRESENT",
+      "homeworkStatus": "MISSING"
+    },
+    {
+      "id": "status-student-004-2025-11-10",
+      "studentId": "student-004",
+      "dayOfWeek": "MON",
+      "date": "2025-11-10",
+      "attendanceStatus": "PRESENT",
+      "homeworkStatus": "DONE"
+    },
+    {
+      "id": "status-student-004-2025-11-17",
+      "studentId": "student-004",
+      "dayOfWeek": "MON",
+      "date": "2025-11-17",
+      "attendanceStatus": "ABSENT",
+      "homeworkStatus": "MISSING"
+    },
+    {
+      "id": "status-student-005-2025-11-13",
+      "studentId": "student-005",
+      "dayOfWeek": "THU",
+      "date": "2025-11-13",
+      "attendanceStatus": "PRESENT",
+      "homeworkStatus": "DONE"
+    },
+    {
+      "id": "status-student-005-2025-11-10",
+      "studentId": "student-005",
+      "dayOfWeek": "MON",
+      "date": "2025-11-10",
+      "attendanceStatus": "ABSENT",
+      "homeworkStatus": "DONE"
+    },
+    {
+      "id": "status-student-005-2025-11-20",
+      "studentId": "student-005",
+      "dayOfWeek": "THU",
+      "date": "2025-11-20",
+      "attendanceStatus": "LATE",
+      "homeworkStatus": "DONE"
+    },
+    {
+      "id": "status-student-005-2025-11-17",
+      "studentId": "student-005",
+      "dayOfWeek": "MON",
+      "date": "2025-11-17",
+      "attendanceStatus": "ABSENT",
+      "homeworkStatus": "MISSING"
+    },
+    {
+      "id": "status-student-006-2025-11-11",
+      "studentId": "student-006",
+      "dayOfWeek": "TUE",
+      "date": "2025-11-11",
+      "attendanceStatus": "LATE",
+      "homeworkStatus": "MISSING"
+    },
+    {
+      "id": "status-student-006-2025-11-10",
+      "studentId": "student-006",
+      "dayOfWeek": "MON",
+      "date": "2025-11-10",
+      "attendanceStatus": "LATE",
+      "homeworkStatus": "DONE"
+    },
+    {
+      "id": "status-student-006-2025-11-18",
+      "studentId": "student-006",
+      "dayOfWeek": "TUE",
+      "date": "2025-11-18",
+      "attendanceStatus": "ABSENT",
+      "homeworkStatus": "DONE"
+    },
+    {
+      "id": "status-student-006-2025-11-17",
+      "studentId": "student-006",
+      "dayOfWeek": "MON",
+      "date": "2025-11-17",
+      "attendanceStatus": "LATE",
+      "homeworkStatus": "DONE"
+    },
+    {
+      "id": "status-student-007-2025-11-12",
+      "studentId": "student-007",
+      "dayOfWeek": "WED",
+      "date": "2025-11-12",
+      "attendanceStatus": "ABSENT",
+      "homeworkStatus": "DONE"
+    },
+    {
+      "id": "status-student-007-2025-11-16",
+      "studentId": "student-007",
+      "dayOfWeek": "SUN",
+      "date": "2025-11-16",
+      "attendanceStatus": "PRESENT",
+      "homeworkStatus": "MISSING"
+    },
+    {
+      "id": "status-student-007-2025-11-19",
+      "studentId": "student-007",
+      "dayOfWeek": "WED",
+      "date": "2025-11-19",
+      "attendanceStatus": "PRESENT",
+      "homeworkStatus": "MISSING"
+    },
+    {
+      "id": "status-student-007-2025-11-23",
+      "studentId": "student-007",
+      "dayOfWeek": "SUN",
+      "date": "2025-11-23",
+      "attendanceStatus": "ABSENT",
+      "homeworkStatus": "MISSING"
+    },
+    {
+      "id": "status-student-008-2025-11-15",
+      "studentId": "student-008",
+      "dayOfWeek": "SAT",
+      "date": "2025-11-15",
+      "attendanceStatus": "PRESENT",
+      "homeworkStatus": "DONE"
+    },
+    {
+      "id": "status-student-008-2025-11-14",
+      "studentId": "student-008",
+      "dayOfWeek": "FRI",
+      "date": "2025-11-14",
+      "attendanceStatus": "PRESENT",
+      "homeworkStatus": "MISSING"
+    },
+    {
+      "id": "status-student-008-2025-11-22",
+      "studentId": "student-008",
+      "dayOfWeek": "SAT",
+      "date": "2025-11-22",
+      "attendanceStatus": "PRESENT",
+      "homeworkStatus": "DONE"
+    },
+    {
+      "id": "status-student-008-2025-11-21",
+      "studentId": "student-008",
+      "dayOfWeek": "FRI",
+      "date": "2025-11-21",
+      "attendanceStatus": "ABSENT",
+      "homeworkStatus": "DONE"
+    },
+    {
+      "id": "status-student-009-2025-11-16",
+      "studentId": "student-009",
+      "dayOfWeek": "SUN",
+      "date": "2025-11-16",
+      "attendanceStatus": "PRESENT",
+      "homeworkStatus": "DONE"
+    },
+    {
+      "id": "status-student-009-2025-11-23",
+      "studentId": "student-009",
+      "dayOfWeek": "SUN",
+      "date": "2025-11-23",
+      "attendanceStatus": "LATE",
+      "homeworkStatus": "DONE"
+    },
+    {
+      "id": "status-student-010-2025-11-15",
+      "studentId": "student-010",
+      "dayOfWeek": "SAT",
+      "date": "2025-11-15",
+      "attendanceStatus": "ABSENT",
+      "homeworkStatus": "DONE"
+    },
+    {
+      "id": "status-student-010-2025-11-11",
+      "studentId": "student-010",
+      "dayOfWeek": "TUE",
+      "date": "2025-11-11",
+      "attendanceStatus": "ABSENT",
+      "homeworkStatus": "MISSING"
+    },
+    {
+      "id": "status-student-010-2025-11-22",
+      "studentId": "student-010",
+      "dayOfWeek": "SAT",
+      "date": "2025-11-22",
+      "attendanceStatus": "LATE",
+      "homeworkStatus": "DONE"
+    },
+    {
+      "id": "status-student-010-2025-11-18",
+      "studentId": "student-010",
+      "dayOfWeek": "TUE",
+      "date": "2025-11-18",
+      "attendanceStatus": "LATE",
+      "homeworkStatus": "MISSING"
+    },
+    {
+      "id": "status-student-011-2025-11-11",
+      "studentId": "student-011",
+      "dayOfWeek": "TUE",
+      "date": "2025-11-11",
+      "attendanceStatus": "ABSENT",
+      "homeworkStatus": "DONE"
+    },
+    {
+      "id": "status-student-011-2025-11-14",
+      "studentId": "student-011",
+      "dayOfWeek": "FRI",
+      "date": "2025-11-14",
+      "attendanceStatus": "PRESENT",
+      "homeworkStatus": "MISSING"
+    },
+    {
+      "id": "status-student-011-2025-11-18",
+      "studentId": "student-011",
+      "dayOfWeek": "TUE",
+      "date": "2025-11-18",
+      "attendanceStatus": "PRESENT",
+      "homeworkStatus": "MISSING"
+    },
+    {
+      "id": "status-student-011-2025-11-21",
+      "studentId": "student-011",
+      "dayOfWeek": "FRI",
+      "date": "2025-11-21",
+      "attendanceStatus": "PRESENT",
+      "homeworkStatus": "MISSING"
+    },
+    {
+      "id": "status-student-012-2025-11-11",
+      "studentId": "student-012",
+      "dayOfWeek": "TUE",
+      "date": "2025-11-11",
+      "attendanceStatus": "PRESENT",
+      "homeworkStatus": "MISSING"
+    },
+    {
+      "id": "status-student-012-2025-11-13",
+      "studentId": "student-012",
+      "dayOfWeek": "THU",
+      "date": "2025-11-13",
+      "attendanceStatus": "LATE",
+      "homeworkStatus": "MISSING"
+    },
+    {
+      "id": "status-student-012-2025-11-18",
+      "studentId": "student-012",
+      "dayOfWeek": "TUE",
+      "date": "2025-11-18",
+      "attendanceStatus": "LATE",
+      "homeworkStatus": "MISSING"
+    },
+    {
+      "id": "status-student-012-2025-11-20",
+      "studentId": "student-012",
+      "dayOfWeek": "THU",
+      "date": "2025-11-20",
+      "attendanceStatus": "LATE",
+      "homeworkStatus": "DONE"
+    },
+    {
+      "id": "status-student-013-2025-11-12",
+      "studentId": "student-013",
+      "dayOfWeek": "WED",
+      "date": "2025-11-12",
+      "attendanceStatus": "LATE",
+      "homeworkStatus": "DONE"
+    },
+    {
+      "id": "status-student-013-2025-11-19",
+      "studentId": "student-013",
+      "dayOfWeek": "WED",
+      "date": "2025-11-19",
+      "attendanceStatus": "LATE",
+      "homeworkStatus": "MISSING"
+    },
+    {
+      "id": "status-student-014-2025-11-13",
+      "studentId": "student-014",
+      "dayOfWeek": "THU",
+      "date": "2025-11-13",
+      "attendanceStatus": "LATE",
+      "homeworkStatus": "MISSING"
+    },
+    {
+      "id": "status-student-014-2025-11-16",
+      "studentId": "student-014",
+      "dayOfWeek": "SUN",
+      "date": "2025-11-16",
+      "attendanceStatus": "PRESENT",
+      "homeworkStatus": "DONE"
+    },
+    {
+      "id": "status-student-014-2025-11-20",
+      "studentId": "student-014",
+      "dayOfWeek": "THU",
+      "date": "2025-11-20",
+      "attendanceStatus": "LATE",
+      "homeworkStatus": "MISSING"
+    },
+    {
+      "id": "status-student-014-2025-11-23",
+      "studentId": "student-014",
+      "dayOfWeek": "SUN",
+      "date": "2025-11-23",
+      "attendanceStatus": "PRESENT",
+      "homeworkStatus": "DONE"
+    },
+    {
+      "id": "status-student-015-2025-11-10",
+      "studentId": "student-015",
+      "dayOfWeek": "MON",
+      "date": "2025-11-10",
+      "attendanceStatus": "LATE",
+      "homeworkStatus": "MISSING"
+    },
+    {
+      "id": "status-student-015-2025-11-17",
+      "studentId": "student-015",
+      "dayOfWeek": "MON",
+      "date": "2025-11-17",
+      "attendanceStatus": "ABSENT",
+      "homeworkStatus": "MISSING"
+    },
+    {
+      "id": "status-student-016-2025-11-14",
+      "studentId": "student-016",
+      "dayOfWeek": "FRI",
+      "date": "2025-11-14",
+      "attendanceStatus": "ABSENT",
+      "homeworkStatus": "DONE"
+    },
+    {
+      "id": "status-student-016-2025-11-13",
+      "studentId": "student-016",
+      "dayOfWeek": "THU",
+      "date": "2025-11-13",
+      "attendanceStatus": "LATE",
+      "homeworkStatus": "DONE"
+    },
+    {
+      "id": "status-student-016-2025-11-21",
+      "studentId": "student-016",
+      "dayOfWeek": "FRI",
+      "date": "2025-11-21",
+      "attendanceStatus": "ABSENT",
+      "homeworkStatus": "DONE"
+    },
+    {
+      "id": "status-student-016-2025-11-20",
+      "studentId": "student-016",
+      "dayOfWeek": "THU",
+      "date": "2025-11-20",
+      "attendanceStatus": "ABSENT",
+      "homeworkStatus": "MISSING"
+    },
+    {
+      "id": "status-student-017-2025-11-12",
+      "studentId": "student-017",
+      "dayOfWeek": "WED",
+      "date": "2025-11-12",
+      "attendanceStatus": "PRESENT",
+      "homeworkStatus": "MISSING"
+    },
+    {
+      "id": "status-student-017-2025-11-19",
+      "studentId": "student-017",
+      "dayOfWeek": "WED",
+      "date": "2025-11-19",
+      "attendanceStatus": "LATE",
+      "homeworkStatus": "DONE"
+    },
+    {
+      "id": "status-student-018-2025-11-14",
+      "studentId": "student-018",
+      "dayOfWeek": "FRI",
+      "date": "2025-11-14",
+      "attendanceStatus": "PRESENT",
+      "homeworkStatus": "MISSING"
+    },
+    {
+      "id": "status-student-018-2025-11-21",
+      "studentId": "student-018",
+      "dayOfWeek": "FRI",
+      "date": "2025-11-21",
+      "attendanceStatus": "PRESENT",
+      "homeworkStatus": "DONE"
+    },
+    {
+      "id": "status-student-019-2025-11-10",
+      "studentId": "student-019",
+      "dayOfWeek": "MON",
+      "date": "2025-11-10",
+      "attendanceStatus": "LATE",
+      "homeworkStatus": "DONE"
+    },
+    {
+      "id": "status-student-019-2025-11-17",
+      "studentId": "student-019",
+      "dayOfWeek": "MON",
+      "date": "2025-11-17",
+      "attendanceStatus": "PRESENT",
+      "homeworkStatus": "DONE"
+    },
+    {
+      "id": "status-student-020-2025-11-14",
+      "studentId": "student-020",
+      "dayOfWeek": "FRI",
+      "date": "2025-11-14",
+      "attendanceStatus": "ABSENT",
+      "homeworkStatus": "MISSING"
+    },
+    {
+      "id": "status-student-020-2025-11-13",
+      "studentId": "student-020",
+      "dayOfWeek": "THU",
+      "date": "2025-11-13",
+      "attendanceStatus": "LATE",
+      "homeworkStatus": "MISSING"
+    },
+    {
+      "id": "status-student-020-2025-11-21",
+      "studentId": "student-020",
+      "dayOfWeek": "FRI",
+      "date": "2025-11-21",
+      "attendanceStatus": "PRESENT",
+      "homeworkStatus": "MISSING"
+    },
+    {
+      "id": "status-student-020-2025-11-20",
+      "studentId": "student-020",
+      "dayOfWeek": "THU",
+      "date": "2025-11-20",
+      "attendanceStatus": "PRESENT",
+      "homeworkStatus": "MISSING"
+    },
+    {
+      "id": "status-student-021-2025-11-13",
+      "studentId": "student-021",
+      "dayOfWeek": "THU",
+      "date": "2025-11-13",
+      "attendanceStatus": "PRESENT",
+      "homeworkStatus": "DONE"
+    },
+    {
+      "id": "status-student-021-2025-11-12",
+      "studentId": "student-021",
+      "dayOfWeek": "WED",
+      "date": "2025-11-12",
+      "attendanceStatus": "LATE",
+      "homeworkStatus": "DONE"
+    },
+    {
+      "id": "status-student-021-2025-11-20",
+      "studentId": "student-021",
+      "dayOfWeek": "THU",
+      "date": "2025-11-20",
+      "attendanceStatus": "ABSENT",
+      "homeworkStatus": "MISSING"
+    },
+    {
+      "id": "status-student-021-2025-11-19",
+      "studentId": "student-021",
+      "dayOfWeek": "WED",
+      "date": "2025-11-19",
+      "attendanceStatus": "ABSENT",
+      "homeworkStatus": "DONE"
+    },
+    {
+      "id": "status-student-022-2025-11-13",
+      "studentId": "student-022",
+      "dayOfWeek": "THU",
+      "date": "2025-11-13",
+      "attendanceStatus": "LATE",
+      "homeworkStatus": "DONE"
+    },
+    {
+      "id": "status-student-022-2025-11-11",
+      "studentId": "student-022",
+      "dayOfWeek": "TUE",
+      "date": "2025-11-11",
+      "attendanceStatus": "ABSENT",
+      "homeworkStatus": "MISSING"
+    },
+    {
+      "id": "status-student-022-2025-11-20",
+      "studentId": "student-022",
+      "dayOfWeek": "THU",
+      "date": "2025-11-20",
+      "attendanceStatus": "PRESENT",
+      "homeworkStatus": "DONE"
+    },
+    {
+      "id": "status-student-022-2025-11-18",
+      "studentId": "student-022",
+      "dayOfWeek": "TUE",
+      "date": "2025-11-18",
+      "attendanceStatus": "LATE",
+      "homeworkStatus": "DONE"
+    },
+    {
+      "id": "status-student-023-2025-11-10",
+      "studentId": "student-023",
+      "dayOfWeek": "MON",
+      "date": "2025-11-10",
+      "attendanceStatus": "LATE",
+      "homeworkStatus": "DONE"
+    },
+    {
+      "id": "status-student-023-2025-11-14",
+      "studentId": "student-023",
+      "dayOfWeek": "FRI",
+      "date": "2025-11-14",
+      "attendanceStatus": "LATE",
+      "homeworkStatus": "MISSING"
+    },
+    {
+      "id": "status-student-023-2025-11-17",
+      "studentId": "student-023",
+      "dayOfWeek": "MON",
+      "date": "2025-11-17",
+      "attendanceStatus": "LATE",
+      "homeworkStatus": "DONE"
+    },
+    {
+      "id": "status-student-023-2025-11-21",
+      "studentId": "student-023",
+      "dayOfWeek": "FRI",
+      "date": "2025-11-21",
+      "attendanceStatus": "PRESENT",
+      "homeworkStatus": "DONE"
+    },
+    {
+      "id": "status-student-024-2025-11-13",
+      "studentId": "student-024",
+      "dayOfWeek": "THU",
+      "date": "2025-11-13",
+      "attendanceStatus": "ABSENT",
+      "homeworkStatus": "DONE"
+    },
+    {
+      "id": "status-student-024-2025-11-12",
+      "studentId": "student-024",
+      "dayOfWeek": "WED",
+      "date": "2025-11-12",
+      "attendanceStatus": "PRESENT",
+      "homeworkStatus": "DONE"
+    },
+    {
+      "id": "status-student-024-2025-11-20",
+      "studentId": "student-024",
+      "dayOfWeek": "THU",
+      "date": "2025-11-20",
+      "attendanceStatus": "ABSENT",
+      "homeworkStatus": "MISSING"
+    },
+    {
+      "id": "status-student-024-2025-11-19",
+      "studentId": "student-024",
+      "dayOfWeek": "WED",
+      "date": "2025-11-19",
+      "attendanceStatus": "PRESENT",
+      "homeworkStatus": "DONE"
+    },
+    {
+      "id": "status-student-025-2025-11-15",
+      "studentId": "student-025",
+      "dayOfWeek": "SAT",
+      "date": "2025-11-15",
+      "attendanceStatus": "ABSENT",
+      "homeworkStatus": "DONE"
+    },
+    {
+      "id": "status-student-025-2025-11-22",
+      "studentId": "student-025",
+      "dayOfWeek": "SAT",
+      "date": "2025-11-22",
+      "attendanceStatus": "ABSENT",
+      "homeworkStatus": "DONE"
+    },
+    {
+      "id": "status-student-026-2025-11-14",
+      "studentId": "student-026",
+      "dayOfWeek": "FRI",
+      "date": "2025-11-14",
+      "attendanceStatus": "PRESENT",
+      "homeworkStatus": "DONE"
+    },
+    {
+      "id": "status-student-026-2025-11-21",
+      "studentId": "student-026",
+      "dayOfWeek": "FRI",
+      "date": "2025-11-21",
+      "attendanceStatus": "PRESENT",
+      "homeworkStatus": "MISSING"
+    },
+    {
+      "id": "status-student-027-2025-11-14",
+      "studentId": "student-027",
+      "dayOfWeek": "FRI",
+      "date": "2025-11-14",
+      "attendanceStatus": "LATE",
+      "homeworkStatus": "MISSING"
+    },
+    {
+      "id": "status-student-027-2025-11-21",
+      "studentId": "student-027",
+      "dayOfWeek": "FRI",
+      "date": "2025-11-21",
+      "attendanceStatus": "PRESENT",
+      "homeworkStatus": "MISSING"
+    },
+    {
+      "id": "status-student-028-2025-11-10",
+      "studentId": "student-028",
+      "dayOfWeek": "MON",
+      "date": "2025-11-10",
+      "attendanceStatus": "LATE",
+      "homeworkStatus": "MISSING"
+    },
+    {
+      "id": "status-student-028-2025-11-14",
+      "studentId": "student-028",
+      "dayOfWeek": "FRI",
+      "date": "2025-11-14",
+      "attendanceStatus": "LATE",
+      "homeworkStatus": "MISSING"
+    },
+    {
+      "id": "status-student-028-2025-11-17",
+      "studentId": "student-028",
+      "dayOfWeek": "MON",
+      "date": "2025-11-17",
+      "attendanceStatus": "ABSENT",
+      "homeworkStatus": "DONE"
+    },
+    {
+      "id": "status-student-028-2025-11-21",
+      "studentId": "student-028",
+      "dayOfWeek": "FRI",
+      "date": "2025-11-21",
+      "attendanceStatus": "ABSENT",
+      "homeworkStatus": "DONE"
+    },
+    {
+      "id": "status-student-029-2025-11-11",
+      "studentId": "student-029",
+      "dayOfWeek": "TUE",
+      "date": "2025-11-11",
+      "attendanceStatus": "LATE",
+      "homeworkStatus": "MISSING"
+    },
+    {
+      "id": "status-student-029-2025-11-10",
+      "studentId": "student-029",
+      "dayOfWeek": "MON",
+      "date": "2025-11-10",
+      "attendanceStatus": "LATE",
+      "homeworkStatus": "MISSING"
+    },
+    {
+      "id": "status-student-029-2025-11-18",
+      "studentId": "student-029",
+      "dayOfWeek": "TUE",
+      "date": "2025-11-18",
+      "attendanceStatus": "ABSENT",
+      "homeworkStatus": "MISSING"
+    },
+    {
+      "id": "status-student-029-2025-11-17",
+      "studentId": "student-029",
+      "dayOfWeek": "MON",
+      "date": "2025-11-17",
+      "attendanceStatus": "ABSENT",
+      "homeworkStatus": "DONE"
+    },
+    {
+      "id": "status-student-030-2025-11-12",
+      "studentId": "student-030",
+      "dayOfWeek": "WED",
+      "date": "2025-11-12",
+      "attendanceStatus": "ABSENT",
+      "homeworkStatus": "MISSING"
+    },
+    {
+      "id": "status-student-030-2025-11-14",
+      "studentId": "student-030",
+      "dayOfWeek": "FRI",
+      "date": "2025-11-14",
+      "attendanceStatus": "LATE",
+      "homeworkStatus": "DONE"
+    },
+    {
+      "id": "status-student-030-2025-11-19",
+      "studentId": "student-030",
+      "dayOfWeek": "WED",
+      "date": "2025-11-19",
+      "attendanceStatus": "LATE",
+      "homeworkStatus": "MISSING"
+    },
+    {
+      "id": "status-student-030-2025-11-21",
+      "studentId": "student-030",
+      "dayOfWeek": "FRI",
+      "date": "2025-11-21",
+      "attendanceStatus": "PRESENT",
+      "homeworkStatus": "MISSING"
+    },
+    {
+      "id": "status-student-031-2025-11-11",
+      "studentId": "student-031",
+      "dayOfWeek": "TUE",
+      "date": "2025-11-11",
+      "attendanceStatus": "LATE",
+      "homeworkStatus": "DONE"
+    },
+    {
+      "id": "status-student-031-2025-11-18",
+      "studentId": "student-031",
+      "dayOfWeek": "TUE",
+      "date": "2025-11-18",
+      "attendanceStatus": "LATE",
+      "homeworkStatus": "DONE"
+    },
+    {
+      "id": "status-student-032-2025-11-12",
+      "studentId": "student-032",
+      "dayOfWeek": "WED",
+      "date": "2025-11-12",
+      "attendanceStatus": "LATE",
+      "homeworkStatus": "MISSING"
+    },
+    {
+      "id": "status-student-032-2025-11-19",
+      "studentId": "student-032",
+      "dayOfWeek": "WED",
+      "date": "2025-11-19",
+      "attendanceStatus": "PRESENT",
+      "homeworkStatus": "DONE"
+    },
+    {
+      "id": "status-student-033-2025-11-13",
+      "studentId": "student-033",
+      "dayOfWeek": "THU",
+      "date": "2025-11-13",
+      "attendanceStatus": "LATE",
+      "homeworkStatus": "MISSING"
+    },
+    {
+      "id": "status-student-033-2025-11-12",
+      "studentId": "student-033",
+      "dayOfWeek": "WED",
+      "date": "2025-11-12",
+      "attendanceStatus": "LATE",
+      "homeworkStatus": "MISSING"
+    },
+    {
+      "id": "status-student-033-2025-11-20",
+      "studentId": "student-033",
+      "dayOfWeek": "THU",
+      "date": "2025-11-20",
+      "attendanceStatus": "ABSENT",
+      "homeworkStatus": "MISSING"
+    },
+    {
+      "id": "status-student-033-2025-11-19",
+      "studentId": "student-033",
+      "dayOfWeek": "WED",
+      "date": "2025-11-19",
+      "attendanceStatus": "PRESENT",
+      "homeworkStatus": "MISSING"
+    },
+    {
+      "id": "status-student-034-2025-11-11",
+      "studentId": "student-034",
+      "dayOfWeek": "TUE",
+      "date": "2025-11-11",
+      "attendanceStatus": "ABSENT",
+      "homeworkStatus": "MISSING"
+    },
+    {
+      "id": "status-student-034-2025-11-18",
+      "studentId": "student-034",
+      "dayOfWeek": "TUE",
+      "date": "2025-11-18",
+      "attendanceStatus": "PRESENT",
+      "homeworkStatus": "MISSING"
+    },
+    {
+      "id": "status-student-035-2025-11-15",
+      "studentId": "student-035",
+      "dayOfWeek": "SAT",
+      "date": "2025-11-15",
+      "attendanceStatus": "ABSENT",
+      "homeworkStatus": "MISSING"
+    },
+    {
+      "id": "status-student-035-2025-11-22",
+      "studentId": "student-035",
+      "dayOfWeek": "SAT",
+      "date": "2025-11-22",
+      "attendanceStatus": "ABSENT",
+      "homeworkStatus": "MISSING"
+    },
+    {
+      "id": "status-student-036-2025-11-15",
+      "studentId": "student-036",
+      "dayOfWeek": "SAT",
+      "date": "2025-11-15",
+      "attendanceStatus": "PRESENT",
+      "homeworkStatus": "DONE"
+    },
+    {
+      "id": "status-student-036-2025-11-16",
+      "studentId": "student-036",
+      "dayOfWeek": "SUN",
+      "date": "2025-11-16",
+      "attendanceStatus": "ABSENT",
+      "homeworkStatus": "MISSING"
+    },
+    {
+      "id": "status-student-036-2025-11-22",
+      "studentId": "student-036",
+      "dayOfWeek": "SAT",
+      "date": "2025-11-22",
+      "attendanceStatus": "ABSENT",
+      "homeworkStatus": "MISSING"
+    },
+    {
+      "id": "status-student-036-2025-11-23",
+      "studentId": "student-036",
+      "dayOfWeek": "SUN",
+      "date": "2025-11-23",
+      "attendanceStatus": "ABSENT",
+      "homeworkStatus": "DONE"
+    },
+    {
+      "id": "status-student-037-2025-11-13",
+      "studentId": "student-037",
+      "dayOfWeek": "THU",
+      "date": "2025-11-13",
+      "attendanceStatus": "ABSENT",
+      "homeworkStatus": "MISSING"
+    },
+    {
+      "id": "status-student-037-2025-11-12",
+      "studentId": "student-037",
+      "dayOfWeek": "WED",
+      "date": "2025-11-12",
+      "attendanceStatus": "ABSENT",
+      "homeworkStatus": "DONE"
+    },
+    {
+      "id": "status-student-037-2025-11-20",
+      "studentId": "student-037",
+      "dayOfWeek": "THU",
+      "date": "2025-11-20",
+      "attendanceStatus": "PRESENT",
+      "homeworkStatus": "MISSING"
+    },
+    {
+      "id": "status-student-037-2025-11-19",
+      "studentId": "student-037",
+      "dayOfWeek": "WED",
+      "date": "2025-11-19",
+      "attendanceStatus": "LATE",
+      "homeworkStatus": "DONE"
+    },
+    {
+      "id": "status-student-038-2025-11-12",
+      "studentId": "student-038",
+      "dayOfWeek": "WED",
+      "date": "2025-11-12",
+      "attendanceStatus": "PRESENT",
+      "homeworkStatus": "MISSING"
+    },
+    {
+      "id": "status-student-038-2025-11-11",
+      "studentId": "student-038",
+      "dayOfWeek": "TUE",
+      "date": "2025-11-11",
+      "attendanceStatus": "LATE",
+      "homeworkStatus": "MISSING"
+    },
+    {
+      "id": "status-student-038-2025-11-19",
+      "studentId": "student-038",
+      "dayOfWeek": "WED",
+      "date": "2025-11-19",
+      "attendanceStatus": "LATE",
+      "homeworkStatus": "MISSING"
+    },
+    {
+      "id": "status-student-038-2025-11-18",
+      "studentId": "student-038",
+      "dayOfWeek": "TUE",
+      "date": "2025-11-18",
+      "attendanceStatus": "ABSENT",
+      "homeworkStatus": "MISSING"
+    },
+    {
+      "id": "status-student-039-2025-11-12",
+      "studentId": "student-039",
+      "dayOfWeek": "WED",
+      "date": "2025-11-12",
+      "attendanceStatus": "ABSENT",
+      "homeworkStatus": "DONE"
+    },
+    {
+      "id": "status-student-039-2025-11-19",
+      "studentId": "student-039",
+      "dayOfWeek": "WED",
+      "date": "2025-11-19",
+      "attendanceStatus": "ABSENT",
+      "homeworkStatus": "MISSING"
+    },
+    {
+      "id": "status-student-040-2025-11-11",
+      "studentId": "student-040",
+      "dayOfWeek": "TUE",
+      "date": "2025-11-11",
+      "attendanceStatus": "PRESENT",
+      "homeworkStatus": "DONE"
+    },
+    {
+      "id": "status-student-040-2025-11-10",
+      "studentId": "student-040",
+      "dayOfWeek": "MON",
+      "date": "2025-11-10",
+      "attendanceStatus": "LATE",
+      "homeworkStatus": "MISSING"
+    },
+    {
+      "id": "status-student-040-2025-11-18",
+      "studentId": "student-040",
+      "dayOfWeek": "TUE",
+      "date": "2025-11-18",
+      "attendanceStatus": "LATE",
+      "homeworkStatus": "MISSING"
+    },
+    {
+      "id": "status-student-040-2025-11-17",
+      "studentId": "student-040",
+      "dayOfWeek": "MON",
+      "date": "2025-11-17",
+      "attendanceStatus": "LATE",
+      "homeworkStatus": "DONE"
+    },
+    {
+      "id": "status-student-041-2025-11-12",
+      "studentId": "student-041",
+      "dayOfWeek": "WED",
+      "date": "2025-11-12",
+      "attendanceStatus": "ABSENT",
+      "homeworkStatus": "DONE"
+    },
+    {
+      "id": "status-student-041-2025-11-19",
+      "studentId": "student-041",
+      "dayOfWeek": "WED",
+      "date": "2025-11-19",
+      "attendanceStatus": "PRESENT",
+      "homeworkStatus": "MISSING"
+    },
+    {
+      "id": "status-student-042-2025-11-13",
+      "studentId": "student-042",
+      "dayOfWeek": "THU",
+      "date": "2025-11-13",
+      "attendanceStatus": "LATE",
+      "homeworkStatus": "DONE"
+    },
+    {
+      "id": "status-student-042-2025-11-20",
+      "studentId": "student-042",
+      "dayOfWeek": "THU",
+      "date": "2025-11-20",
+      "attendanceStatus": "PRESENT",
+      "homeworkStatus": "MISSING"
+    },
+    {
+      "id": "status-student-043-2025-11-11",
+      "studentId": "student-043",
+      "dayOfWeek": "TUE",
+      "date": "2025-11-11",
+      "attendanceStatus": "PRESENT",
+      "homeworkStatus": "DONE"
+    },
+    {
+      "id": "status-student-043-2025-11-18",
+      "studentId": "student-043",
+      "dayOfWeek": "TUE",
+      "date": "2025-11-18",
+      "attendanceStatus": "PRESENT",
+      "homeworkStatus": "DONE"
+    },
+    {
+      "id": "status-student-044-2025-11-11",
+      "studentId": "student-044",
+      "dayOfWeek": "TUE",
+      "date": "2025-11-11",
+      "attendanceStatus": "LATE",
+      "homeworkStatus": "MISSING"
+    },
+    {
+      "id": "status-student-044-2025-11-18",
+      "studentId": "student-044",
+      "dayOfWeek": "TUE",
+      "date": "2025-11-18",
+      "attendanceStatus": "LATE",
+      "homeworkStatus": "DONE"
+    },
+    {
+      "id": "status-student-045-2025-11-12",
+      "studentId": "student-045",
+      "dayOfWeek": "WED",
+      "date": "2025-11-12",
+      "attendanceStatus": "LATE",
+      "homeworkStatus": "MISSING"
+    },
+    {
+      "id": "status-student-045-2025-11-15",
+      "studentId": "student-045",
+      "dayOfWeek": "SAT",
+      "date": "2025-11-15",
+      "attendanceStatus": "ABSENT",
+      "homeworkStatus": "MISSING"
+    },
+    {
+      "id": "status-student-045-2025-11-19",
+      "studentId": "student-045",
+      "dayOfWeek": "WED",
+      "date": "2025-11-19",
+      "attendanceStatus": "ABSENT",
+      "homeworkStatus": "DONE"
+    },
+    {
+      "id": "status-student-045-2025-11-22",
+      "studentId": "student-045",
+      "dayOfWeek": "SAT",
+      "date": "2025-11-22",
+      "attendanceStatus": "LATE",
+      "homeworkStatus": "DONE"
+    },
+    {
+      "id": "status-student-046-2025-11-10",
+      "studentId": "student-046",
+      "dayOfWeek": "MON",
+      "date": "2025-11-10",
+      "attendanceStatus": "ABSENT",
+      "homeworkStatus": "DONE"
+    },
+    {
+      "id": "status-student-046-2025-11-13",
+      "studentId": "student-046",
+      "dayOfWeek": "THU",
+      "date": "2025-11-13",
+      "attendanceStatus": "ABSENT",
+      "homeworkStatus": "MISSING"
+    },
+    {
+      "id": "status-student-046-2025-11-17",
+      "studentId": "student-046",
+      "dayOfWeek": "MON",
+      "date": "2025-11-17",
+      "attendanceStatus": "ABSENT",
+      "homeworkStatus": "DONE"
+    },
+    {
+      "id": "status-student-046-2025-11-20",
+      "studentId": "student-046",
+      "dayOfWeek": "THU",
+      "date": "2025-11-20",
+      "attendanceStatus": "PRESENT",
+      "homeworkStatus": "MISSING"
+    },
+    {
+      "id": "status-student-047-2025-11-14",
+      "studentId": "student-047",
+      "dayOfWeek": "FRI",
+      "date": "2025-11-14",
+      "attendanceStatus": "LATE",
+      "homeworkStatus": "DONE"
+    },
+    {
+      "id": "status-student-047-2025-11-12",
+      "studentId": "student-047",
+      "dayOfWeek": "WED",
+      "date": "2025-11-12",
+      "attendanceStatus": "ABSENT",
+      "homeworkStatus": "DONE"
+    },
+    {
+      "id": "status-student-047-2025-11-21",
+      "studentId": "student-047",
+      "dayOfWeek": "FRI",
+      "date": "2025-11-21",
+      "attendanceStatus": "PRESENT",
+      "homeworkStatus": "DONE"
+    },
+    {
+      "id": "status-student-047-2025-11-19",
+      "studentId": "student-047",
+      "dayOfWeek": "WED",
+      "date": "2025-11-19",
+      "attendanceStatus": "ABSENT",
+      "homeworkStatus": "DONE"
+    },
+    {
+      "id": "status-student-048-2025-11-14",
+      "studentId": "student-048",
+      "dayOfWeek": "FRI",
+      "date": "2025-11-14",
+      "attendanceStatus": "ABSENT",
+      "homeworkStatus": "MISSING"
+    },
+    {
+      "id": "status-student-048-2025-11-11",
+      "studentId": "student-048",
+      "dayOfWeek": "TUE",
+      "date": "2025-11-11",
+      "attendanceStatus": "LATE",
+      "homeworkStatus": "DONE"
+    },
+    {
+      "id": "status-student-048-2025-11-21",
+      "studentId": "student-048",
+      "dayOfWeek": "FRI",
+      "date": "2025-11-21",
+      "attendanceStatus": "ABSENT",
+      "homeworkStatus": "MISSING"
+    },
+    {
+      "id": "status-student-048-2025-11-18",
+      "studentId": "student-048",
+      "dayOfWeek": "TUE",
+      "date": "2025-11-18",
+      "attendanceStatus": "PRESENT",
+      "homeworkStatus": "MISSING"
+    },
+    {
+      "id": "status-student-049-2025-11-11",
+      "studentId": "student-049",
+      "dayOfWeek": "TUE",
+      "date": "2025-11-11",
+      "attendanceStatus": "PRESENT",
+      "homeworkStatus": "MISSING"
+    },
+    {
+      "id": "status-student-049-2025-11-18",
+      "studentId": "student-049",
+      "dayOfWeek": "TUE",
+      "date": "2025-11-18",
+      "attendanceStatus": "ABSENT",
+      "homeworkStatus": "MISSING"
+    },
+    {
+      "id": "status-student-050-2025-11-13",
+      "studentId": "student-050",
+      "dayOfWeek": "THU",
+      "date": "2025-11-13",
+      "attendanceStatus": "PRESENT",
+      "homeworkStatus": "DONE"
+    },
+    {
+      "id": "status-student-050-2025-11-14",
+      "studentId": "student-050",
+      "dayOfWeek": "FRI",
+      "date": "2025-11-14",
+      "attendanceStatus": "LATE",
+      "homeworkStatus": "DONE"
+    },
+    {
+      "id": "status-student-050-2025-11-20",
+      "studentId": "student-050",
+      "dayOfWeek": "THU",
+      "date": "2025-11-20",
+      "attendanceStatus": "ABSENT",
+      "homeworkStatus": "DONE"
+    },
+    {
+      "id": "status-student-050-2025-11-21",
+      "studentId": "student-050",
+      "dayOfWeek": "FRI",
+      "date": "2025-11-21",
+      "attendanceStatus": "LATE",
+      "homeworkStatus": "MISSING"
+    },
+    {
+      "id": "status-student-051-2025-11-13",
+      "studentId": "student-051",
+      "dayOfWeek": "THU",
+      "date": "2025-11-13",
+      "attendanceStatus": "ABSENT",
+      "homeworkStatus": "MISSING"
+    },
+    {
+      "id": "status-student-051-2025-11-12",
+      "studentId": "student-051",
+      "dayOfWeek": "WED",
+      "date": "2025-11-12",
+      "attendanceStatus": "PRESENT",
+      "homeworkStatus": "DONE"
+    },
+    {
+      "id": "status-student-051-2025-11-20",
+      "studentId": "student-051",
+      "dayOfWeek": "THU",
+      "date": "2025-11-20",
+      "attendanceStatus": "LATE",
+      "homeworkStatus": "DONE"
+    },
+    {
+      "id": "status-student-051-2025-11-19",
+      "studentId": "student-051",
+      "dayOfWeek": "WED",
+      "date": "2025-11-19",
+      "attendanceStatus": "LATE",
+      "homeworkStatus": "MISSING"
+    },
+    {
+      "id": "status-student-052-2025-11-15",
+      "studentId": "student-052",
+      "dayOfWeek": "SAT",
+      "date": "2025-11-15",
+      "attendanceStatus": "LATE",
+      "homeworkStatus": "DONE"
+    },
+    {
+      "id": "status-student-052-2025-11-14",
+      "studentId": "student-052",
+      "dayOfWeek": "FRI",
+      "date": "2025-11-14",
+      "attendanceStatus": "LATE",
+      "homeworkStatus": "DONE"
+    },
+    {
+      "id": "status-student-052-2025-11-22",
+      "studentId": "student-052",
+      "dayOfWeek": "SAT",
+      "date": "2025-11-22",
+      "attendanceStatus": "ABSENT",
+      "homeworkStatus": "DONE"
+    },
+    {
+      "id": "status-student-052-2025-11-21",
+      "studentId": "student-052",
+      "dayOfWeek": "FRI",
+      "date": "2025-11-21",
+      "attendanceStatus": "ABSENT",
+      "homeworkStatus": "MISSING"
+    },
+    {
+      "id": "status-student-053-2025-11-11",
+      "studentId": "student-053",
+      "dayOfWeek": "TUE",
+      "date": "2025-11-11",
+      "attendanceStatus": "ABSENT",
+      "homeworkStatus": "MISSING"
+    },
+    {
+      "id": "status-student-053-2025-11-18",
+      "studentId": "student-053",
+      "dayOfWeek": "TUE",
+      "date": "2025-11-18",
+      "attendanceStatus": "LATE",
+      "homeworkStatus": "DONE"
+    },
+    {
+      "id": "status-student-054-2025-11-15",
+      "studentId": "student-054",
+      "dayOfWeek": "SAT",
+      "date": "2025-11-15",
+      "attendanceStatus": "PRESENT",
+      "homeworkStatus": "DONE"
+    },
+    {
+      "id": "status-student-054-2025-11-22",
+      "studentId": "student-054",
+      "dayOfWeek": "SAT",
+      "date": "2025-11-22",
+      "attendanceStatus": "PRESENT",
+      "homeworkStatus": "DONE"
+    },
+    {
+      "id": "status-student-055-2025-11-12",
+      "studentId": "student-055",
+      "dayOfWeek": "WED",
+      "date": "2025-11-12",
+      "attendanceStatus": "ABSENT",
+      "homeworkStatus": "DONE"
+    },
+    {
+      "id": "status-student-055-2025-11-19",
+      "studentId": "student-055",
+      "dayOfWeek": "WED",
+      "date": "2025-11-19",
+      "attendanceStatus": "ABSENT",
+      "homeworkStatus": "DONE"
+    },
+    {
+      "id": "status-student-056-2025-11-12",
+      "studentId": "student-056",
+      "dayOfWeek": "WED",
+      "date": "2025-11-12",
+      "attendanceStatus": "ABSENT",
+      "homeworkStatus": "MISSING"
+    },
+    {
+      "id": "status-student-056-2025-11-19",
+      "studentId": "student-056",
+      "dayOfWeek": "WED",
+      "date": "2025-11-19",
+      "attendanceStatus": "ABSENT",
+      "homeworkStatus": "DONE"
+    },
+    {
+      "id": "status-student-057-2025-11-11",
+      "studentId": "student-057",
+      "dayOfWeek": "TUE",
+      "date": "2025-11-11",
+      "attendanceStatus": "ABSENT",
+      "homeworkStatus": "MISSING"
+    },
+    {
+      "id": "status-student-057-2025-11-12",
+      "studentId": "student-057",
+      "dayOfWeek": "WED",
+      "date": "2025-11-12",
+      "attendanceStatus": "LATE",
+      "homeworkStatus": "MISSING"
+    },
+    {
+      "id": "status-student-057-2025-11-18",
+      "studentId": "student-057",
+      "dayOfWeek": "TUE",
+      "date": "2025-11-18",
+      "attendanceStatus": "LATE",
+      "homeworkStatus": "MISSING"
+    },
+    {
+      "id": "status-student-057-2025-11-19",
+      "studentId": "student-057",
+      "dayOfWeek": "WED",
+      "date": "2025-11-19",
+      "attendanceStatus": "LATE",
+      "homeworkStatus": "MISSING"
+    },
+    {
+      "id": "status-student-058-2025-11-13",
+      "studentId": "student-058",
+      "dayOfWeek": "THU",
+      "date": "2025-11-13",
+      "attendanceStatus": "PRESENT",
+      "homeworkStatus": "MISSING"
+    },
+    {
+      "id": "status-student-058-2025-11-20",
+      "studentId": "student-058",
+      "dayOfWeek": "THU",
+      "date": "2025-11-20",
+      "attendanceStatus": "PRESENT",
+      "homeworkStatus": "MISSING"
+    },
+    {
+      "id": "status-student-059-2025-11-11",
+      "studentId": "student-059",
+      "dayOfWeek": "TUE",
+      "date": "2025-11-11",
+      "attendanceStatus": "ABSENT",
+      "homeworkStatus": "MISSING"
+    },
+    {
+      "id": "status-student-059-2025-11-18",
+      "studentId": "student-059",
+      "dayOfWeek": "TUE",
+      "date": "2025-11-18",
+      "attendanceStatus": "PRESENT",
+      "homeworkStatus": "DONE"
+    },
+    {
+      "id": "status-student-060-2025-11-15",
+      "studentId": "student-060",
+      "dayOfWeek": "SAT",
+      "date": "2025-11-15",
+      "attendanceStatus": "PRESENT",
+      "homeworkStatus": "MISSING"
+    },
+    {
+      "id": "status-student-060-2025-11-13",
+      "studentId": "student-060",
+      "dayOfWeek": "THU",
+      "date": "2025-11-13",
+      "attendanceStatus": "ABSENT",
+      "homeworkStatus": "DONE"
+    },
+    {
+      "id": "status-student-060-2025-11-22",
+      "studentId": "student-060",
+      "dayOfWeek": "SAT",
+      "date": "2025-11-22",
+      "attendanceStatus": "LATE",
+      "homeworkStatus": "MISSING"
+    },
+    {
+      "id": "status-student-060-2025-11-20",
+      "studentId": "student-060",
+      "dayOfWeek": "THU",
+      "date": "2025-11-20",
+      "attendanceStatus": "LATE",
+      "homeworkStatus": "MISSING"
+    },
+    {
+      "id": "status-student-061-2025-11-12",
+      "studentId": "student-061",
+      "dayOfWeek": "WED",
+      "date": "2025-11-12",
+      "attendanceStatus": "ABSENT",
+      "homeworkStatus": "DONE"
+    },
+    {
+      "id": "status-student-061-2025-11-19",
+      "studentId": "student-061",
+      "dayOfWeek": "WED",
+      "date": "2025-11-19",
+      "attendanceStatus": "LATE",
+      "homeworkStatus": "DONE"
+    },
+    {
+      "id": "status-student-062-2025-11-14",
+      "studentId": "student-062",
+      "dayOfWeek": "FRI",
+      "date": "2025-11-14",
+      "attendanceStatus": "PRESENT",
+      "homeworkStatus": "MISSING"
+    },
+    {
+      "id": "status-student-062-2025-11-21",
+      "studentId": "student-062",
+      "dayOfWeek": "FRI",
+      "date": "2025-11-21",
+      "attendanceStatus": "PRESENT",
+      "homeworkStatus": "DONE"
+    },
+    {
+      "id": "status-student-063-2025-11-10",
+      "studentId": "student-063",
+      "dayOfWeek": "MON",
+      "date": "2025-11-10",
+      "attendanceStatus": "LATE",
+      "homeworkStatus": "MISSING"
+    },
+    {
+      "id": "status-student-063-2025-11-17",
+      "studentId": "student-063",
+      "dayOfWeek": "MON",
+      "date": "2025-11-17",
+      "attendanceStatus": "ABSENT",
+      "homeworkStatus": "DONE"
+    },
+    {
+      "id": "status-student-064-2025-11-12",
+      "studentId": "student-064",
+      "dayOfWeek": "WED",
+      "date": "2025-11-12",
+      "attendanceStatus": "LATE",
+      "homeworkStatus": "MISSING"
+    },
+    {
+      "id": "status-student-064-2025-11-14",
+      "studentId": "student-064",
+      "dayOfWeek": "FRI",
+      "date": "2025-11-14",
+      "attendanceStatus": "ABSENT",
+      "homeworkStatus": "MISSING"
+    },
+    {
+      "id": "status-student-064-2025-11-19",
+      "studentId": "student-064",
+      "dayOfWeek": "WED",
+      "date": "2025-11-19",
+      "attendanceStatus": "ABSENT",
+      "homeworkStatus": "MISSING"
+    },
+    {
+      "id": "status-student-064-2025-11-21",
+      "studentId": "student-064",
+      "dayOfWeek": "FRI",
+      "date": "2025-11-21",
+      "attendanceStatus": "LATE",
+      "homeworkStatus": "MISSING"
+    },
+    {
+      "id": "status-student-065-2025-11-13",
+      "studentId": "student-065",
+      "dayOfWeek": "THU",
+      "date": "2025-11-13",
+      "attendanceStatus": "ABSENT",
+      "homeworkStatus": "MISSING"
+    },
+    {
+      "id": "status-student-065-2025-11-20",
+      "studentId": "student-065",
+      "dayOfWeek": "THU",
+      "date": "2025-11-20",
+      "attendanceStatus": "ABSENT",
+      "homeworkStatus": "DONE"
+    },
+    {
+      "id": "status-student-c22178e8-2025-11-10",
+      "studentId": "student-c22178e8",
+      "dayOfWeek": "MON",
+      "date": "2025-11-10",
+      "attendanceStatus": "ABSENT",
+      "homeworkStatus": "MISSING"
+    },
+    {
+      "id": "status-student-c22178e8-2025-11-12",
+      "studentId": "student-c22178e8",
+      "dayOfWeek": "WED",
+      "date": "2025-11-12",
+      "attendanceStatus": "ABSENT",
+      "homeworkStatus": "DONE"
+    },
+    {
+      "id": "status-student-c22178e8-2025-11-17",
+      "studentId": "student-c22178e8",
+      "dayOfWeek": "MON",
+      "date": "2025-11-17",
+      "attendanceStatus": "PRESENT",
+      "homeworkStatus": "MISSING"
+    },
+    {
+      "id": "status-student-c22178e8-2025-11-19",
+      "studentId": "student-c22178e8",
+      "dayOfWeek": "WED",
+      "date": "2025-11-19",
+      "attendanceStatus": "LATE",
+      "homeworkStatus": "DONE"
+    },
+    {
+      "studentId": "student-006",
+      "date": "2025-11-11",
+      "dayOfWeek": "TUE",
+      "attendanceStatus": "LATE",
+      "homeworkStatus": "DONE",
+      "id": "daily-status-cece3ce5"
+    },
+    {
+      "studentId": "student-006",
+      "date": "2025-11-25",
+      "dayOfWeek": "TUE",
+      "attendanceStatus": "LATE",
+      "homeworkStatus": "DONE",
+      "id": "daily-status-479042e1"
+    },
+    {
+      "studentId": "student-006",
+      "date": "2025-11-25",
+      "dayOfWeek": "TUE",
+      "attendanceStatus": "PRESENT",
+      "homeworkStatus": "DONE",
+      "id": "daily-status-e415613f"
+    },
+    {
+      "studentId": "student-007",
+      "date": "2025-11-26",
+      "dayOfWeek": "WED",
+      "attendanceStatus": "LATE",
+      "homeworkStatus": "DONE",
+      "id": "daily-status-4a7d67b9"
+    },
+    {
+      "studentId": "student-007",
+      "date": "2025-11-26",
+      "dayOfWeek": "WED",
+      "attendanceStatus": "LATE",
+      "homeworkStatus": "MISSING",
+      "id": "daily-status-3264a410"
+    },
+    {
+      "studentId": "student-005",
+      "date": "2025-11-27",
+      "dayOfWeek": "THU",
+      "attendanceStatus": "PRESENT",
+      "homeworkStatus": "DONE",
+      "id": "daily-status-69cfdfd9"
+    },
+    {
+      "studentId": "student-005",
+      "date": "2025-11-27",
+      "dayOfWeek": "THU",
+      "attendanceStatus": "LATE",
+      "homeworkStatus": "DONE",
+      "id": "daily-status-d32e1b0a"
+    },
+    {
+      "studentId": "student-008",
+      "date": "2025-11-28",
+      "dayOfWeek": "FRI",
+      "attendanceStatus": "PRESENT",
+      "homeworkStatus": "DONE",
+      "questionCount": 2,
+      "id": "daily-status-4de58f78"
+    },
+    {
+      "studentId": "student-003",
+      "date": "2025-11-27",
+      "dayOfWeek": "THU",
+      "attendanceStatus": "PRESENT",
+      "homeworkStatus": "DONE",
+      "questionCount": 0,
+      "id": "daily-status-f3f28a73"
+    },
+    {
+      "studentId": "student-006",
+      "date": "2025-12-30",
+      "dayOfWeek": "TUE",
+      "attendanceStatus": "PRESENT",
+      "homeworkStatus": "MISSING",
+      "id": "daily-status-3fe17b7d",
+      "questionCount": 5
+    }
+  ],
+  "studentScheduleOverrides": [
+    {
+      "id": "schedule-override-b90cd38e",
+      "studentId": "student-005",
+      "weekStartDate": "2025-11-10",
+      "originalDayOfWeek": "MON",
+      "targetDayOfWeek": "SUN",
+      "targetDate": "2025-11-16",
+      "reason": "가족행사",
+      "updatedAt": "2025-11-16T14:09:22.486Z"
+    },
+    {
+      "id": "schedule-override-7579048f",
+      "studentId": "student-064",
+      "weekStartDate": "2025-11-10",
+      "originalDayOfWeek": "WED",
+      "targetDayOfWeek": "WED",
+      "targetDate": "2025-11-12",
+      "targetRoomId": "room-B",
+      "reason": null,
+      "updatedAt": "2025-11-16T14:56:00.375Z"
+    },
+    {
+      "id": "schedule-override-0218d452",
+      "studentId": "student-061",
+      "weekStartDate": "2025-11-10",
+      "originalDayOfWeek": "WED",
+      "targetDayOfWeek": "WED",
+      "targetDate": "2025-11-12",
+      "targetRoomId": "room-B",
+      "reason": null,
+      "updatedAt": "2025-11-16T14:56:03.551Z"
+    },
+    {
+      "id": "schedule-override-ead41848",
+      "studentId": "student-057",
+      "weekStartDate": "2025-11-10",
+      "originalDayOfWeek": "WED",
+      "targetDayOfWeek": "WED",
+      "targetDate": "2025-11-12",
+      "targetRoomId": "room-B",
+      "reason": null,
+      "updatedAt": "2025-11-16T14:56:06.614Z"
+    },
+    {
+      "id": "schedule-override-c71dbee1",
+      "studentId": "student-059",
+      "weekStartDate": "2025-11-24",
+      "originalDayOfWeek": "TUE",
+      "targetDayOfWeek": "TUE",
+      "targetDate": "2025-11-25",
+      "targetRoomId": "room-B",
+      "reason": null,
+      "updatedAt": "2025-11-25T13:57:02.167Z"
+    },
+    {
+      "id": "schedule-override-de3d1e7d",
+      "studentId": "student-057",
+      "weekStartDate": "2025-11-24",
+      "originalDayOfWeek": "TUE",
+      "targetDayOfWeek": "TUE",
+      "targetDate": "2025-11-25",
+      "targetRoomId": "room-B",
+      "reason": null,
+      "updatedAt": "2025-11-25T13:57:05.237Z"
+    },
+    {
+      "id": "schedule-override-223dd648",
+      "studentId": "student-065",
+      "weekStartDate": "2025-11-24",
+      "originalDayOfWeek": "THU",
+      "targetDayOfWeek": "THU",
+      "targetDate": "2025-11-27",
+      "targetRoomId": "room-B",
+      "reason": null,
+      "updatedAt": "2025-11-25T13:57:11.813Z"
+    },
+    {
+      "id": "schedule-override-49d4a53a",
+      "studentId": "student-003",
+      "weekStartDate": "2025-12-29",
+      "originalDayOfWeek": "THU",
+      "targetDayOfWeek": "SUN",
+      "targetDate": "2026-01-04",
+      "targetRoomId": "room-A",
+      "reason": "가족행사",
+      "updatedAt": "2025-12-30T06:44:03.813Z"
+    }
+  ]
+}
