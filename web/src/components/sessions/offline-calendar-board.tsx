@@ -7,7 +7,6 @@ import { moveOfflineScheduleAction, updateScheduleOverrideReasonAction } from "@
 import { StudentDayCard } from "@/components/sessions/student-day-card";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
-import { Card, CardContent } from "@/components/ui/card";
 import {
   Dialog,
   DialogContent,
@@ -16,6 +15,7 @@ import {
   DialogHeader,
   DialogTitle,
 } from "@/components/ui/dialog";
+import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
 import { cn } from "@/lib/utils";
 
@@ -35,6 +35,7 @@ export type CalendarEntry = {
   attendanceStatus?: AttendanceStatus;
   homeworkStatus?: HomeworkStatus;
   questionCount?: number;
+  absenceReason?: string | null;
   isRescheduled?: boolean;
   rescheduleReason?: string | null;
   overrideId?: string | null;
@@ -116,6 +117,8 @@ export function OfflineCalendarBoard({
   const [activeDrag, setActiveDrag] = useState<DragPayload | null>(null);
   const [pendingMove, setPendingMove] = useState<PendingMove | null>(null);
   const [moveReason, setMoveReason] = useState("");
+  const [moveDate, setMoveDate] = useState("");
+  const [showDatePicker, setShowDatePicker] = useState(false);
   const [moveError, setMoveError] = useState<string | null>(null);
   const [editState, setEditState] = useState<EditReasonState | null>(null);
   const [editReason, setEditReason] = useState("");
@@ -126,6 +129,14 @@ export function OfflineCalendarBoard({
 
   const labelByCode = useMemo(
     () => new Map(days.map((day) => [day.code, `${day.label} (${day.displayDate})`])),
+    [days],
+  );
+  const labelByDate = useMemo(
+    () => new Map(days.map((day) => [day.date, `${day.label} (${day.displayDate})`])),
+    [days],
+  );
+  const dayCodeByDate = useMemo(
+    () => new Map(days.map((day) => [day.date, day.code])),
     [days],
   );
 
@@ -206,6 +217,8 @@ export function OfflineCalendarBoard({
 
     setPendingMove(payload);
     setMoveReason(activeDrag.rescheduleReason ?? "");
+    setMoveDate(payload.targetDate);
+    setShowDatePicker(false);
     setMoveError(null);
     setActiveDrag(null);
     setDropTarget(null);
@@ -214,6 +227,8 @@ export function OfflineCalendarBoard({
   const closeMoveDialog = () => {
     setPendingMove(null);
     setMoveReason("");
+    setMoveDate("");
+    setShowDatePicker(false);
     setMoveError(null);
   };
 
@@ -241,6 +256,42 @@ export function OfflineCalendarBoard({
         console.error(error);
         setMoveError("일정 변경 중 오류가 발생했습니다.");
       }
+    });
+  };
+
+  const openDateChange = (entry: CalendarEntry, dayCode: string, roomId?: string | null) => {
+    const targetLabel = labelByDate.get(entry.date) ?? labelByCode.get(dayCode) ?? dayCode;
+    const payload: PendingMove = {
+      studentId: entry.studentId,
+      studentName: entry.name,
+      originalDayOfWeek: entry.originalDayOfWeek ?? entry.dayOfWeek,
+      currentDayOfWeek: entry.dayOfWeek,
+      roomId: entry.roomId ?? roomId ?? null,
+      overrideId: entry.overrideId ?? null,
+      rescheduleReason: entry.rescheduleReason ?? null,
+      targetDayOfWeek: entry.dayOfWeek,
+      targetDate: entry.date,
+      targetLabel,
+      currentLabel: labelByCode.get(entry.dayOfWeek) ?? entry.dayOfWeek,
+      targetRoomId: entry.roomId ?? roomId ?? "",
+    };
+    setPendingMove(payload);
+    setMoveReason(entry.rescheduleReason ?? "");
+    setMoveDate(entry.date);
+    setShowDatePicker(true);
+    setMoveError(null);
+  };
+
+  const handleMoveDateChange = (value: string) => {
+    setMoveDate(value);
+    if (!pendingMove) return;
+    const nextDayCode = dayCodeByDate.get(value) ?? pendingMove.targetDayOfWeek;
+    const nextLabel = labelByDate.get(value) ?? labelByCode.get(nextDayCode) ?? value;
+    setPendingMove({
+      ...pendingMove,
+      targetDate: value,
+      targetDayOfWeek: nextDayCode,
+      targetLabel: nextLabel,
     });
   };
 
@@ -278,17 +329,23 @@ export function OfflineCalendarBoard({
 
   return (
     <>
-      <div className="grid gap-3 md:grid-cols-7">
-        {days.map((day) => (
-          <Card key={day.code} className={day.isToday ? "border-primary" : undefined}>
-            <CardContent className="p-0">
+      <div className="grid gap-0 md:grid-cols-7">
+        {days.map((day, index) => (
+          <div
+            key={day.code}
+            className={cn(
+              "min-w-0 border-l border-border px-0",
+              index === 0 && "border-l-0",
+            )}
+          >
+            <div className="p-0">
               <div className="flex items-center justify-between border-b px-3 py-2 text-sm font-semibold">
                 <span>
                   {day.label} ({day.displayDate})
                 </span>
                 {day.isToday && <Badge variant="secondary">오늘</Badge>}
               </div>
-              <div className="space-y-3 p-3">
+              <div className="space-y-3 px-0 py-3">
                 {day.rooms.map((room) => {
                   const targetKey = `${day.code}-${room.roomId}`;
                   const isTarget = dropTarget === targetKey;
@@ -299,7 +356,7 @@ export function OfflineCalendarBoard({
                     <div
                       key={targetKey}
                       className={cn(
-                        "rounded-lg border bg-white p-3 text-sm transition",
+                        "rounded-lg border bg-white p-1.5 text-sm transition",
                         isTarget && "border-primary bg-primary/5",
                         !isAssignedToTeacher && "bg-gray-50 opacity-60",
                       )}
@@ -318,10 +375,10 @@ export function OfflineCalendarBoard({
                           setDropTarget(null);
                         }
                       }}
-                      onDrop={(event) => {
-                        event.preventDefault();
-                        handleDrop(day, room);
-                      }}
+                        onDrop={(event) => {
+                          event.preventDefault();
+                          handleDrop(day, room);
+                        }}
                     >
                       <div className="flex items-center justify-between gap-3">
                         <div>
@@ -359,15 +416,14 @@ export function OfflineCalendarBoard({
                               key={`${entry.studentId}-${entry.dayOfWeek}-${entry.date}`}
                               studentId={entry.studentId}
                               dayOfWeek={entry.dayOfWeek}
+                              date={entry.date}
                               name={entry.name}
                               school={entry.school}
                               gradeNumber={entry.gradeNumber}
                               startTime={entry.startTime}
                               endTime={entry.endTime}
-                              date={entry.date}
                               attendanceStatus={entry.attendanceStatus}
-                              homeworkStatus={entry.homeworkStatus}
-                              questionCount={entry.questionCount}
+                              absenceReason={entry.absenceReason ?? null}
                               isRescheduled={entry.isRescheduled}
                               rescheduleReason={entry.rescheduleReason}
                               roomName={room.roomName}
@@ -380,6 +436,7 @@ export function OfflineCalendarBoard({
                               onRequestReasonEdit={
                                 entry.rescheduleReason ? () => openReasonEditor(entry, day.code) : undefined
                               }
+                              onRequestDateChange={() => openDateChange(entry, day.code, room.roomId)}
                             />
                           ))}
                       </div>
@@ -387,8 +444,8 @@ export function OfflineCalendarBoard({
                   );
                 })}
               </div>
-            </CardContent>
-          </Card>
+            </div>
+          </div>
         ))}
       </div>
 
@@ -402,6 +459,18 @@ export function OfflineCalendarBoard({
                 : "일정을 이동합니다."}
             </DialogDescription>
           </DialogHeader>
+          {showDatePicker && (
+            <div className="space-y-2">
+              <label className="text-sm font-medium">이동 날짜</label>
+              <Input
+                type="date"
+                value={moveDate}
+                min={days[0]?.date}
+                max={days[days.length - 1]?.date}
+                onChange={(event) => handleMoveDateChange(event.target.value)}
+              />
+            </div>
+          )}
           <div className="space-y-2">
             <label className="text-sm font-medium">사유 (선택)</label>
             <Textarea

@@ -3484,24 +3484,6 @@
       "startTime": "16:00",
       "endTime": "21:00",
       "shiftType": "CARING"
-    },
-    {
-      "id": "shift-72a44123",
-      "teacherId": "teacher-offline",
-      "roomId": "room-A",
-      "date": "2025-12-30",
-      "startTime": "16:00",
-      "endTime": "21:00",
-      "shiftType": "CARING"
-    },
-    {
-      "id": "shift-1bc5e23f",
-      "teacherId": "teacher-offline",
-      "roomId": "room-B",
-      "date": "2025-12-30",
-      "startTime": "16:00",
-      "endTime": "21:00",
-      "shiftType": "CARING"
     }
   ],
   "teacherWorkSchedules": [
@@ -5045,6 +5027,46 @@
       "action": "CREATE",
       "id": "audit-b964e020",
       "timestamp": "2025-12-30T06:45:39.194Z"
+    },
+    {
+      "actorId": "user-super",
+      "actorName": "로지컬 운영관리자",
+      "actorRole": "SUPER",
+      "entity": "teacherShift",
+      "entityId": "shift-72a44123",
+      "action": "DELETE",
+      "id": "audit-2416605a",
+      "timestamp": "2025-12-30T07:01:10.263Z"
+    },
+    {
+      "actorId": "user-super",
+      "actorName": "로지컬 운영관리자",
+      "actorRole": "SUPER",
+      "entity": "teacherShift",
+      "entityId": "shift-1bc5e23f",
+      "action": "DELETE",
+      "id": "audit-6389310f",
+      "timestamp": "2025-12-30T07:01:11.939Z"
+    },
+    {
+      "actorId": "user-super",
+      "actorName": "로지컬 운영관리자",
+      "actorRole": "SUPER",
+      "entity": "studentScheduleOverride",
+      "entityId": "student-c22178e8",
+      "action": "RESCHEDULE",
+      "payload": {
+        "studentId": "student-c22178e8",
+        "weekStartDate": "2025-12-29",
+        "originalDayOfWeek": "WED",
+        "targetDayOfWeek": "SAT",
+        "targetDate": "2026-01-03",
+        "reason": "이직",
+        "overrideId": null,
+        "targetRoomId": "room-B"
+      },
+      "id": "audit-68e1413b",
+      "timestamp": "2025-12-30T07:08:53.829Z"
     }
   ],
   "sessionTimes": [
@@ -6865,6 +6887,17 @@
       "targetRoomId": "room-A",
       "reason": "가족행사",
       "updatedAt": "2025-12-30T06:44:03.813Z"
+    },
+    {
+      "id": "schedule-override-97e5eb66",
+      "studentId": "student-c22178e8",
+      "weekStartDate": "2025-12-29",
+      "originalDayOfWeek": "WED",
+      "targetDayOfWeek": "SAT",
+      "targetDate": "2026-01-03",
+      "targetRoomId": "room-B",
+      "reason": "이직",
+      "updatedAt": "2025-12-30T07:08:53.824Z"
     }
   ]
 }

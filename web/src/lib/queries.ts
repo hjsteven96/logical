@@ -514,6 +514,7 @@ export async function getOfflineStudentSchedule(weekStartISO: string) {
         date,
         attendanceStatus: status?.attendanceStatus,
         homeworkStatus: status?.homeworkStatus,
+        absenceReason: status?.absenceReason ?? null,
         isRescheduled: Boolean(override && override.targetDayOfWeek !== rule.dayOfWeek),
         rescheduleReason: override?.reason ?? null,
         overrideId: override?.id ?? null,

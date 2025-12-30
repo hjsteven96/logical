@@ -80,6 +80,51 @@ export async function updateDailyStatusAction(
   revalidatePath("/sessions");
 }
 
+export interface NoShowState {
+  error?: string;
+  success?: boolean;
+}
+
+export async function markNoShowAction(payload: {
+  studentId: string;
+  date: string;
+  dayOfWeek: string;
+  reason: string;
+}): Promise<NoShowState> {
+  const session = await requireUser(["SUPER", "STAFF", "TEACHER"]);
+  const reason = payload.reason.trim();
+  if (!reason) {
+    return { error: "미등원 사유를 입력해주세요." };
+  }
+  const db = await readDb();
+  const existing = db.studentDailyStatuses.find(
+    (record) =>
+      record.studentId === payload.studentId &&
+      record.date === payload.date &&
+      record.dayOfWeek === payload.dayOfWeek
+  );
+  await upsertStudentDailyStatus({
+    studentId: payload.studentId,
+    date: payload.date,
+    dayOfWeek: payload.dayOfWeek,
+    attendanceStatus: "ABSENT",
+    homeworkStatus: existing?.homeworkStatus ?? "MISSING",
+    questionCount: existing?.questionCount,
+    absenceReason: reason,
+  });
+  await appendAuditLog({
+    actorId: session.userId,
+    actorName: session.name,
+    actorRole: session.role,
+    entity: "studentDailyStatus",
+    entityId: payload.studentId,
+    action: "MARK_ABSENT",
+    payload: { ...payload, reason },
+  });
+  revalidatePath("/sessions");
+  return { success: true };
+}
+
 interface MoveSchedulePayload {
   studentId: string;
   weekStartDate: string;

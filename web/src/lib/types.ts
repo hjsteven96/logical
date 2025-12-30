@@ -172,6 +172,7 @@ export interface StudentDailyStatus {
   attendanceStatus: "PRESENT" | "LATE" | "ABSENT";
   homeworkStatus: "DONE" | "MISSING";
   questionCount?: number;
+  absenceReason?: string | null;
 }
 
 export interface TeacherShift {
